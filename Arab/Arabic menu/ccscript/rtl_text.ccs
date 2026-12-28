@@ -1,0 +1,6 @@
+// rtl_text.ccs
+// okay i tried too like add a var or sum so it would dec the pos from the start of 
+// the setted col and rom but idk how to 
+
+command rtl_char(col, row, letter) "[18 05 {byte col} {byte row}]{letter}"
+

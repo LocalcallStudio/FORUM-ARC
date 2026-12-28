@@ -1,0 +1,601 @@
+/*
+ * EarthBound Text Dump
+ * TIME: 18:05:00 - 09/08/2026
+ * Generated using CCScriptWriter.
+ */
+
+command e(label) "{long label}"
+
+// Text Data
+l_0xc7e890:
+    "@I DO" linebreak
+    "  WHAT I SAY..." next
+    "@Cross heart...{wait}{font_normal}" eob
+
+l_0xc7e8ae:
+    "{font_saturn}[06 4A 00 {e(l_0xc7e962)}][06 47 00 {e(l_0xc7e91b)}]@ONCE upon" linebreak
+    "  A TIME," next
+    "@WE WERE" linebreak
+    "  MANY, MANY." next
+    "@Everyday," linebreak
+    "  slowly" next
+    "@ARE" linebreak
+    "  less, less." next
+    "@WHY?  Hmmmm..." linebreak
+    "  BOING!{wait}{font_normal}" eob
+
+l_0xc7e91b:
+    "@DELICIOUS." linebreak
+    "[19 10 01]{swap}  [1C 02 00]!" next
+    "@YOU" linebreak
+    "  GOOD name." next
+    "@WE NO name!" linebreak
+    "  BOING!" next
+    "@...ALL HAVE" linebreak
+    "  same name!{wait}{font_normal}" eob goto(l_0xc7e962)
+
+l_0xc7e962:
+    "@ZOOM!{wait}{font_normal}" eob
+
+l_0xc7e96c:
+    "{font_saturn}[06 4A 00 {e(l_0xc7e9ed)}][06 47 00 {e(l_0xc7e9b9)}]@Hot springs" linebreak
+    "  MAKE HAPPY...!" next
+    "@HAPPY HAPPY!" linebreak
+    "  DING DING!" next
+    "@Jump IN" linebreak
+    "  hot spring!{wait}{font_normal}" eob
+
+l_0xc7e9b9:
+    "{isset(flag 629)}[1B 02 {e(l_0xc7e9ed)}]@GO IN hot" linebreak
+    "  spring." next
+    "@Wash" linebreak
+    "  barf OFF" linebreak
+    "  YOU BODY!{wait}{font_normal}" eob
+
+l_0xc7e9ed:
+    "@Sweet FRESH" linebreak
+    "  FEEL.{wait}{font_normal}" eob
+
+l_0xc7ea00:
+    "{font_saturn}[06 4A 00 {e(l_0xc7eb3c)}][06 AD 00 {e(l_0xc7eb16)}][06 47 00 {e(l_0xc7ea71)}]@WE LOOK" linebreak
+    "  LIKE same!" next
+    "@I GIVE YOU" linebreak
+    "  SPECIAL" linebreak
+    "  THING." next
+    "@NOT NOW," linebreak
+    "  ZOOM!" next
+    "@I GIVE YOU" linebreak
+    "  ON THE WAY" linebreak
+    "  BACK, BOING!" next
+    "@BYE LATER!" goto(l_0xc7eb38)
+
+l_0xc7ea71:
+    "@HERE IS" linebreak
+    "  present." next
+    goto(l_0xc7ea80)
+
+l_0xc7ea80:
+    "[1D 03 FF][1B 02 {e(l_0xc7eb25)}]{store_registers}[06 AC 00 {e(l_0xc7eae1)}][06 AB 00 {e(l_0xc7eabd)}]{load_registers}[1D 0E 00 FC][19 19 00 00]{set(flag 171)}" newline
+    "@I hand YOU" linebreak
+    "  [1C 05 00].[03]{sound(116)}" goto(l_0xc7ea80)
+
+l_0xc7eabd:
+    "{load_registers}[1D 0E 00 F9][19 19 00 00]{set(flag 172)}" newline
+    "@I hand YOU" linebreak
+    "  [1C 05 00].[03]{sound(116)}" goto(l_0xc7ea80)
+
+l_0xc7eae1:
+    "{load_registers}[1D 0E 00 99][19 19 00 00]{set(flag 173)}" newline
+    "@I NO hand YOU" next
+    "@MY" linebreak
+    "  [1C 05 00]..." next
+    "@OH!" linebreak
+    "  Tease YOU![03]{sound(116)}" goto(l_0xc7eb16)
+
+l_0xc7eb16:
+    newline
+    "@I HAVE NO" linebreak
+    "  SOMETHING.{font_normal}" end goto(l_0xc7eb25)
+
+l_0xc7eb25:
+    newline
+    "@YOU NO room." linebreak
+    "  BYE LATER!" goto(l_0xc7eb38)
+
+l_0xc7eb38:
+    "{font_normal}" end
+
+l_0xc7eb3c:
+    "@Eureka!" linebreak
+    "  DING!{wait}{font_normal}" eob
+
+l_0xc7eb4c:
+    "{font_saturn}[06 4A 00 {e(l_0xc7ebcf)}][06 47 00 {e(l_0xc7ebc3)}]@Scary, scary" linebreak
+    "  GUY, BOING!" next
+    "@Grapefruit" linebreak
+    "  Falls!" next
+    "@Scary, sick," linebreak
+    "  barfy..." next
+    "@GO AND..." linebreak
+    "  la la la!" next
+    "@DING!" linebreak
+    "  Scary!{wait}{font_normal}" eob
+
+l_0xc7ebc3:
+    "@NO scared.{wait}{font_normal}" eob
+
+l_0xc7ebcf:
+    "@MAKE" linebreak
+    "  new THING!" next
+    "@MUST MAKE!" linebreak
+    "  Daddy!" linebreak
+    "  BOING!{wait}{font_normal}" eob
+
+l_0xc7ebf9:
+    "{font_saturn}[06 4A 00 {e(l_0xc7ec50)}][06 47 00 {e(l_0xc7ec3d)}]@Lots OF" linebreak
+    "  FRIENDS..." next
+    "@Taken" linebreak
+    "  behind falls..." next
+    "@WHY?  WHY?" linebreak
+    "  BOING!{wait}{font_normal}" eob
+
+l_0xc7ec3d:
+    "@ALL home!" linebreak
+    "  ZOOM!{wait}{font_normal}" eob
+
+l_0xc7ec50:
+    "@Dakota!{wait}{font_normal}" eob
+
+l_0xc7ec5c:
+    "@Chattanooga!{wait}{font_normal}" eob
+
+l_0xc7ec6c:
+    "{font_saturn}[06 49 00 {e(l_0xc7ecdb)}][06 4A 00 {e(l_0xc7eccd)}][06 47 00 {e(l_0xc7ecbe)}]@Threed IS" linebreak
+    "  zombie FULL!" next
+    "@I saw!" linebreak
+    "  BAD stink" linebreak
+    "  behind falls!" next
+    "@ZOOM!{wait}{font_normal}" eob
+
+l_0xc7ecbe:
+    "@Appreciate!{wait}{font_normal}" eob
+
+l_0xc7eccd:
+    "@Dance IS over...{wait}{font_normal}" eob
+
+l_0xc7ecdb:
+    "@Healthfull!{wait}{font_normal}" eob
+
+l_0xc7ece9:
+    "{font_saturn}[06 49 00 {e(l_0xc7edd9)}][06 47 00 {e(l_0xc7ed90)}]@BASE..." linebreak
+    "  secret." next
+    "@BASE behind" linebreak
+    "  Grapefruit" linebreak
+    "  Falls." next
+    "@Password?" linebreak
+    "  I TELL." next
+    "@BELCH MAN" linebreak
+    "  SAY" next
+    "@[52]SAY" linebreak
+    "  password.[52]" next
+    "@THEN" linebreak
+    "  stand STILL," next
+    "@wait FOR" linebreak
+    "  three" linebreak
+    "  minutes.{sound(114)}{pause(120)}{wait}{set(flag 131)}{font_normal}" eob
+
+l_0xc7ed90:
+    "@YOU wait three" linebreak
+    "  minutes!" next
+    "@ZOOM!" next
+    "@YOU COME" linebreak
+    "  HERE TO" linebreak
+    "  wait" next
+    "@three" linebreak
+    "  minutes?" linebreak
+    "  NO?{wait}{font_normal}" eob
+
+l_0xc7edd9:
+    "@I wish" linebreak
+    "  fall IN" linebreak
+    "  love...{wait}{font_normal}" eob
+
+l_0xc7edf1:
+    "{font_saturn}@Drink coffee" linebreak
+    "  before GO?" next
+    "@SAY yes" linebreak
+    "  TO ME?" next
+    "@SAY NO" linebreak
+    "  TO ME?" linebreak
+    "[19 02]Yes[02][19 02]NO[02]{font_normal}[1C 07 02][11]{clearline}[09 02 {e(l_0xc7ee4f)} {e(l_0xc7ee3e)}]" goto(l_0xc7ee3e)
+
+l_0xc7ee3e:
+    "{font_saturn}@WHY YOU" linebreak
+    "  SAY NO?{wait}{font_normal}" eob
+
+l_0xc7ee4f:
+    "{font_saturn}@Bottoms UP!" linebreak
+    "  BOING!{wait}{font_normal}{window_closeall}[06 DC 00 {e(data_50.l_0xc9992f)}]" call(data_33.l_0xc7dd74) "{music(92)}[1F 41 01]" eob
+
+l_0xc7ee7b:
+    "{font_saturn}[06 47 00 {e(l_0xc7eeb1)}]@WHY?  WHY?" next
+    "@YOU NO" linebreak
+    "  GO TO" linebreak
+    "  hot springs..." next
+    "@Boo boo'S." end
+
+l_0xc7eeb1:
+    "@Appreciate!" next
+    "@I SO HAPPY," linebreak
+    "  HAPPY," linebreak
+    "  HAPPY..." next
+    "@ZOOM!{wait}{font_normal}" eob
+
+l_0xc7eede:
+    "{font_saturn}@OH!  OH!" linebreak
+    "  *wheeze*" next
+    "@Breathe IS" linebreak
+    "  sooooo" linebreak
+    "  GOOD!{wait}{font_normal}" eob
+
+l_0xc7ef0d:
+    "{font_saturn}@I THINK" linebreak
+    "  new THINGS..." next
+    "@Difficult" linebreak
+    "  THINGS..." linebreak
+    "  FROM NOW...{wait}{font_normal}" eob
+
+l_0xc7ef3b:
+    "[06 49 00 {e(l_0xc7f0e2)}][06 86 00 {e(l_0xc7f0d6)}][06 84 00 {e(l_0xc7ef67)}][06 4A 00 {e(l_0xc7efa2)}][19 10 01]{rtoarg}@Ah, [1C 02 00]." next
+    goto(l_0xc7ef67)
+
+l_0xc7ef67:
+    "@THE Phase Distorter WILL certainly BE completed someday," next
+    "@IN MY HUMBLE opinion." end goto(l_0xc7efa2)
+
+l_0xc7efa2:
+    "@EXCELLENT, EXCELLENT!" linebreak
+    "  EVERYTHING proceeded AS planned." next
+    "@Dr. Andonuts, MR. SATURN AND I worked together" next
+    "@AND finally completed THE Phase Distorter." next
+    "@THE purpose OF THE DEVICE IS TO enable instantaneous travel" next
+    "@THROUGH space AND TIME." next
+    "@IN THIS prototype, YOU CAN only travel TO different points" next
+    "@within THE same TIME period." next
+    "@IT IS ABLE, HOWEVER, TO search OUT THE locations OF enemies." next
+    "@RIGHT NOW, IT IS indicating THE presence OF enemies IN THE Lost Underworld!" end
+
+l_0xc7f0d6:
+    "[06 A9 00 {e(l_0xc7ef67)}]" goto(l_0xc7efa2)
+
+l_0xc7f0e2:
+    "@THE CHANCE OF Giygas gaining victory WITH HIS monstrous plan IS 99%." next
+    "@HOWEVER, YOUR courage HAS produced A 1% CHANCE THAT Giygas fails." next
+    "@I MUST TRY TO COME TO A deeper understanding OF THIS trait called <courage.>" end
+
+l_0xc7f165:
+    "[06 49 00 {e(l_0xc7f634)}][06 FD 02 {e(l_0xc7f50b)}][06 86 00 {e(l_0xc7f34c)}][06 84 00 {e(l_0xc7f25b)}]@Yahah!  THE MR. Saturns ARE incredible folk." next
+    "@AND THE Apple KID...  He IS A MOST exceptional young MAN," next
+    "@VERY different FROM OTHER kids." next
+    "@...WELL, ANYWAY...{pause(20)}  THE prototype Phase Distorter HAS BEEN stolen." next
+    "@SOMEONE resembling A pig wearing clothes took MR. SATURN captive" next
+    "@AND stole THE DEVICE!{wait}{window_closeall}{pause(1)}[1F F1 E5 02 1F 01]" eob
+
+l_0xc7f25b:
+    "@Hmmmm..." next
+    "@IF I only HAD A PIECE OF A meteorite," next
+    "@I MIGHT BE ABLE TO extract SOME Zexonyte." end
+
+l_0xc7f29e:
+    "[19 19 00 00]{swap}{result_is(193)}[1B 03 {e(l_0xc7f2b1)}]" goto(data_32.l_0xc7c6b6)
+
+l_0xc7f2b1:
+    "[1D 01 FF C1]{sound(118)}@Ah, yes!{pause(15)}" linebreak
+    "  THIS IS FANTASTIC!{pause(30)}" linebreak
+    "  WHAT?" next
+    "@WELL, I'VE NEVER actually seen THIS incredibly rare element before..." next
+    "@IT IS VERY intriguing." next
+    "@ALL RIGHT, LEAVE EVERYTHING TO US, AND YOU GET SOME rest." next
+    "@THIS IS getting MOST fascinating!{wait}{set(flag 134)}{set(flag 169)}" eob
+
+l_0xc7f34c:
+    "[06 A9 00 {e(l_0xc7f5ec)}]@Finally, IT'S complete! " next
+    "@THE Phase Distorter, version two," next
+    "@{pause(15)} IS EQUIPPED WITH two new features." next
+    "@First,{pause(20)} IT CAN repair YOUR biological functions." next
+    "@SECOND,{pause(20)} IT CAN save YOUR progress." next
+    "@DON'T BE AFRAID, GET RIGHT IN!" next
+    "@...THERE IS JUST ONE THING, THOUGH..." next
+    "@YOU MIGHT NOT BE ABLE TO return.{pause(20)}  SO, MAKE SURE YOU ARE optimally outfitted." next
+    "@ARE YOU ready TO GO?" linebreak
+    "[19 02]Yes[02][19 02]NO[02][1C 07 02][11]{clearline}[09 02 {e(l_0xc7f459)} {e(l_0xc7f459)}]" goto(l_0xc7f459)
+
+l_0xc7f459:
+    "@EVEN IF YOU'RE NOT 100%,{pause(15)} perfectly,{pause(15)} COMPLETELY ready..." next
+    "@WELL, YOU SHOULD BE AS prepared AS possible.{pause(20)}  IT WOULD BE FOR THE best." next
+    "@Without careful preparation, YOU WOULD BE IN BIG trouble." next
+    "@I JUST WANT TO MAKE SURE YOU'RE ready." next
+    "@Let ME KNOW WHEN YOUR preparations ARE complete.{wait}{set(flag 765)}" eob
+
+l_0xc7f50b:
+    "@GOOD.{pause(20)}  AT last,{pause(15)} THE TIME HAS COME." next
+    "@ARE YOU ready?" linebreak
+    "[19 02]Yes[02][19 02]NO[02][1C 07 02][11]{clearline}[09 02 {e(l_0xc7f54c)} {e(l_0xc7f459)}]" goto(l_0xc7f459)
+
+l_0xc7f54c:
+    "@Remember, THE Phase Distorter, version 2," next
+    "@IS EQUIPPED WITH two new features." next
+    "@First,{pause(20)} IT CAN repair YOUR biological functions." next
+    "@SECOND,{pause(20)} IT CAN save YOUR progress." next
+    "@DON'T BE AFRAID!{pause(15)}  GET RIGHT IN!{wait}{set(flag 133)}[1F F1 E5 02 1F 01]" eob
+
+l_0xc7f5ec:
+    "@Yes...{pause(20)}  MOST intriguing..." next
+    "@LEAVE EVERYTHING TO US, AND YOU GET SOME rest." next
+    "@THIS IS getting MOST fascinating!" end
+
+l_0xc7f634:
+    "@IT'S A miracle!" next
+    "@A miracle THAT HAS only happened because OF YOUR GREAT courage!" next
+    "@...Believe ME,{pause(15)} I went THROUGH A lifetime'S WORTH OF stress WHILE YOU WERE gone..." next
+    "@I JUST wish I COULD HAVE COME WITH YOU AS A robot." next
+    "@I SHOULD HAVE used THE Phase Distorter." next
+    "@WHAT A STORY THAT WOULD HAVE BEEN..." next
+    "@<Scientist AND four kids save THE WORLD!>{pause(30)}  Wah ha ha ha ha!" end
+
+l_0xc7f710:
+    "[06 49 00 {e(l_0xc7f813)}][06 4A 00 {e(l_0xc7f7a5)}]" goto(l_0xc7f71e)
+
+l_0xc7f71e:
+    "@THE Apple KID WAS lost, AND he WAS JUST wandering AROUND, SO I brought him HERE." next
+    "@THAT WAS QUITE A WHILE ago...{pause(20)}  WOULD YOU LIKE SOME tea? " next
+    "@Ah,{pause(15)} I SEE THAT YOU'RE busy." next
+    "@IT LOOKS LIKE THINGS ARE PRETTY rough.{pause(20)}  YOU TAKE CARE NOW...{wait}{set(flag 668)}" eob
+
+l_0xc7f7a5:
+    "[06 9C 02 {e(l_0xc7f71e)}]@I'M NOT SURE WHAT WILL happen, BUT I SENSE BIG-TIME trouble ahead FOR YOU." next
+    "@I'M GOING TO stay HERE FOR A WHILE AND HELP MR. SATURN." next
+    "@IT'S important FOR A MAN TO enjoy DOING HIS duty." end
+
+l_0xc7f813:
+    "@Incredible!{pause(20)}" linebreak
+    "  EXCELLENT!" next
+    "@I'M NOT QUITE SURE WHAT FOR, BUT congratulations ON A job WELL done!" next
+    "@IF WE EVER HAVE THE CHANCE TO GET together AGAIN," next
+    "@LET'S GO ON A picnic OR SOMETHING." next
+    "@MAYbe WE COULD PLAY horseshoes, TOO!" end
+
+l_0xc7f8ab:
+    "{font_saturn}@(Hot" linebreak
+    "  springs..." linebreak
+    "  Rest HERE.){wait}{font_normal}" eob
+
+l_0xc7f8c7:
+    "{font_saturn}@HAPPY." linebreak
+    "  BOING." next
+    "@MORE HAPPY." linebreak
+    "  DING" linebreak
+    "  DING." next
+    "@MUCH MORE" linebreak
+    "  HAPPY." linebreak
+    "  Boo boo'S." next
+    "@BIG BIG" linebreak
+    "  HAPPY." linebreak
+    "  Zooooom!{wait}{font_normal}" eob
+
+l_0xc7f921:
+    "{font_saturn}@WAS scared." next
+    "@NOW KAY-O." linebreak
+    "  I STRONG." next
+    "@BOING!{font_normal}" end
+
+l_0xc7f949:
+    "{window_open(1)}@OUR travels together end HERE." next
+    "@I MUST return TO Dalaam, AND USE THIS experience FOR THE GOOD OF MY country." next
+    "@[1C 01 08],{pause(15)}" linebreak
+    "  [1C 01 1E],{pause(20)}" linebreak
+    "  [1C 01 34]..." next
+    "@Let ME demonstrate A strange power before I GO.{pause(20)}  I REALIZED THIS power AS A child." next
+    "@PSI Farewell!  NOW![03]{window_closeall}{set(flag 637)}" eob
+
+l_0xc7f9f8:
+    "{window_open(1)}@[1C 01 1E],{pause(20)}" linebreak
+    "  [1C 01 08]..." next
+    "@IT WAS GREAT TO hang OUT WITH YOU GUYS.{pause(20)}  IT REALLLY WAS." next
+    "@I'M GLAD THAT I HAD THE CHANCE TO USE SOME OF THE theories" next
+    "@THAT I HAVE BEEN studying SO hard." next
+    "@IT'S remarkable." next
+    "@....." next
+    "@IF..." next
+    "@JUST MAYbe..." next
+    "@WELL, IF YOU two GET hitched someday," next
+    "@MAYbe BE BE THE ONE THAT fixes YOUR BROKEN electronic appliances." next
+    "@....." next
+    "@I'M GOING TO stay HERE FOR A WHILE AND SEE IF I CAN learn MORE FROM Dr. Andonuts." next
+    "@I mean,{pause(15)} FROM MY dad." next
+    "@...SO IT LOOKS LIKE THIS IS GOOD BYE FOR NOW,{pause(20)} MY FRIENDS.{wait}{window_closeall}" eob
+
+l_0xc7fb3e:
+    "@IT WAS fun hanging OUT together." end
+
+l_0xc7fb56:
+    "{window_open(1)}@[1C 01 08], WILL YOU escort ME home?" linebreak
+    "[19 02]Yes[02][19 02]NO[02][1C 07 02][11]{clearline}[09 02 {e(l_0xc7fba1)} {e(l_0xc7fb89)}]" goto(l_0xc7fb89)
+
+l_0xc7fb89:
+    "@WELL THEN,{pause(15)} BE escort YOU!{wait}" linebreak
+    "{window_closeall}" eob
+
+l_0xc7fba1:
+    "@BE miss ALL OF YOU,{pause(5)} BUT,{pause(15)} I HAVE TO GO BACK TO BEING JUST A regular KID..." next
+    "@WELL,{pause(15)} I gotta GET GOING...{wait}{window_closeall}" eob
+
+l_0xc7fbec:
+    "[1F 67 02]" call(l_0xc7fc3e) "[19 22 01 01 02 00]{swap}{store_registers}{result_is(4)}[1B 03 {e(l_0xc7fc32)}]{load_registers}{result_is(5)}[1B 03 {e(l_0xc7fc32)}]{load_registers}{result_is(6)}[1B 03 {e(l_0xc7fc26)}][1F 15 02 00 37 02 01]" goto(l_0xc7fd06)
+
+l_0xc7fc26:
+    "[1F 15 02 00 38 02 01]" goto(l_0xc7fd06)
+
+l_0xc7fc32:
+    "[1F 15 02 00 39 02 01]" goto(l_0xc7fd06)
+
+l_0xc7fc3e:
+    "[1F E5 FF]{pause(30)}[19 22 01 01 02 00][1F 13 01 00][19 22 02 01 01 00][1F 13 02 00]{pause(30)}{window_open(1)}@[1C 01 08]..." linebreak
+    " THANK YOU FOR escorting ME home." next
+    "@....." next
+    "@...THERE WAS SOMETHING I wanted TO TELL YOU, BUT I'VE forgotten IT." next
+    "@I'M SURE BE remember BY THE TIME I SEE YOU AGAIN." next
+    "@WELL,{pause(15)} I GUESS THIS IS IT..." next
+    "@GOOD-BYE." next
+    "@Uhhh...{pause(20)}" linebreak
+    " ...SO long" next
+    "@...SEE YA." next
+    "@...BYE.{wait}{window_closeall}[1F EB 02 06]" eob goto(l_0xc7fd06)
+
+l_0xc7fd06:
+    "[1F 61][1F E7 02 00][1F 13 01 01]{pause(60)}[1F EA 02 00][1F 61][1F 12 02]{set(flag 638)}[1F E8 FF]" eob
+
+l_0xc7fd22:
+    "[19 22 01 01 02 00][1F 13 01 00][19 22 02 01 01 00][1F 13 02 00]{pause(30)}{window_open(1)}@I REALLLY SHOULD GO home.{pause(20)}  I SHOULDN'T BE OUT JUST wandering HERE AND THERE." next
+    "@DON'T YOU THINK SO?" linebreak
+    "[19 02]Yes[02][19 02]NO[02][1C 07 02][11]{clearline}[09 02 {e(l_0xc7fd8e)} {e(l_0xc7fdd6)}]" goto(l_0xc7fdd6)
+
+l_0xc7fd8e:
+    "@ALL RIGHT.{pause(20)}  LET'S GO BACK TO Polestar Preschool IN Twoson..." next
+    "@YOU remember where IT IS, RIGHT?" next
+    "@LET'S GO...{wait}{window_closeall}" eob
+
+l_0xc7fdd6:
+    "@WELL...  OKAY.{pause(20)}" linebreak
+    "  I GUESS I WOULD LIKE TO BE WITH YOU A LITTLE longer.{wait}{window_closeall}" eob
+
+l_0xc7fe02:
+    "{font_saturn}@YOU WORN" linebreak
+    "  DOWN?" next
+    "@Ahhh..." linebreak
+    "  BOING!{isset(flag 629)}[1B 02 {e(l_0xc7fe2f)}]{isset(flag 214)}[1B 02 {e(l_0xc7fe31)}]" goto(l_0xc7fe2f)
+
+l_0xc7fe2f:
+    end
+
+l_0xc7fe31:
+    next
+    "@Buuurp!" linebreak
+    "  Barf!" next
+    "@Stinky!" linebreak
+    "  Peeee-" linebreak
+    "  yeuuu!{wait}{font_normal}" eob
+
+l_0xc7fe61:
+    "{font_saturn}[06 49 00 {e(l_0xc7fe96)}]@Longer" linebreak
+    "  ladder!" next
+    "@CAN" linebreak
+    "  GO TO" linebreak
+    "  hot springs!{wait}{font_normal}" eob
+
+l_0xc7fe96:
+    "@Bell rings" linebreak
+    "  DING, DING.  BOING!{wait}{font_normal}" eob
+
+l_0xc7feb1:
+    "[1F E6 E6 02][19 10 01]{rtoarg}{window_open(1)}[06 75 02 {e(l_0xc7ff06)}]@(YOU enjoyed THE hot springs immensely.{pause(20)}  IT made YOU FEEL reborn.){wait}" goto(l_0xc7fefa)
+
+l_0xc7fefa:
+    call(data_44.l_0xc9162c) "{window_closeall}[1F E9 E6 02]" eob goto(l_0xc7ff06)
+
+l_0xc7ff06:
+    "@(YOU GOT IN AND washed ALL OF THE extremely dirty gunk OFF OF YOUR BODY.){wait}{unset(flag 629)}" goto(l_0xc7fefa)
+
+l_0xc80000:
+    call(data_33.l_0xc7dc7f) "[1B 03 {e(l_0xc8045b)}][06 71 00 {e(l_0xc8037f)}][06 7E 02 {e(l_0xc80027)}][06 0C 00 {e(l_0xc803ac)}][06 0D 00 {e(l_0xc803ac)}]" goto(l_0xc80027)
+
+l_0xc80027:
+    "@THIS IS THE cycle SHOP{pause(5)} <Punk-SURE>!" next
+    "@Bicycles ARE SO MUCH fun AND ARE SO convenient..." next
+    "@IT'S A lot faster than walking." next
+    "@YOU'LL BE REALLLY popular WITH THE biking crowd." next
+    "@DO YOU WANT A bicycle?" linebreak
+    "[19 02]Yes[02] [19 02]NO[02][1C 07 02][11]{clearline}[09 02 {e(l_0xc800f5)} {e(l_0xc800c1)}]" goto(l_0xc800c1)
+
+l_0xc800c1:
+    "[1D 05 FF B0][1B 03 {e(l_0xc802e6)}][06 51 00 {e(l_0xc8034d)}]@OH... YOU DON'T KNOW HOW TO ride A bike." next
+    "@ME neither." end
+
+l_0xc800f5:
+    "[06 51 00 {e(l_0xc802b9)}]@Unfortunately, WE DON'T HAVE ANY MORE bikes FOR sale.{pause(20)}  WE only HAVE rentals." next
+    "@DO YOU WANT TO rent ONE?" linebreak
+    "[19 02]Yes[02] [19 02]NO[02][1C 07 02][11]{clearline}[09 02 {e(l_0xc8015a)} {e(l_0xc800c1)}]" goto(l_0xc800c1)
+
+l_0xc8015a:
+    "@I REALLLY LIKE YOUR straight-forward style." next
+    "@BE TELL YOU WHAT,{pause(15)} BE let YOU borrow A bike FOR free." next
+    "[1D 03 FF][1B 02 {e(l_0xc80277)}][1D 0E 00 B0]" call(data_33.l_0xc7dccf) next
+    "{set(flag 81)}@YOU KNOW THAT two people CAN'T ride ON ONE bicycle," next
+    "@SO OF COURSE three OR four people ON A bike WOULD BE impossible!" next
+    "@DID YOU ALSO KNOW THAT YOU CAN'T ride A bike WITH ANYTHING following YOU?" next
+    "@Teddy bears, FOR example..." next
+    "@CARRYING A BEAR AND riding IS impossible FOR YOU." next
+    "@AND DON'T EVEN THINK ABOUT riding A bike INTO A cave." end
+
+l_0xc80276:
+    eob
+
+l_0xc80277:
+    newline
+    "{sound(5)}@YOU HAVE TOO MANY ITEMS.{pause(20)}  WHY DON'T YOU GET rid OF SOMETHING AND COME BACK." next
+    "@I KNOW YOU WANT IT NOW,{pause(15)} BUT MY HANDS ARE tied..." end
+
+l_0xc802b9:
+    newline
+    "@Didn'T YOU ALREADY borrow A bicycle?{pause(20)}  WE DON'T HAVE ANY MORE RIGHT NOW..." end
+
+l_0xc802e6:
+    newline
+    "[1D 01 FF B0]@YOU'RE HERE TO return YOUR bike?" next
+    "{set(flag 113)}{unset(flag 81)}@LOOK HOW low YOUR seat IS!{pause(20)}  Geez,{pause(15)} YOU MUST HAVE short legs." next
+    "@THAT'S IT!{pause(20)}  BE call YOU stubby legs!{wait}{sound(118)}" eob
+
+l_0xc8034d:
+    newline
+    "@Yeah,{pause(10)} yeah,{pause(5)} SURE, SURE.{pause(20)}  YOU'VE ALREADY borrowed A bicycle." end
+
+l_0xc8037f:
+    "@HEY!{pause(15)}  Stubby legs!" next
+    "[06 7E 02 {e(l_0xc80027)}][06 0D 00 {e(l_0xc803ac)}][06 0C 00 {e(l_0xc803ac)}]" goto(l_0xc80027)
+
+l_0xc803ac:
+    "{counter(1)}@DO YOU WANNA ride A bike?" next
+    "@THAT'S NOT GONNA WORK... two people ON ONE bike IS strictly forbidden.[03][1D 05 FF B0][1B 03 {e(l_0xc803f8)}]" end
+
+l_0xc803f8:
+    next
+    "@YOU'RE HERE TO return THE bicycle?" linebreak
+    "[19 02]Yes[02] [19 02]NO[02][1C 07 02][11]{clearline}[09 02 {e(l_0xc802e6)} {e(l_0xc8042b)}]" goto(l_0xc8042b)
+
+l_0xc8042b:
+    "@WELL,{pause(15)} DON'T FORGET TO return IT...{pause(20)}  YOU'RE GONNA HAVE TO sooner OR LATER." end
+
+l_0xc8045b:
+    "@YOU KNOW THAT two people CAN'T ride A bike," next
+    "@BUT DID YOU KNOW THAT YOU CAN'T ride A bike" next
+    "@WHEN YOU ARE CARRYING AN unconscious FRIEND'S STUFF?" next
+    "@CARRYING A lot OF ITEMS AND riding aroud IS impossible FOR YOU." end
+
+l_0xc804d1:
+    "[06 49 00 {e(data_35.l_0xc808bd)}][06 08 03 {e(l_0xc8054d)}][06 55 00 {e(data_35.l_0xc807bc)}][06 54 00 {e(data_35.l_0xc806bb)}][06 0D 00 {e(l_0xc80579)}]@Whistle, whistle ANYWHERE.{pause(10)}" linebreak
+    "  IT MAKES ME smile{pause(10)}" linebreak
+    "  ALL THE WHILE." next
+    "@I'M [1C 02 02]'S mo" goto(l_0xc80530)
+
+l_0xc80530:
+    "ther.{pause(20)}  I'M busy taking CARE OF THESE kids." next
+    goto(l_0xc8054d)
+
+l_0xc8054d:
+    "@YOU SHOULDN'T worry ABOUT [1C 02 02].{pause(20)}  She HAS A guardian angel,{pause(15)} IT seems." end
+
+l_0xc80579:
+    "{counter(2)}" call(data_33.l_0xc7dc7f) "[1B 03 {e(data_35.l_0xc80673)}]{counter(1)}" call(data_33.l_0xc7dc7f) "[1B 03 {e(data_35.l_0xc80718)}]@Yahoo!{pause(5)}  I knew IT!{pause(20)}  YOU saved [1C 02 02]." next
+    call(data_35.l_0xc806bb) linebreak
+    goto(data_35.l_0xc805ba)
+

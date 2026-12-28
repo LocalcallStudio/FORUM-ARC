@@ -1,0 +1,463 @@
+/*
+ * EarthBound Text Dump
+ * TIME: 18:05:00 - 09/08/2026
+ * Generated using CCScriptWriter.
+ */
+
+command e(label) "{long label}"
+
+// Text Data
+l_0xc8a50d:
+    "@I CAN'T believe YOU pronounce Hotel AS <Hotel.>" next
+    "@IN THIS country, Hotel IS pronounced <otel.>" next
+    "@...WHAT?" next
+    "@SO THEN IN YOUR country, IS otter pronounced AS <Hotter>?" next
+    "@'Ow SHOULD I KNOW THESE THINGS?" end
+
+l_0xc8a58f:
+    call(data_21.l_0xc680e2) eob
+
+l_0xc8a595:
+    "[19 10 01]{rtoarg}@THANK YOU AGAIN, Poke..." next
+    "@Uhhh, " call(l_0xc8a5bc) " [1C 02 00]." end goto(l_0xc8a5bc)
+
+l_0xc8a5bc:
+    "{result_is(2)}[1B 03 {e(l_0xc8a5c8)}]MR." eob
+
+l_0xc8a5c8:
+    "Miss." eob
+
+l_0xc8a5ce:
+    call(data_12.l_0xc5d46d) eob
+
+l_0xc8a5d4:
+    "@[1C 01 04]?" next
+    "@PLEASE... WE DO NOT HAVE such trash ON OUR MENU." end
+
+l_0xc8a5fc:
+    "@HEY, talking TO people AT ANOTHER table IN A RESTAURANT IS LIKE..." next
+    "@breaking INTO THEIR room AND checking THEIR drawers FOR valuables." next
+    "@Yeah, OTHER people ON important adventures DO such THINGS," next
+    "@BUT YOU HAVE TO admit THAT IT'S bizarre!" end
+
+l_0xc8a691:
+    "@I LIKE THE atmosphere IN THIS RESTAURANT.{pause(20)}  They HAVE GOOD FOOD, TOO." end
+
+l_0xc8a6bf:
+    "@BE HAVE THE Braised Boa Over Minced Baby Leeks..." next
+    "@OH, YOU'RE NOT THE waiter." end
+
+l_0xc8a6f9:
+    "@I HAVE fake teeth, SO I LIKE soft foods." next
+    "@NOT LIKE ROCKS OR stones.{pause(20)}  They'RE TOO hard." end
+
+l_0xc8a737:
+    "[06 00 03 {e(l_0xc8a88c)}]@RIGHT NOW, part OF THE SCARABA Cultural Museum IS BEING remodeled." next
+    "@DO YOU STILL WANT TO enter?" linebreak
+    "[19 02]Yes[02][19 02]NO[02][1C 07 02][11]{clearline}[09 02 {e(l_0xc8a7c5)} {e(l_0xc8a792)}]" goto(l_0xc8a792)
+
+l_0xc8a792:
+    "@SINCE THE Hieroglyph display IS closed,{pause(15)} people HAVEN'T wanted TO visit." end
+
+l_0xc8a7c5:
+    "@Three dollars per person." next
+    "@Study hard." linebreak
+    "{open_wallet}[19 02]Yes[02][19 02]NO[02][1C 07 02][11]{clearline}[09 02 {e(l_0xc8a805)} {e(l_0xc8a792)}]" goto(l_0xc8a792)
+
+l_0xc8a805:
+    "[1D 15 03 00]{swap}[1D 14 00 00 00 00][1B 03 {e(l_0xc8a82e)}]{sound(118)}[1D 09 00 00]{open_wallet}{set(flag 768)}[06 49 00 {e(data_50.l_0xc9992f)}][1F 67 01]" eob
+
+l_0xc8a82e:
+    "@YOU DON'T HAVE ANY MONEY, RIGHT?" next
+    "@OKAY, SINCE YOU kids LOOK LIKE YOU WOULD study hard, YOU MAY enter," next
+    "@free OF charge!" next
+    "@OH wait... I CAN'T DO THAT!  GOOD BYE." end
+
+l_0xc8a88c:
+    "@SINCE THE Hieroglyph display IS closed,{pause(15)} people HAVEN'T wanted TO visit." end
+
+l_0xc8a8bf:
+    "@THIS room IS BEING remodeled, SO I CAN'T sHOW IT TO YOU..." next
+    "[06 10 00 {e(l_0xc8a997)}]" goto(l_0xc8a8e7)
+
+l_0xc8a8e7:
+    "@I CAN'T... WELL, I usually DON'T...{pause(20)} sHOW THIS room..." next
+    "@ONCE YOU hit adulthood, YOU'LL understand." next
+    "@I DO,{pause(15)} HOWEVER,{pause(15)} LIKE jewelry." next
+    "@PERHAPS A LITTLE, shall WE SAY, <under THE table deal> WOULD BE IN order..." end
+
+l_0xc8a976:
+    "[19 19 00 00]{swap}{result_is(208)}[1B 02 {e(data_32.l_0xc7c6b6)}]{counter(4)}" call(data_33.l_0xc7dc7f) "[1B 03 {e(data_32.l_0xc7c6b6)}]" goto(l_0xc8a997)
+
+l_0xc8a996:
+    eob
+
+l_0xc8a997:
+    "{counter(4)}" call(data_33.l_0xc7dc7f) "[1B 03 {e(l_0xc8a8e7)}]@OH, THE samurai KID IS HERE." next
+    "@WILL " call(l_0xc8aabe) " BE giving ME THAT gem?" next
+    "[19 02]Yes[02][19 02]NO[02][1C 07 02][11]{clearline}[09 02 {e(l_0xc8aa7f)} {e(l_0xc8a9ec)}]" goto(l_0xc8a9ec)
+
+l_0xc8a9ec:
+    "{sound(118)}@EXCUSE ME?" next
+    "@SO, WHAT " call(l_0xc8aabe) " JUST handed ME IS NOT A gem." next
+    "@Hah ha ha." next
+    "@I'M GOING TO REALLLY enjoy THE <cookie> THAT I JUST GOT." next
+    "@LET'S pretend THIS conversation NEVER took PLACE..." next
+    "@WHILE I'M pretending, YOU GO ON IN...[03]" goto(l_0xc8aacf)
+
+l_0xc8aa7e:
+    eob
+
+l_0xc8aa7f:
+    "{sound(118)}@YOU'RE such A GOOD student." next
+    "@I'M impressed BY YOUR passion FOR learning.{pause(20)}  COME IN.[03]" goto(l_0xc8aacf)
+
+l_0xc8aabd:
+    eob
+
+l_0xc8aabe:
+    "[19 10 01]{result_is(4)}[1B 03 {e(l_0xc8aacc)}]he" eob goto(l_0xc8aacc)
+
+l_0xc8aacc:
+    "YOU" eob
+
+l_0xc8aacf:
+    "[1F 16 0D 04 01]{pause(30)}{sound(8)}[1F 1E 0D 04 06][1D 01 FF D0]{set(flag 346)}" eob
+
+l_0xc8aae6:
+    "[06 0A 00 {e(l_0xc8abb0)}]@EXCELLENT!" next
+    "@DO YOU FEEL LIKE YOU'RE REALLLY experiencing THIS GREAT historical period?" next
+    "@THE experience IS MORE valuable than A small gem...  Ha ha ha!" next
+    "@THE OTHER DAY, A rich KID came TO SUMMERS BY helicopter..." next
+    "@He ALSO took A picture OF THE Hieroglyphs." next
+    "@I GOT lots OF MONEY FROM him.  Heh heh heh." end
+
+l_0xc8abb0:
+    "@HERE'S A picture OF THE hieroglyphs, JUST FOR YOU." next
+    "@IT'S A reward FOR studying SO hard." next
+    "[1D 03 FF][1B 02 {e(l_0xc8ac30)}][1D 0E 00 B9]" call(data_33.l_0xc7dccf) next
+    "@USE IT IN YOUR Human Civilization class.  Ha ha ha!{wait}{set(flag 343)}{unset(flag 10)}[06 8C 00 {e(data_50.l_0xc9992f)}]{set(flag 687)}" eob
+
+l_0xc8ac30:
+    "{sound(5)}@OH, YOU CAN'T CARRY IT 'CAUSE YOU HAVE TOO MUCH STUFF." next
+    "@IT'S A pity.{pause(20)}  YOU'RE such A hard worker." next
+    "@Ha ha ha!{wait}{set(flag 10)}" eob
+
+l_0xc8ac6f:
+    "[1F 16 0E 04 07][1F 1A 0E 04 03]{pause(60)}[1F 1B 0E 04][1F F1 0E 04 02 03][1F 61][1F E6 0E 04]{window_open(1)}@Wait ONE SECOND." next
+    "@HERE'S A picture OF THE hieroglyphs JUST FOR YOU." next
+    "@IT'S A reward FOR studying SO hard." next
+    "[1D 03 FF][1B 02 {e(l_0xc8ad22)}][1D 0E 00 B9]" call(data_33.l_0xc7dccf) next
+    "@USE IT IN YOUR Human Civilization class." next
+    "@Ha ha ha!{wait}{window_closeall}[1F E9 0E 04][1F 61]{set(flag 343)}[06 8C 00 {e(data_50.l_0xc9992f)}]{set(flag 687)}" eob
+
+l_0xc8ad22:
+    "{sound(5)}@OH, YOU CAN'T CARRY IT 'CAUSE YOU HAVE TOO MUCH STUFF." next
+    "@IT'S A pity.{pause(20)}  YOU'RE such A hard worker." next
+    "@Ha ha ha!{wait}{window_closeall}[1F E9 0E 04][1F 61]{set(flag 10)}" eob
+
+l_0xc8ad69:
+    "[06 49 00 {e(l_0xc8ae72)}][06 3A 00 {e(l_0xc8ae3b)}]@...mumble, mumble..." next
+    "@WHY WOULD MR. Spoon FROM THE Fourside museum TRY TO call ME?" next
+    "@I bet he JUST wants TO brag ABOUT SOMETHING..." next
+    "@WELL,{pause(15)} let him TRY...{pause(20)}  I wonder WHAT he wants TO TELL ME?" next
+    "@Bah!{pause(20)}  I dare him TO TRY AND upstage ME..." next
+    "@OH!{pause(20)}  PARDON ME...{pause(20)}  I WAS JUST talking TO myself... *cough*{wait}{sound(114)}" end
+
+l_0xc8ae3b:
+    "@IT MUST BE SOMETHING teeny weeny THAT MR. Spoon HAS found." next
+    "@I DON'T NEED TO KNOW THE specifics." end
+
+l_0xc8ae72:
+    "@YOU HAVE A GOOD reputation." next
+    "@WOULDN'T YOU LIKE TO focus YOUR hard working energy" next
+    "@IN THE exciting field OF archaeology?" end
+
+l_0xc8aec1:
+    "[06 49 00 {e(l_0xc8af0f)}]@I saw A chubby KID ABOUT YOUR age HERE." next
+    "@He looked LIKE he WAS awfully wealthy.  He WAS BEING extravagant!" end
+
+l_0xc8af0f:
+    "@IT'S NICE seeing YOU IN such GOOD shape." next
+    "@I wonder WHAT porky Pokey'S DOING." next
+    "@Yeah, THAT'S THE boy I met before." end
+
+l_0xc8af57:
+    call(data_43.l_0xc900d5) eob
+
+l_0xc8af5d:
+    call(data_43.l_0xc9006f) eob
+
+l_0xc8af63:
+    "@MY cousin IS A nurse IN Twoson." next
+    "@She'S NOT GOOD AT administering shots." next
+    "@THE ONE she GAVE ME WAS painful." end
+
+l_0xc8afad:
+    "@Wake UP IN THE morning, fall IN love." next
+    "@EAT lunch, fall IN love..." next
+    "@AND AT night,{pause(15)} fall IN love AGAIN..." next
+    "@THAT'S MY DREAM life." end
+
+l_0xc8b008:
+    "@THE GUY next TO ME IS REALLLY bugging ME.{pause(20)}  He keeps following ME AROUND." end
+
+l_0xc8b038:
+    "@I wonder WHY such serious LOOKING kids AS YOU WOULD COME TO THIS resort town..." next
+    "@YOU GUYS ARE spoiling THE atmosphere..." end
+
+l_0xc8b07f:
+    "@I'M actually A surfer.{pause(20)}  BUT YOU CAN'T surf AT THIS beach." next
+    "@SHOULD I become A porter SO THAT I CAN GET tips FROM ALL THE old folks?" end
+
+l_0xc8b0d4:
+    "@ARE YOU FROM Eagleland?" next
+    "@IF YOU LIKE adventure,{pause(15)} THIS ISN'T YOUR KIND OF PLACE." next
+    "@YOU SHOULD travel across THE sea TO SCARABA FROM Toto, THE port town." end
+
+l_0xc8b130:
+    "[06 10 00 {e(l_0xc8b158)}]" goto(l_0xc8b137)
+
+l_0xc8b137:
+    "@DON'T TALK TO ME." next
+    "@MY MIND IS A complete blank." end
+
+l_0xc8b158:
+    "[06 49 00 {e(l_0xc8b137)}]{counter(4)}" call(data_33.l_0xc7dc7f) "[1B 03 {e(l_0xc8b137)}]@Asian boy, YOU'RE SO cool..." next
+    "@DON'T LOOK AT ME LIKE THAT..." end
+
+l_0xc8b191:
+    "[06 49 00 {e(l_0xc8b22f)}][06 10 00 {e(data_19.l_0xc65015)}][1F 41 05]@I DON'T KNOW WHO told YOU." next
+    "@YOU came FROM far OFF JUST TO EAT MY Magic CAKE?..." next
+    "@I thought making cakes WOULD BE THE best career FOR ME." next
+    "@Dig IN!" next
+    "@I used ALL leftover materials.{pause(20)}  THIS IS A VERY SPECIAL Magic CAKE![03]{window_closeall}{unset(flag 61)}" goto(data_45.l_0xc920a2)
+
+l_0xc8b22e:
+    eob
+
+l_0xc8b22f:
+    "@I CAN'T MAKE ANYMORE Magic cakes." next
+    "@IF YOU WANT TO TRY SOMETHING tastier..." next
+    "@I HAVE A <[1C 05 CF].>" next
+    "@TRY IT." next
+    "{wait}[1D 03 FF][1B 02 {e(l_0xc8b292)}][1D 0E FF CF]{sound(116)}@...I COULD MAKE ONE extra GOOD TODAY." end
+
+l_0xc8b292:
+    "@YOU SEEM TO HAVE TOO MUCH STUFF TO CARRY." next
+    "@COME BACK AFTER YOU GET rid OF SOMETHING." end
+
+l_0xc8b2bc:
+    "@YOU LOOK SO serious..." next
+    "@YOU'RE IN SUMMERS, A DREAM paradise." next
+    "@Relax, AND HAVE SOME fun." end
+
+l_0xc8b2f8:
+    "@THE sky'S blue AND THE sun IS high." next
+    "@THE prices HERE ARE SO high, IT'LL MAKE YOUR face turn blue!" next
+    "@THAT'S SUMMERS!" end
+
+l_0xc8b342:
+    "@IF YOU'RE bored, GO check OUT THE <SCARABA Cultural Museum.>" next
+    "@IT MAY BE HELPful TO YOU." next
+    "@They HAVE A hieroglyph FROM A pyramid." end
+
+l_0xc8b39d:
+    "@ANOTHER NICE DAY." next
+    "@SUMMERS ALWAYS HAS sunny days." end
+
+l_0xc8b3c0:
+    call(data_19.l_0xc65009) eob
+
+l_0xc8b3c6:
+    "@(IT'S A Myna bird!)" next
+    "[1D 21 05][09 05 {e(l_0xc8b008)} {e(l_0xc8b130)} {e(l_0xc8b0d4)} {e(l_0xc8b342)} {e(l_0xc8b3f8)}]" goto(l_0xc8afad)
+
+l_0xc8b3f7:
+    eob
+
+l_0xc8b3f8:
+    "[06 D9 00 {e(l_0xc8b460)}]@TO GO TO SCARABA,{pause(15)} YOU NEED TO cross THE sea." next
+    "@HOWEVER A monster named Kraken lives IN THE open sea." next
+    "@He ATTACKS ships THAT pass THROUGH." next
+    "@ARE YOU scared?" end
+
+l_0xc8b460:
+    "@I'M A mighty sailor MAN" next
+    "@A mountain MAN I'M NOT" next
+    "@THE open sea IS home FOR ME" next
+    "@AND mountains AREN'T WORTH snot" next
+    "@...I'M writing A song FOR sailors." end
+
+l_0xc8b4c9:
+    "@Dinosaurs existed!{pause(20)}  I saw ONE!" next
+    "@IT HAD BEEN OUT OF THE underground WHEN IT dried OUT." next
+    "@OF COURSE, IT WAS dead!" next
+    "@Believe WHAT I'M saying!" end
+
+l_0xc8b52a:
+    "[06 D9 00 {e(l_0xc8b851)}][06 10 00 {e(l_0xc8b680)}][06 0A 00 {e(l_0xc8b64e)}]@WOULD YOU LIKE A boat ride?" linebreak
+    "[19 02]Yes[02][19 02]NO[02][1C 07 02][11]{clearline}[09 02 {e(l_0xc8b57e)} {e(l_0xc8b568)}]" goto(l_0xc8b568)
+
+l_0xc8b568:
+    "@Ok, I understand.{isset(flag 10)}[1B 02 {e(l_0xc8b57c)}]" end
+
+l_0xc8b57c:
+    next
+    goto(l_0xc8b57e)
+
+l_0xc8b57e:
+    "@I DON'T FEEL LIKE sending A ship OUT." next
+    "@I'M worried ABOUT MY WIFE..." next
+    "@I'M NOT AFRAID OF THE Kraken!" next
+    "@....." next
+    "{pause(60)}" linebreak
+    "@MY WIFE'S totally ignoring HER Magic CAKE BUSINESS." next
+    "@THESE days she spends HER TIME hanging OUT IN A strange club." next
+    "@WE NO longer HAVE ANY mutual interests TO discuss." next
+    "@IS OUR relationship over?" next
+    "@...*Sigh*{wait}{set(flag 10)}" eob
+
+l_0xc8b64e:
+    "@DO YOU WANNA HEAR THE same STORY AGAIN?" linebreak
+    "[19 02]Yes[02][19 02]NO[02][1C 07 02][11]{clearline}[09 02 {e(l_0xc8b57e)} {e(l_0xc8b568)}]" goto(l_0xc8b568)
+
+l_0xc8b680:
+    "[06 2D 02 {e(l_0xc8b6d5)}]@THANK YOU!{pause(20)}" linebreak
+    "  YOU made MY WIFE wake UP." next
+    "@She quit talking ABOUT ALL THAT serious crap..." next
+    "@Yeah!{pause(20)}  LET'S WORK hard!" next
+    "{set(flag 557)}" goto(l_0xc8b6d5)
+
+l_0xc8b6d5:
+    "@IF YOU'RE courageous, GET ON THIS boat." next
+    "@YOU'LL probably SEE THE Kraken AND experience getting seasick!" next
+    "@AFTER ALL, IT COULD only cost YOU YOUR life, AND YOU GOT THAT FOR free!" next
+    "@LUCK WILL determine THE outcome OF THIS voyage." next
+    "@SO, DO YOU WANT TO sail THE seas TO SCARABA?" next
+    goto(l_0xc8b77b)
+
+l_0xc8b77b:
+    "@Twenty bucks per person IS FINE WITH ME." linebreak
+    "{open_wallet}[19 02]Yes[02][19 02]NO[02][1C 07 02][11]{clearline}[09 02 {e(l_0xc8b7e4)} {e(l_0xc8b7b4)}]" goto(l_0xc8b7b4)
+
+l_0xc8b7b4:
+    "@I understand." next
+    "@Stay HERE AND shiver IN fear FOR YOUR future!" next
+    "@Ha ha ha ha ha ha!" end
+
+l_0xc8b7e4:
+    "[1D 15 14 00]{swap}[1D 14 00 00 00 00][1B 03 {e(l_0xc8b82e)}]{sound(118)}[1D 09 00 00]{open_wallet}@Ready!{pause(20)}  WE'RE reckless, baby!" next
+    "@Bon Voyage!{wait}{window_closeall}" goto(data_46.l_0xc92c70)
+
+l_0xc8b82d:
+    eob
+
+l_0xc8b82e:
+    "@WHAT?{pause(20)}  YOU HAVE NO MONEY?!" next
+    "@COME BACK AFTER YOU MAKE SOME MONEY." end
+
+l_0xc8b851:
+    "@Compared TO THE olden days, THIS boat ride IS LIKE BEING ON A luxury liner." next
+    "@DO YOU WANT ANOTHER ride?" next
+    "@BE GIVE YOU A ride IF YOU WANT, SINCE YOU destroyed THE Kraken." next
+    goto(l_0xc8b77b)
+
+l_0xc8b8c0:
+    "@Fsst Fsst." end
+
+l_0xc8b8cd:
+    "@Meow." end
+
+l_0xc8b8d5:
+    "@I'VE finally awakened THE inner ME, THE true self." next
+    "@THE patrons OF THIS club ARE ABLE TO stare INTO THEIR own soul hard" next
+    "@ENOUGH TO burn A hole IN THEIR psyche." next
+    "@I'M NOW comfortable ENOUGH TO stare AT THE REAL ME, THE true self," next
+    "@AND burn THE impression INTO MY SUPER-ego." next
+    "@I WANT TO BE IN THIS comfort zone AT ANY TIME, ALL THE TIME OR AT NO TIME." next
+    "@MY id IS telling ME...[06 3D 00 {e(l_0xc8b9c4)}]" end
+
+l_0xc8b9c4:
+    next
+    "@WHAT?  WHAT?{pause(15)}  Magic CAKE?" next
+    "@YOU came ALL THIS WAY JUST TO EAT MY Magic CAKE?" linebreak
+    "[19 02]Yes[02][19 02]NO[02][1C 07 02][11]{clearline}[09 02 {e(l_0xc8ba45)} {e(l_0xc8ba12)}]" goto(l_0xc8ba12)
+
+l_0xc8ba12:
+    "@OKAY THEN,{pause(20)} DON'T GET IN MY WAY WHILE I search FOR THE LITTLE girl within ME..." end
+
+l_0xc8ba45:
+    "@I{pause(15)} SEE...{pause(30)} OKAY..." next
+    "@WHY DON'T YOU stop BY A LITTLE cart OUT ON THE beach LATER?{wait}{pause(60)}" linebreak
+    "{window_closeall}[1F F1 EA 03 AA 02][1F 61]{set(flag 617)}" eob
+
+l_0xc8ba82:
+    "@Only A tanning pro LIKE ME IS ABLE TO GET AN actual suntan ON THE palms OF HIS HANDS!" end
+
+l_0xc8bab9:
+    "@I'M JUST TRYING TO TAKE A nap IN THE shade.{pause(20)}  DON'T bother ME!" end
+
+l_0xc8bae0:
+    "@Pooooweeeet!{pause(60)}" linebreak
+    "  Oooo... SORRY..." next
+    "@Y'KNOW, I CAN'T QUITE describe IT..." next
+    "@Drinking glass AFTER glass OF ice coffee IS... WELL..." next
+    "@Buuuurp!{pause(90)}" linebreak
+    "  Oooo... 'scuse ME..." end
+
+l_0xc8bb5b:
+    "@(East OF HERE IS THE port town OF Toto)" next
+    "@...NO, NO..." linebreak
+    "  I'M NOT A billboard...{wait}" next
+    eob
+
+l_0xc8bb91:
+    "@(HAVE A FANTASTIC vacation!" next
+    "@AT least until YOU RUN OUT OF MONEY." linebreak
+    "      Hotel Du SUMMERS)" end
+
+l_0xc8bbd2:
+    "@THERE IS graffiti ON THE board... THE handwriting IS hard TO read..." next
+    "@([1C 02 01] CAN EAT MY shorts!{pause(20)}" linebreak
+    "  FOR A neighbor, he'S A LOSER!)" end
+
+l_0xc8d9ed:
+    "[06 D6 00 {e(l_0xc8daee)}][06 47 00 {e(l_0xc8dad5)}][06 7C 00 {e(l_0xc8da5d)}][06 28 02 {e(l_0xc8da31)}]@HOW CAN WE defeat THE zombies?{pause(20)}  ...OH... UH... I JUST DON'T KNOW!" end
+
+l_0xc8da31:
+    "@WE SHOULD TRY Zombie PAPER OR SOME KIND OF trap.{pause(20)}  WE HAVE TO DO SOMETHING!" end
+
+l_0xc8da5d:
+    "@JUST imagine... WHEN WE wake UP tomorrow morning..." next
+    "@Ugh! *shiver* IT'LL BE REALLLY gross." end
+
+l_0xc8daa0:
+    "@Yuck!{pause(15)}  WE caught A lot OF zombies!{pause(20)}  Ugh! *shiver* IT'S REALLLY gross." end
+
+l_0xc8dad5:
+    "@THE monsters ARE NO longer IN THE tunnel!" end
+
+l_0xc8daee:
+    "@SINCE THE tunnel WAS cleared,{pause(15)} MANY cars HAVE started driving THROUGH IT." next
+    "@IT'S incredibly noisy." end
+
+l_0xc8db32:
+    "[06 47 00 {e(l_0xc8dc2f)}][06 7C 00 {e(l_0xc8dbbe)}][06 28 02 {e(l_0xc8db92)}]@WHY DON'T WE GET ALL THE zombies IN THIS tent AND THEN SET IT ON FIRE?" next
+    "@WE MAY ALL GET munched before WE HAVE A CHANCE TO DO ANYTHING..." end
+
+l_0xc8db92:
+    "@MAYbe A GOOD idea WOULD BE TO TRY TO GET ALL THE zombies INTO A single spot." end
+
+l_0xc8dbbe:
+    "@HEY!  Stupid zombies!{pause(20)}  COME OUT, COME OUT wherever YOU ARE!" next
+    "@THE suspense IS killing ME..." end
+
+l_0xc8dbf8:
+    "@I WAS ABLE TO arrest" linebreak
+    "  MANY zombies because OF YOUR HELP." next
+    "@<Arrest> sounds strange, doesn'T IT..." end
+
+l_0xc8dc2f:
+    "@IT became REALLLY QUITE peaceful compared TO before." end
+

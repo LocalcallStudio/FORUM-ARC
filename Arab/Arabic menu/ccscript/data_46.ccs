@@ -1,0 +1,410 @@
+/*
+ * EarthBound Text Dump
+ * TIME: 18:05:00 - 09/08/2026
+ * Generated using CCScriptWriter.
+ */
+
+command e(label) "{long label}"
+
+// Text Data
+l_0xc927ea:
+    "{window_open(1)}@(SO, Prince [1C 02 04]." next
+    "@NOW, I CAN only communicate directly WITH YOUR MIND." next
+    "@YOUR MIND IS ALL YOU HAVE left..." next
+    "@IN THE end, I WILL TAKE YOUR MIND," next
+    "@THOUGH YOU probably DON'T WANT TO allow THAT, DO YOU?" next
+    "@SO... YOU CAN'T answer?{pause(20)}  YOU CAN'T EVEN move?" next
+    "@ARE YOU sad, ARE YOU lonely?" next
+    "@IF YOU lose YOUR MIND,{pause(15)}" linebreak
+    "  YOU ALSO lose ANY FEELINGS OF sadness..." next
+    "@DO YOU ACCEPT THIS?" next
+    "@I WILL TAKE YOUR MIND, Prince [1C 02 04],{pause(20)} KNOW THAT I WILL possess IT...)[03]{pause(20)}{window_closeall}{set(flag 273)}[1E 00 04 64][1F 04 01]{set(flag 595)}" eob
+
+l_0xc92909:
+    "{window_switch(1)}{window_closetop}{sound(63)}{pause(10)}{open_hp}[1E 01 04 50]{sound(61)}{pause(90)}{sound(46)}{pause(30)}" eob
+
+l_0xc92924:
+    "{window_switch(1)}{window_closetop}{sound(63)}{pause(10)}{open_hp}[1E 01 04 50]{sound(61)}{pause(90)}{sound(47)}{pause(30)}" eob
+
+l_0xc9293f:
+    "{window_switch(1)}{window_closetop}{sound(63)}{pause(10)}{sound(61)}{pause(90)}[1F 07 02][1F 01 00]" eob
+
+l_0xc92955:
+    "{window_closeall}" eob
+
+l_0xc92958:
+    "{window_open(1)}@Prince [1C 02 04]!" next
+    "@YOU HAVE NOW completed YOUR training!" next
+    "@THE old Master MUST BE SO pleased!{pause(20)}  HURRY,{pause(15)} NOW,{pause(15)} AND return TO THE PALACE.[03]{window_closeall}" eob
+
+l_0xc929ae:
+    "{window_open(1)}" call(data_53.l_0xc9d523) "{window_closeall}[1F 1E 4F 04 06]{sound(99)}[1F 15 A9 00 9B 02 06][1F 61]" eob
+
+l_0xc929ca:
+    "{window_open(1)}@MY name IS [1C 02 04].{pause(20)}  I AM THE ONE WHO WILL fight beside YOU." next
+    "@I AM THE servant OF [1C 02 01].{pause(15)}  I WILL obey [1C 02 01]." next
+    "@[1C 02 01]!{pause(20)}" linebreak
+    "  MY life IS IN YOUR HANDS.[03]{counter(1)}" call(data_33.l_0xc7dc7f) "[1B 03 {e(l_0xc92a48)}]{window_closeall}{set(flag 16)}{set(flag 504)}{set(flag 499)}" eob
+
+l_0xc92a48:
+    newline
+    "@....." next
+    "@I JUST communicated" linebreak
+    "  WITH [1C 02 01]'S soul.{pause(20)}  DO NOT MIND ME...[03]{window_closeall}{set(flag 16)}{set(flag 498)}{set(flag 499)}" eob
+
+l_0xc92a82:
+    "{set(flag 11)}[06 58 01 {e(l_0xc92ab9)}]{set(flag 344)}[1F 17 8F 02 E5 01 01][1F 17 90 02 E6 01 01][1F 17 82 02 E7 01 01][1F 17 83 02 E8 01 01][1F 17 84 02 E9 01 01][1F 17 8E 02 EA 01 01]" goto(l_0xc92ab9)
+
+l_0xc92ab9:
+    "[1F 15 6F 01 EF 01 01][1F 15 6F 01 F0 01 01][1F 15 6F 01 F0 01 01][1F 15 6F 01 F0 01 01]" call(data_33.l_0xc7dd6b) "{music(146)}[1F E9 8F 02][1F E9 90 02][1F 1E 76 02 06]        [1F 15 31 00 FC 00 01][1F 61][1F 1F 31 00 06][1F 15 32 00 DF 01 01][1F 61]                              [1F 15 FC 00 E0 01 01]      [1F 61]                              {unset(flag 2)}[1F 1F 32 00 06][1F 15 2E 00 E1 01 01][1F 61]                              [1F E7 FC 00][1F E7 2E 00]{unset(flag 344)}     [1F 1E 82 02 06][1F 1E 83 02 06][1F 1E 84 02 06][1F 1E 8E 02 06][1F F1 8F 02 EB 01][1F F1 90 02 EC 01]{pause(120)}[1F EA 2E 00][1F EA FC 00][1F 61]                              [1F E7 FC 00]{set(flag 537)}" call(data_33.l_0xc7dd6b) "{music_resume}[1F 15 6A 00 E3 01 01]{pause(1)}[1F EF 6A 00][1F E8 FF][1F 61]                              {set(flag 2)}                       {pause(60)}[1F EA FC 00]             [1F 61]                              [1F E7 FC 00][1F F2 6A 00 E4 01]  {unset(flag 2)}                       [1F 61][1F ED][1F E5 FF]{pause(60)}[1F EA FC 00]             [1F 61]                              [1F 1F FC 00 06]{unset(flag 11)}{unset(flag 537)}{music_resume}[19 26 06]" eob goto(l_0xc92be3)
+
+l_0xc92be3:
+    "{window_closeall}{pause(60)}{music(145)}{pause(140)}[1F 15 B7 01 63 01 01]{pause(1)}[1F EF B7 01][1F E8 FF][1F 15 6A 00 A3 02 01][1F 61][1F ED][1F E5 FF][1F 1F B7 01 06][1F E1 1B 04 B4][19 10 01]{rtoarg}{window_open(1)}@WHEN YOU defeated THE Starman DX, THE Stonehenge BASE ceased functioning.[03]{window_closeall}{set(flag 70)}{set(flag 126)}{set(flag 51)}{set(flag 55)}{set(flag 766)}{isset(flag 219)}[1B 02 {e(data_50.l_0xc9992f)}]{set(flag 538)}{music_resume}" eob goto(l_0xc92c70)
+
+l_0xc92c70:
+    "[1F 41 05]{set(flag 11)}[1F F1 29 04 23 01][1F 15 6A 00 24 01 01]" call(data_52.l_0xc9b4b8) "[1F EB FF 06]" call(data_33.l_0xc7dd6b) "{set(flag 542)}{music_resume}[1F F1 40 04 25 01][1F EE 40 04][1F E8 FF][1F 61][1F ED][1F E5 FF][1F 21 59][1F 15 05 01 26 01 01]{pause(1)}[1F EF 05 01][1F E8 FF][1F 61][1F E7 05 01]" call(l_0xc92dee) "[1F EA 05 01][1F 61][1F 15 27 01 27 01 01][1F 61][1F E7 05 01][06 D9 00 {e(l_0xc92d92)}]{set(flag 543)}{unset(flag 542)}{window_open(1)}@H...{pause(5)} h...{pause(1)} HERE IT coooomes!" next
+    "{window_closeall}" call(data_21.l_0xc685ad) "[1B 03 {e(l_0xc92dde)}][1F F2 27 01 7B 02]{pause(60)}{window_open(1)}@OH, MAN!" next
+    "@I thought YOU GUYS WERE JUST everyday LITTLE kids," next
+    "@BUT YOU defeated THE Kraken!" next
+    "@I ALSO HELPed IN THE battle..." next
+    "@I threw MY slippers AT THE beast...{pause(20)}  MAYbe YOU didn'T notice.{wait}{window_closeall}{pause(1)}" goto(l_0xc92d92)
+
+l_0xc92d92:
+    "[1F EA 05 01][1F 61][1F ED][1F E5 FF][1F 21 5A][1F 15 D4 00 28 01 01]{pause(1)}[1F EF D4 00][1F E8 FF][1F 61][1F 15 6A 00 29 01 01]{pause(1)}[1F EF 6A 00][1F EC FF 01][1F 61][1F ED]{unset(flag 542)}{unset(flag 543)}[1F 07 03]{pause(60)}{music_resume}{unset(flag 11)}[1F 41 06]{set(flag 217)}" eob
+
+l_0xc92dde:
+    "[1F ED][1F EC FF 01]{unset(flag 542)}{unset(flag 11)}[1F 41 06]" eob
+
+l_0xc92dee:
+    "{window_open(1)}@WA{pause(5)}A{pause(5)}A{pause(5)}AIT!  Wait!{pause(15)}  Wait..." next
+    "@I NEED TO stop THE boat." next
+    "@IT'S BEEN A long TIME SINCE I WAS OUT ON THE open sea,{pause(20)} SO I FEEL seasick..." next
+    "@OH, MAN, WHAT AM I GOING TO DO?{pause(15)}  A sailor WHO gets seasick?" next
+    next
+    "{pause(60)}" linebreak
+    "@SO HOW COME YOU GUYS ARE ALL RIGHT?" next
+    "[06 49 00 {e(l_0xc92f88)}][06 11 00 {e(l_0xc92fb4)}]" goto(l_0xc92e9e)
+
+l_0xc92e9e:
+    "@SO... THAT bald GUY over THERE..." next
+    "@YOUR BUDDY, RIGHT?...{pause(20)}  He came FROM Dalaam?" next
+    "@YOU GUYS MUST BE QUITE THE adventurers!" next
+    "[06 BB 00 {e(l_0xc92f88)}]@AREN'T THERE times WHEN YOU'D JUST LIKE TO GO BACK home?" next
+    "@SO, YOU'RE NOT SOME mama'S boy..." next
+    "@WELL, IT WOULDN'T HURT YOU TO GO BACK AND visit ONCE IN A WHILE." next
+    "[1D 05 FF FD][1B 02 {e(l_0xc92f88)}]@HEY, THAT'S AN awfully strange carrot.{pause(20)}  WHAT KIND OF bunny WOULD EAT THAT?" next
+    goto(l_0xc92f88)
+
+l_0xc92f88:
+    "@Hahaha!{pause(20)}  I'M feeling MUCH BETTER NOW!" next
+    "@Anchors aweigh![03]{window_closeall}" eob
+
+l_0xc92fb4:
+    "[06 14 01 {e(l_0xc92e9e)}]" goto(l_0xc92f88)
+
+l_0xc92fc0:
+    "[06 56 01 {e(l_0xc9310c)}][06 07 00 {e(l_0xc92fd3)}]" call(data_39.l_0xc87202) goto(l_0xc92fd3)
+
+l_0xc92fd3:
+    "[06 98 00 {e(l_0xc92fdb)}]" goto(l_0xc92fda)
+
+l_0xc92fda:
+    eob
+
+l_0xc92fdb:
+    "[06 06 00 {e(l_0xc93005)}][06 05 00 {e(l_0xc930f7)}][06 04 00 {e(l_0xc930f7)}][06 03 00 {e(l_0xc930f7)}][06 02 00 {e(l_0xc92fda)}]{set(flag 2)}{sound(105)}" eob
+
+l_0xc93005:
+    "{sound(110)}{pause(180)}{window_open(1)}{set(flag 342)}" call(data_39.l_0xc87280) "{window_closetop}{pause(1)}{sound(121)}[1F F1 77 04 7B 02][1F F1 82 04 7B 02]" eob
+
+l_0xc93029:
+    "[06 56 01 {e(l_0xc9310c)}][06 98 00 {e(l_0xc93038)}]" eob
+
+l_0xc93038:
+    "[06 06 00 {e(l_0xc930f7)}][06 05 00 {e(l_0xc930f7)}][06 04 00 {e(l_0xc930f7)}][06 03 00 {e(l_0xc92fda)}][06 02 00 {e(l_0xc93060)}]" goto(l_0xc930f7)
+
+l_0xc93060:
+    "{set(flag 3)}{sound(106)}" eob
+
+l_0xc93067:
+    "[06 56 01 {e(l_0xc9310c)}][06 98 00 {e(l_0xc93076)}]" eob
+
+l_0xc93076:
+    "[06 06 00 {e(l_0xc930f7)}][06 05 00 {e(l_0xc930f7)}][06 04 00 {e(l_0xc92fda)}][06 03 00 {e(l_0xc93097)}]" goto(l_0xc930f7)
+
+l_0xc93097:
+    "{set(flag 4)}{sound(107)}" eob
+
+l_0xc9309e:
+    "[06 56 01 {e(l_0xc9310c)}][06 98 00 {e(l_0xc930ad)}]" eob
+
+l_0xc930ad:
+    "[06 06 00 {e(l_0xc930f7)}][06 05 00 {e(l_0xc92fda)}][06 04 00 {e(l_0xc930c7)}]" goto(l_0xc930f7)
+
+l_0xc930c7:
+    "{set(flag 5)}{sound(108)}" eob
+
+l_0xc930ce:
+    "[06 56 01 {e(l_0xc9310c)}][06 98 00 {e(l_0xc930dd)}]" eob
+
+l_0xc930dd:
+    "[06 06 00 {e(l_0xc92fda)}][06 05 00 {e(l_0xc930f0)}]" goto(l_0xc930f7)
+
+l_0xc930f0:
+    "{set(flag 6)}{sound(109)}" eob
+
+l_0xc930f7:
+    "{sound(74)}{unset(flag 6)}{unset(flag 5)}{unset(flag 4)}{unset(flag 3)}{unset(flag 2)}{pause(120)}" eob
+
+l_0xc9310c:
+    eob
+
+l_0xc9310d:
+    "@(THE door OF THE pyramid IS firmly sealed...)" end
+
+l_0xc9312e:
+    "[06 5B 01 {e(l_0xc93180)}]{window_open(1)}@(SOMEONE MUST HAVE stepped ON A switch!)" next
+    "{sound(117)}@(IT sounds LIKE SOMETHING UP above IS moving.){wait}{window_closeall}{sound(114)}{set(flag 347)}" eob
+
+l_0xc93180:
+    eob
+
+l_0xc93181:
+    "[06 5C 01 {e(l_0xc93234)}]@(THERE IS SOMETHING ON THE platform." next
+    "@DO YOU WANT TO GET IT?)" linebreak
+    call(data_33.l_0xc7dd4f) "[11]{clearline}[09 02 {e(l_0xc931d3)} {e(l_0xc931b7)}]" goto(l_0xc931b7)
+
+l_0xc931b7:
+    "@(Wasn'T IT THE WHOLE reason YOU came HERE?)" end
+
+l_0xc931d3:
+    "[1D 03 FF][1B 02 {e(l_0xc931f1)}][1D 0E 00 AF]" call(data_33.l_0xc7dcb6) "{wait}{set(flag 348)}{pause(10)}[1F 1E AB 04 06]" eob
+
+l_0xc931f1:
+    "@(IT'S unbelievable THAT YOU WOULD GET THIS far," next
+    "@AND NOT claim YOUR prize JUST because YOU HAVE TOO MUCH STUFF.)" end
+
+l_0xc93234:
+    goto(data_32.l_0xc7c59e)
+
+l_0xc93239:
+    end
+
+l_0xc9323b:
+    "@(THIS casket seems A LITTLE suspicious...)" end
+
+l_0xc93258:
+    "{sound(99)}[1F 15 A9 00 3E 01 01]      [1F 61][1F 1F A9 00 06][1F 15 62 00 08 00 01][19 24 62 00 01 04 00][1F E4 62 00 00]" call(data_05.l_0xc5739f) "[1F 12 04][1F 15 04 00 3F 01 01]   [1F 61][1F E7 04 00]" goto(data_05.l_0xc573dc)
+
+l_0xc9329b:
+    call(l_0xc932f6) "[1F EA 04 00]                        [1F 61][1F E7 04 00][1F E4 04 00 01]" call(data_05.l_0xc5749a) "[1F 1F 62 00 06] {sound(99)}[1F 15 A9 00 40 01 01][1F 1F 04 00 06]              [1F 15 A9 00 41 01 01][1F 61][19 26 08]{unset(flag 11)}" call(data_33.l_0xc7de60) "[1D 05 04 AF][1B 02 {e(data_50.l_0xc9992f)}]{set(flag 691)}[1D 01 04 AF]" eob goto(l_0xc932f6)
+
+l_0xc932f6:
+    "[1F E4 04 00 01]{window_open(1)}@IT IS important THAT I study AND learn THE <Starstorm>..." next
+    "@IT WILL BE MOST HELPful TO US." next
+    "@...ONCE I learn IT,{pause(15)} BE meet UP WITH YOU, [1C 02 01]." next
+    "@Trust ME...{pause(20)}  I WILL SEE YOU AGAIN.[03]{window_closeall}{set(flag 17)}" eob
+
+l_0xc93378:
+    "[1F 21 9F]{pause(1)}[19 26 08][02]{pause(20)}{window_open(1)}@Guargh!{pause(20)}  OH NO!  I... AM..." next
+    "@getting caught IN THE palm TREES!{pause(20)}  Mmm... I CANNOT move." next
+    "@WELL,{pause(20)} IF I CANNOT move, IT IS OKAY." next
+    "[19 10 01]{rtoarg}@[1C 02 00], IT MAKES ME sad," next
+    "@BUT I MUST SAY goodbye HERE,{pause(20)} AT MY eternal resting PLACE.[03]{window_closeall}{pause(20)}[1F 12 0A][1F 17 80 04 08 00 01]{set(flag 274)}" call(data_33.l_0xc7de60) "{unset(flag 756)}{sound(17)}{unset(flag 662)}[1F E8 FF]{pause(20)}{sound(5)}" call(data_33.l_0xc7dd6b) "{music_resume}" eob goto(l_0xc9344f)
+
+l_0xc9344f:
+    "[06 DA 00 {e(l_0xc934e4)}]{window_open(1)}[06 97 00 {e(l_0xc934a4)}]@I believe IT IS impossible FOR ME TO move FROM THIS spot." next
+    "@DO NOT worry ABOUT ME...{pause(20)}  PLEASE continue ON.{wait}{window_closeall}" eob
+
+l_0xc934a4:
+    "@A submarine?" next
+    "@I believe...{pause(15)} THAT I HAVE ONE IN MY old vehicle collection." next
+    "@PLEASE enter...{wait}{window_closeall}{pause(1)}" goto(l_0xc934e4)
+
+l_0xc934e4:
+    "[1F 21 9F]" call(data_52.l_0xc9b112) eob
+
+l_0xc934ed:
+    "{set(flag 11)}[1F 41 05][1F E5 FF][1F 07 03][1F 15 6A 00 79 02 01][1F 61]{pause(60)}{window_open(1)}@([1C 02 01] AND HIS FRIENDS carried OUT THE submarine THAT [1C 02 03] fixed.)[03]{window_closeall}[1F EB FF 06][1F 15 F5 00 2A 01 FF][1F 21 5B][1F E7 F5 00]" call(data_33.l_0xc7dd6b) "{set(flag 542)}{music_resume}[1F EF F5 00][1F E8 FF][1F EA F5 00][1F 61][1F ED][1F E5 FF][1F 15 F5 00 2B 01 FF][1F 21 5C]                               [1F EF F5 00][1F E8 FF][1F 61]                                              [1F ED][1F E5 FF]" call(data_33.l_0xc7dd6b) "{unset(flag 542)}{music_resume}[1F EC FF 01][1F 15 6A 00 2C 01 01]       " call(data_52.l_0xc9b4b8) "{unset(flag 11)}{set(flag 218)}{unset(flag 762)}[19 26 0A][1F 41 06]" eob goto(l_0xc935b1)
+
+l_0xc935b1:
+    "[1F E1 06 03 78]" eob
+
+l_0xc935b7:
+    "{window_open(1)}@HEY, YOU!{pause(20)}  I HAVE A HAPPY LITTLE question FOR YOU..." next
+    "@....." next
+    "@" call(data_33.l_0xc7e77d) "..." next
+    "@" call(data_33.l_0xc7e77d) "," next
+    "@ARE YOU SURE THIS IS THE correct PLAYER'S name?" next
+    "@IF IT'S NOT RIGHT,{pause(15)} YOU CAN change IT...[03]{window_closeall}" goto(l_0xc93625)
+
+l_0xc93625:
+    "[1F 07 02]{pause(30)}{music(2)}[1F 41 03][1F 07 02]{pause(30)}{music_resume}{window_open(1)}@" call(data_33.l_0xc7e77d) "," next
+    "@ARE YOU SURE IT'S WHAT YOU WANT?" next
+    "@ARE YOU HAPPY WITH THE name?" linebreak
+    "[19 02]Yes[02] [19 02]NO[02][1C 07 02][11]{clearline}[09 02 {e(l_0xc93696)} {e(l_0xc93679)}]" goto(l_0xc93679)
+
+l_0xc93679:
+    "@HERE'S YOUR CHANCE TO change IT...[03]{window_closeall}" goto(l_0xc93625)
+
+l_0xc93696:
+    "@ARE YOU absolutely certain?" linebreak
+    "[19 02]Yes[02] [19 02]NO[02][1C 07 02][11]{clearline}[09 02 {e(l_0xc936ca)} {e(l_0xc93679)}]" goto(l_0xc93679)
+
+l_0xc936ca:
+    "@Yeah, I thought THAT YOU HAD made UP YOUR MIND...{wait}{window_closeall}" eob
+
+l_0xc936e6:
+    "[06 99 00 {e(l_0xc9378a)}][06 9B 00 {e(l_0xc9370d)}]@.....{pause(20)}" linebreak
+    "  Shy...{pause(15)}" linebreak
+    "  THAT WE ARE..." end
+
+l_0xc9370d:
+    "@POWERFUL...{pause(20)} I..." next
+    "@SO... sHOW...{pause(30)} EVERYONE...[03]{window_closeall}[1F 16 EA 04 03][1F F1 EF 04 54 02][1F 61][1F E6 EF 04]{window_open(1)}@Hu{pause(15)}u{pause(5)}u{pause(1)}UP!{pause(15)}  I GOT IT!{pause(15)}  I GOT IT!  Eeeee yeah!!![03]{window_closeall}[1F E9 EF 04][1F 61][1F 1E EF 04 06]{sound(121)}{set(flag 153)}" eob
+
+l_0xc9378a:
+    "@MY... power...{pause(20)} awe-inspiring!" end
+
+l_0xc937a3:
+    "{window_open(1)}@HEY!{pause(15)}  HEY!...  TALK TO ME!{pause(20)}" linebreak
+    "  HEY, HEY, HEY!{pause(5)}" linebreak
+    "  Heeeeeey!!{wait}{window_closeall}" eob
+
+l_0xc937d9:
+    "@I'M [1C 02 01]...@IT'S BEEN A long road getting HERE...@Soon, BE BE...@Soon, BE BE...@Soon, BE BE...@WHAT WILL happen TO US?@W...WHAT'S happening?@MY thoughts ARE BEING written OUT ON THE wall...@OR ARE they?" eob
+
+l_0xc93853:
+    "@WELCOME!" next
+    "[06 49 00 {e(l_0xc939b9)}]@WOULD YOU LIKE ME TO TELL YOU ABOUT Twoson?" linebreak
+    "[19 02]Yes[02] [19 02]NO[02][1C 07 02][11]{clearline}[09 02 {e(l_0xc938a6)} {e(l_0xc93891)}]" goto(l_0xc93891)
+
+l_0xc93891:
+    "@IT'S TOO MUCH trouble FOR ME TOO." end
+
+l_0xc938a6:
+    "@Twoson HAS A modern, clean hotel." next
+    "@THERE IS A hospital AND THE WONDERFUL Chaos Theater." next
+    "@THERE IS THE Polestar preschool,{pause(15)} AND A NICE bus station." next
+    "@IF YOU'RE curious,{pause(15)} YOU MIGHT WANT TO check OUT Burglin Park.{pause(20)}  IT'S exciting." next
+    "@East OF THE town,{pause(15)} YOU FIND THE Peaceful Rest Valley." next
+    "@ON THE OTHER side OF THE valley IS HAPPY-HAPPY Village." next
+    "@THERE'S ALSO A PIZZA parlor." next
+    "@DO YOU WANT TO KNOW ANYTHING ELSE?" next
+    "{pause(60)}" linebreak
+    "@WELL, tee hee,{pause(15)} I DON'T KNOW ANYTHING ELSE." end
+
+l_0xc939b9:
+    "@I'VE BEEN giving OUT info ABOUT Twoson FOR years NOW." next
+    "@BE quit THIS job AND BE, tee hee,{pause(15)} GET married." end
+
+l_0xc93a00:
+    "@Burglin Park seems KIND OF dangerous,{pause(15)} BUT THERE'S SOME GREAT STUFF THERE." end
+
+l_0xc93a2e:
+    "[06 7E 02 {e(l_0xc93ac1)}][06 08 03 {e(l_0xc93ac1)}][06 0C 00 {e(l_0xc93a82)}][06 0D 00 {e(l_0xc93a82)}]@I HEAR THAT A girl named [1C 02 02] WAS kidnapped" next
+    "@WHILE HELPing OUT AT THE Polestar preschool." end
+
+l_0xc93a82:
+    "{counter(2)}" call(data_33.l_0xc7dc7f) "[1B 03 {e(l_0xc93ac1)}]@I heard THAT YOU, [1C 02 02],{pause(15)} beat UP THE kidnapper.{pause(15)}  YOU'RE MY FAVORITE!" end
+
+l_0xc93ac1:
+    "@I heard THAT [1C 02 02] beat UP THE kidnapper.{pause(20)}  She'S MY FAVORITE!" end
+
+l_0xc93aed:
+    "[06 0D 00 {e(l_0xc93b33)}][06 0C 00 {e(l_0xc93b33)}]@I saw SOME weird BAD GUY following [1C 02 02].{pause(20)}  THIS GUY GAVE ME THE creeps." end
+
+l_0xc93b33:
+    "@Kidnapping IS wrong!" next
+    "@BE BE careful NOT TO kidnap ANYONE!" end
+
+l_0xc93b60:
+    "[06 0C 00 {e(l_0xc93ba4)}][06 0D 00 {e(l_0xc93ba4)}]@I SEE THAT YOU'RE young BUT HAVE HAD SOME adventures." next
+    "@I THINK THAT [1C 02 02] WOULD BE A GOOD FRIEND FOR YOU." end
+
+l_0xc93ba4:
+    "{counter(1)}" call(data_33.l_0xc7dc7f) "[1B 03 {e(l_0xc93be3)}]{counter(2)}" call(data_33.l_0xc7dc7f) "[1B 03 {e(l_0xc93be3)}]@JUST AS I thought,{pause(15)} YOU two MAKE such A NICE couple!" end
+
+l_0xc93be3:
+    "{counter(2)}" call(data_33.l_0xc7dc7f) "[1B 03 {e(l_0xc93c38)}]@JUST AS I thought,{pause(15)} YOU two MAKE such A NICE couple!" next
+    "@WELL, I THINK YOU'RE cute..." next
+    "@BUT I'M near-sighted, TOO..." end
+
+l_0xc93c38:
+    "[19 10 01]{rtoarg}@MY grandson IS playing A GAME called <EarthBound.>" next
+    "@He'S NOW talking TO A plain,{pause(15)} old lady IN Twoson." next
+    "@I heard THAT THE GAME HAS SOME messages THAT ARE JUST THERE FOR fun." end goto(l_0xc93ca7)
+
+l_0xc93ca7:
+    "[06 44 00 {e(l_0xc93d19)}]@IF YOU GO TO THE east,{pause(15)} YOU COULD RUN INTO trouble." next
+    "@Peaceful Rest Valley AND HAPPY-HAPPY Village ARE waiting FOR YOU." next
+    "@I'VE ALSO heard THAT THERE ARE UFO'S IN THE Peaceful Rest Valley." end
+
+l_0xc93d19:
+    "@WELL, MY thoughts ON happiness HAVE CHANGED..." end
+
+l_0xc93d31:
+    "[06 44 00 {e(l_0xc93d91)}]@People IN HAPPY-HAPPY Village ARE fanatical ABOUT A strange religion." next
+    "@MAYbe they'VE GOT SOME sort OF BAD fever.{pause(20)}  BE careful." end
+
+l_0xc93d91:
+    "@I'M GLAD TO SEE YOU SO healthy." end
+
+l_0xc93da9:
+    "[06 0D 00 {e(l_0xc93dec)}][06 0C 00 {e(l_0xc93dec)}]@(THERE WAS A kidnapping!" next
+    "@Believe ME,{pause(15)} EVEN THOUGH I'M JUST A dog.{pause(20)}" linebreak
+    "  Woof!)" end
+
+l_0xc93dec:
+    "@(YOU'RE FANTASTIC...YOU EVEN TAKE TIME TO TALK TO animals.)" end
+
+l_0xc93e16:
+    call(data_12.l_0xc5d2b7) eob
+
+l_0xc93e1c:
+    "[06 9E 02 {e(l_0xc93f69)}]@I own AN antique SHOP." next
+    "@NO ONE IS BUYING OR SELLING ANYTHING," next
+    "@SO I WAS thinking OF SELLING THE <FOR Sale> Sign THAT sits IN front OF ME." next
+    "@IT'S only 98 dollars.{pause(20)}  PLEASE BUY IT." linebreak
+    "{open_wallet}  [19 02]Yes[02]  [19 02]NO[02][1C 07 02][11]{clearline}[09 02 {e(l_0xc93ed2)} {e(l_0xc93eba)}]" goto(l_0xc93eba)
+
+l_0xc93eba:
+    "@I bet YOU'LL regret NOT BUYING IT." end
+
+l_0xc93ed2:
+    "[1D 14 62 00 00 00][1B 03 {e(l_0xc93f2e)}][1D 03 FF][1B 02 {e(l_0xc93f51)}][1D 0E 00 A3]{store_registers}[1D 09 62 00]{open_wallet}{sound(120)}{pause(1)}@IF YOU WANT TO SELL SOMETHING,{pause(15)} USE THIS <FOR Sale> Sign." next
+    "@Customers WILL flock TO YOU.{wait}{set(flag 670)}" eob
+
+l_0xc93f2e:
+    "@OH, YOU CAN'T BUY IT 'CAUSE YOU'RE POOR.{pause(20)}  THAT'S TOO BAD." end
+
+l_0xc93f51:
+    "@I CAN'T HELP YOU IF YOU'RE CARRYING TOO MANY THINGS..." end
+
+l_0xc93f69:
+    "@SO, DID THE <FOR Sale> Sign HELP YOU?" next
+    "@Yeah,{pause(15)} I WAS THE ONE THAT sold IT TO YOU." end
+
+l_0xc93fa0:
+    "@HEY,{pause(15)} WHY DON'T YOU BUY THE WORLD'S greatest Ruler." linebreak
+    "[19 02]Yes[02] [19 02]NO[02][1C 07 02][11]{clearline}[09 02 {e(l_0xc93ffa)} {e(l_0xc93fd8)}]" goto(l_0xc93fd8)
+
+l_0xc93fd8:
+    "@DO YOU THINK IT'S hot?{pause(20)}  LOOK,{pause(15)} I didn'T steal IT..." end
+
+l_0xc93ffa:
+    "[1D 0A 8C]{swap}@THANK YOU!{pause(20)}" linebreak
+    "  THAT'S [1C 0A 00 00 00 00] clams!" linebreak
+    "{store_registers}{open_wallet}{open_hp}[19 02]Yes[02] [19 02]NO[02][1C 07 02][11]{clearline}[09 02 {e(l_0xc9403e)} {e(l_0xc93fd8)}]" goto(l_0xc93fd8)
+
+l_0xc9403e:
+    "{load_registers}[1D 14 00 00 00 00][1B 03 {e(l_0xc94077)}][1D 03 FF][1B 02 {e(l_0xc94096)}][1D 0E 00 8C]{load_registers}[1D 09 00 00]{open_wallet}{sound(120)}@HERE YOU GO,{pause(15)} ONE Ruler!" end
+
+l_0xc94077:
+    newline
+    "@YOU SAID yes,{pause(15)} EVEN THOUGH YOU NEED A lot MORE MONEY." end
+
+l_0xc94096:
+    "@YOU SAID <yes> - THAT'S short AND TO THE POINT.{pause(20)}  BUT YOU DON'T HAVE ANY MORE room..." next
+    "@GET rid OF SOMETHING AND COME BACK.{pause(20)}  BE BE HERE." end
+

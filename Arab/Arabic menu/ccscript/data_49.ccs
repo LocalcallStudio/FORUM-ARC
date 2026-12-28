@@ -1,0 +1,574 @@
+/*
+ * EarthBound Text Dump
+ * TIME: 18:05:00 - 09/08/2026
+ * Generated using CCScriptWriter.
+ */
+
+command e(label) "{long label}"
+
+// Text Data
+l_0xc9720d:
+    "@69{pause(15)}  68{pause(15)}  67{pause(15)}  66{pause(15)}  65{pause(15)}  64{pause(15)}  63..." next
+    "@WHAT?{pause(15)}  IS THIS A SPECIAL hobby OF yours?  YOU LIKE watching people count backwards?" next
+    "@62{pause(15)}  61{pause(15)}  60{pause(15)}  59...{wait}{set(flag 167)}" eob
+
+l_0xc97289:
+    "@9{pause(5)}  8{pause(5)}  7{pause(1)}  6  5  4  3  2  1  0..." linebreak
+    "  Baboooooooom!!" next
+    "@Wow!{pause(20)}  I scared myself.{wait}{set(flag 168)}" eob
+
+l_0xc972d8:
+    "@I GOT surprised." end
+
+l_0xc972e7:
+    "@I spy WITH MY LITTLE eye...{pause(15)}" linebreak
+    "  Allakazam!" next
+    "@I SEE A country IN SUMMER AND A BIG silver ball." next
+    "@YOU'RE burnt,{pause(15)} BUT YOU'RE FINE." next
+    "@...THAT IS WHAT I SEE." end
+
+l_0xc9734a:
+    "@Ha!  EVERYONE IS SOMEONE!" next
+    "@DON'T YOU THINK SO?" linebreak
+    "[19 02]Yes[02][19 02]NO[02][1C 07 02][11]{clearline}[09 02 {e(l_0xc97394)} {e(l_0xc9737f)}]" goto(l_0xc9737f)
+
+l_0xc9737f:
+    "@Wa ha ha!" next
+    "@...He he he...!" end
+
+l_0xc97394:
+    "@Moo{pause(5)} nsi{pause(5)} dem{pause(1)} oons{pause(1)} ide." end
+
+l_0xc973b1:
+    "@I WILL send YOU first AND THEN, YOU SECOND..." next
+    "@TO THE hospital.[03]{window_closeall}{pause(1)}[1F 21 08]" eob
+
+l_0xc973e4:
+    "@[1C 01 08]'S HP drops TO 0!" next
+    "@[1C 01 34]'S HP drops TO 0!" end
+
+l_0xc9740a:
+    "@WELCOME TO Moonside." next
+    "@Wecomel TO Soonmide." next
+    "@Moonwel ot cosidme." end
+
+l_0xc9743d:
+    "@HOW ABOUT I sharpen YOU?" next
+    "@I JUST love sharpening." linebreak
+    "  YOU DON'T WANT ME TO sharpen?" next
+    "@Sidem{pause(5)} oonsi{pause(5)} demoon." linebreak
+    "  Welc welc omewelc omeome." end
+
+l_0xc9749e:
+    "@HEY!  Parking meters!" linebreak
+    "  AND YOU'RE walking AROUND!" next
+    "@Ha ha ha... THAT'S SO funny." next
+    "@Wwwweeelcome COME TO Mmmmmoooonsiddeee." end
+
+l_0xc974f4:
+    "[06 A5 00 {e(l_0xc97554)}]@I'M REALLLY busy DOING NOTHING, SO I DON'T HAVE TIME TO TALK TO YOU." next
+    "@IF YOU NEED SOMETHING, TALK TO MY PARTNER." next
+    "@He'S RIGHT over THERE... SEE?" next
+    "@YOU mean YOU CAN'T SEE him?" end
+
+l_0xc97554:
+    "@WHAT THE...?" linebreak
+    "  YOU'RE LOOKING FOR SOME KIND OF door?" next
+    "@WELL, YOU'RE NOT GONNA FIND ONE!" next
+    "@SO, GET OUT OF MY face, LOSER..." next
+    "@I HAVE NO patience WHEN people interrupt ME WHILE I'M busy DOING NOTHING.[03]{window_closeall}{pause(1)}[1F 21 07]" eob
+
+l_0xc975cc:
+    "@CAN YOU SEE ME?" linebreak
+    "[19 02]Yes[02][19 02]NO[02][1C 07 02][11]{clearline}[09 02 {e(l_0xc9763a)} {e(l_0xc975f1)}]" goto(l_0xc975f1)
+
+l_0xc975f1:
+    "@Ha ha." linebreak
+    "  YOU CAN, HUH?" next
+    "@He he.  YOU'VE become A REAL Moonsidian, HAVEN'T YOU?{wait}{set(flag 165)}[1F 66 01 20 89 76 C9 00][1F 41 05]{set(flag 11)}" eob
+
+l_0xc9763a:
+    "@Ha ha." linebreak
+    "  YOU CAN'T?" next
+    "@YOU'RE definitely NOT FROM AROUND HERE." next
+    "@Hee hee.  GET GOING NOW.{pause(20)}  HERE'S YOUR hat, WHAT'S YOUR HURRY..." end
+
+l_0xc97689:
+    "{window_open(1)}@He he ha!  IT'S ME!{pause(20)}  YOU CAN SEE ME, RIGHT?" next
+    "@THERE'S SOMETHING interesting ABOUT YOU, SO I'M GOING TO follow YOU." next
+    "@DON'T worry, THOUGH...  Heh heh..." next
+    "@IF YOU GET INTO A fight,{pause(20)} BE stay OUT OF IT...{wait}[1F 66 01 21 05 77 C9 00]{window_closetop}" eob
+
+l_0xc97705:
+    "{window_open(1)}@Heh heh." linebreak
+    "  YOU CAN'T SEE ME... RIGHT?{wait}[1F 66 01 22 28 77 C9 00]{window_closetop}" eob
+
+l_0xc97728:
+    "{window_open(1)}@Hyuk huyk." linebreak
+    "  HEY!" next
+    "@DON'T YOU wish YOU HAD A gold tooth LIKE mine?" next
+    "@GIVE ME A smile!  Heh heh{wait}[1F 66 01 23 80 77 C9 00][1F 66 02 24 A8 77 C9 00]{window_closetop}" eob
+
+l_0xc97780:
+    "{window_open(1)}@*Grin*Grin*." next
+    "@Heh heh.{wait}[1F 67 02][1F 66 01 25 D1 77 C9 00]{window_closetop}" eob
+
+l_0xc977a8:
+    "{window_open(1)}@*Smile*Smile*" next
+    "@Heh heh.{wait}[1F 67 01][1F 66 01 26 D1 77 C9 00]{window_closetop}" eob
+
+l_0xc977d1:
+    "{window_open(1)}@UH... Heh heh...{pause(20)}" linebreak
+    "  Yo!" next
+    "@DON'T YOU THINK MY eyebrows rock?" next
+    "@Check'em OUT... they'RE connected!{wait}{window_closetop}[1F 41 06]{unset(flag 11)}" eob
+
+l_0xc97823:
+    "[06 A5 00 {e(l_0xc978aa)}]@THE Mani Mani Statue IS UP ahead,{pause(15)} BUT I'M GOING TO stop YOU RIGHT HERE." next
+    "@DON'T EVEN THINK ABOUT getting past ME," next
+    "@'CAUSE YOU AREN'T WITH A GUY" next
+    "@whose eyebrows ARE connected AND WHO ALSO HAS A gold tooth.{wait}{set(flag 774)}" eob
+
+l_0xc978aa:
+    "@THE Mani Mani Statue IS UP ahead, BUT I'M GOING TO stop YOU RIGHT HERE." next
+    "@Huzzah!{pause(20)}" linebreak
+    "  YOU REALLLY surprised ME!" next
+    "@YOU'RE THE MAN whose eyebrows ARE connected AND WHO HAS A gold tooth!" next
+    "@HOW ABOUT WE dump THESE kids AND GO GET SOMETHING TO drink!?[03][1F F1 74 05 62 01][1F 61]{set(flag 63)}" eob
+
+l_0xc9794b:
+    "@(IT IS A golden statue THAT YOU HAVE seen before.)[03]" call(data_21.l_0xc68583) "[1B 03 {e(data_21.l_0xc683de)}]{pause(1)}" call(data_22.l_0xc69082) "[1F F1 7E 05 7B 02]{set(flag 59)}{set(flag 75)}[1F 21 9A][1F 41 05][1F E5 FF]{pause(20)}" goto(l_0xc97990)
+
+l_0xc97990:
+    "{window_open(1)}@(THE Mani Mani statue WAS actually A DEVICE THAT created illusions." next
+    "@THE illusion DEVICE WAS destroyed.){wait}{window_closeall}[19 26 05][1F E8 FF]" eob goto(l_0xc979e5)
+
+l_0xc979e5:
+    "@Bones ARE GREAT!{pause(20)}" linebreak
+    "  DO YOU LIKE bones, TOO?" next
+    "[19 02]Yes[02][19 02]NO[02][1C 07 02][11]{clearline}[09 02 {e(l_0xc97a35)} {e(l_0xc97a1d)}]" goto(l_0xc97a1d)
+
+l_0xc97a1d:
+    "@YOU LIKE bones?{pause(20)}" linebreak
+    "  Bone bone bone." end
+
+l_0xc97a35:
+    "@YOU DON'T LIKE bones?{pause(20)}" linebreak
+    "  Bone Bone Bone." end
+
+l_0xc97a51:
+    "@DO YOU KNOW whose bones ARE ON display HERE?" next
+    "@THE answer IS...{pause(30)} YOUR bones." next
+    "@MY bones." next
+    "@Bone'S bones." next
+    "@Bone bone bone." end
+
+l_0xc97aa4:
+    call(data_21.l_0xc680e2) eob
+
+l_0xc97aaa:
+    "[19 10 01]{rtoarg}@WOULD YOU LIKE TO stay overnight?@THANK YOU FOR ALWAYS giving such generous tips!" next
+    "@...OH, EXCUSE ME,{pause(15)} I HAVEN'T gotten ANY tips FROM YOU." end goto(l_0xc97b06)
+
+l_0xc97b06:
+    call(data_43.l_0xc900e8) eob
+
+l_0xc97b0c:
+    call(data_43.l_0xc9007f) eob
+
+l_0xc97b12:
+    "@DON'T DO ANYTHING TO ME!" linebreak
+    "  I AM... I AM NOT Monotoli![03][1F 1E 73 05 09]{pause(120)}{set(flag 631)}" eob
+
+l_0xc97b35:
+    "@WELCOME TO Moonside!" linebreak
+    "  WHY DID YOU COME TO Moonside?" next
+    "@HOW long ARE YOU staying IN Moonside?" end
+
+l_0xc97b6b:
+    "[19 1F]{swap}[19 21 00]{result_is(2)}[1B 03 {e(l_0xc97c30)}][19 25 00][1B 03 {e(l_0xc97bc4)}][1D 20][1B 03 {e(l_0xc97bab)}]" newline
+    "@{user} took" linebreak
+    "  THE [1C 05 00] OUT AND" next
+    "@{target} ate IT.{sound(68)}[03]" eob goto(l_0xc97bab)
+
+l_0xc97bab:
+    newline
+    "@{user}[19 1F]{swap} ate" linebreak
+    "  THE [1C 05 00].{sound(68)}[03]{pause(1)}" eob goto(l_0xc97bc4)
+
+l_0xc97bc4:
+    "{swap}{store_registers}[1D 20][1B 03 {e(l_0xc97c06)}]" newline
+    "{store_registers}@{user} took" linebreak
+    "  THE [1C 05 00]," next
+    "[19 1F]{swap}  used IT ON" linebreak
+    "  [1C 05 00] AND" next
+    "@{target} ate IT.{sound(68)}{pause(1)}[03]" eob goto(l_0xc97c06)
+
+l_0xc97c06:
+    newline
+    "@{user} took" linebreak
+    "  THE [1C 05 00]" next
+    "[19 1F]{swap}@AND used IT ON" linebreak
+    "  THE [1C 05 00].{sound(68)}{pause(1)}[03]" eob goto(l_0xc97c30)
+
+l_0xc97c30:
+    "[1D 20][1B 03 {e(l_0xc97c5f)}]" newline
+    "@{user}[19 1F]{swap} took" linebreak
+    "  THE [1C 05 00]" next
+    "@AND {target} drank IT.{sound(68)}{pause(1)}[03]" eob goto(l_0xc97c5f)
+
+l_0xc97c5f:
+    newline
+    "@{user}[19 1F]{swap} drank" linebreak
+    "  THE [1C 05 00].{sound(68)}{pause(1)}[03]" eob goto(l_0xc97c7b)
+
+l_0xc97c7b:
+    newline
+    "@" call(data_33.l_0xc7e6d7) "[19 1F]{swap} ate" linebreak
+    "  THE [1C 05 00] together.{sound(68)}{pause(1)}[03][02][1D 20][1B 02 {e(l_0xc97cb0)}]" newline
+    "@IT WAS PRETTY GOOD.[03]" goto(l_0xc97cb0)
+
+l_0xc97cb0:
+    eob
+
+l_0xc97cb1:
+    "[1D 20][1B 02 {e(l_0xc97cc9)}]" newline
+    "@IT didn'T taste VERY GOOD.[03]" goto(l_0xc97cc9)
+
+l_0xc97cc9:
+    eob
+
+l_0xc97cca:
+    newline
+    "@{user}[19 1F]{swap} sprinkled" linebreak
+    "  THE [1C 05 00] over " call(data_33.l_0xc7e66e) " head." next
+    "@Yoicks!! {user} turned" linebreak
+    "  INTO A gigantic, FIRE-breathing dragon![03]" eob goto(l_0xc97d21)
+
+l_0xc97d21:
+    newline
+    "@{user}[19 1F]{swap} sprayed A blast OF" linebreak
+    "  [1C 05 00]!{sound(71)}[03]" eob goto(l_0xc97d43)
+
+l_0xc97d43:
+    newline
+    "@{user}[19 1F]{swap} used" linebreak
+    "  THE [1C 05 00]!" next
+    "@Suddenly, SOMETHING unknown burst FROM THE box.[03]" eob goto(l_0xc97d75)
+
+l_0xc97d75:
+    newline
+    "@{user}[19 1F]{swap} used" linebreak
+    "  THE [1C 05 00]!" next
+    "@THEN, SOMETHING sticky" linebreak
+    "  stuck TO THE enemy![03]" eob goto(l_0xc97da3)
+
+l_0xc97da3:
+    newline
+    "@{user}[19 1F]{swap} used" linebreak
+    "  THE [1C 05 00]!" next
+    "@Suddenly, SOME Trout Yogurt" linebreak
+    "  WAS produced![03]" eob goto(l_0xc97ddc)
+
+l_0xc97ddc:
+    newline
+    "@{user}[19 1F]{swap} fired" linebreak
+    "  THE [1C 05 00]!{sound(70)}[03]" eob goto(l_0xc97df5)
+
+l_0xc97df5:
+    newline
+    "@{user}[19 1F]{swap} fired" linebreak
+    "  THE [1C 05 00]!{sound(70)}{pause(8)}{sound(70)}{pause(8)}{sound(70)}{pause(8)}{sound(70)}{pause(8)}{sound(70)}{pause(8)}[03]" eob goto(l_0xc97e24)
+
+l_0xc97e24:
+    newline
+    "@{user}[19 1F]{swap} fired" linebreak
+    "  THE [1C 05 00]!{sound(70)}{pause(4)}{sound(70)}{pause(4)}{sound(70)}{pause(4)}{sound(70)}{pause(4)}{sound(70)}{pause(4)}{sound(70)}{pause(4)}{sound(70)}{pause(4)}{sound(70)}{pause(4)}{sound(70)}{pause(4)}{sound(70)}{pause(4)}{sound(70)}{pause(4)}{sound(70)}{pause(4)}{sound(70)}{pause(4)}{sound(70)}{pause(4)}{sound(70)}{pause(4)}{sound(70)}{pause(4)}{sound(70)}{pause(4)}{sound(70)}{pause(4)}{sound(70)}{pause(4)}{sound(70)}{pause(4)}[03]" eob goto(l_0xc97e9e)
+
+l_0xc97e9e:
+    newline
+    "@{user}[19 1F]{swap} fired" linebreak
+    "  THE [1C 05 00]!{sound(70)}[03]" eob goto(l_0xc97eb7)
+
+l_0xc97eb7:
+    newline
+    "@{user}[19 1F]{swap} threw" linebreak
+    "  THE [1C 05 00]!{sound(70)}[03]" eob goto(l_0xc97ed1)
+
+l_0xc97ed1:
+    "[19 1F]{swap}" newline
+    "@{user} took A snake" linebreak
+    "  OUT OF THE [1C 05 00]" next
+    "  AND threw IT![03]" eob goto(l_0xc97efa)
+
+l_0xc97efa:
+    newline
+    "@{user}[19 1F]{swap} used [1C 05 00] AND " call(data_33.l_0xc7e66e) " teeth" next
+    "@WERE white AND breath WAS FRESH!" next
+    "@THE brightness OF" linebreak
+    "  {user}'S teeth" next
+    "@made THE enemy scared![03]" eob goto(l_0xc97f56)
+
+l_0xc97f56:
+    newline
+    "[19 1F]{swap}@{user} lashed OUT" linebreak
+    "  WITH THE [1C 05 00]![03]" eob goto(l_0xc97f72)
+
+l_0xc97f72:
+    newline
+    "[19 10 02]{result_is(9)}[1B 02 {e(l_0xc97f84)}]" call(data_39.l_0xc88000) eob goto(l_0xc97f84)
+
+l_0xc97f84:
+    goto(data_39.l_0xc8807d)
+
+l_0xc97f89:
+    eob
+
+l_0xc97f8a:
+    newline
+    "@{user}[19 1F]{swap} threw" linebreak
+    "  THE [1C 05 00]!" next
+    "@THE [1C 05 00] IS" linebreak
+    "  biting!" next
+    eob linebreak
+    linebreak
+    linebreak
+    linebreak
+    linebreak
+    linebreak
+    linebreak
+    linebreak
+    linebreak
+    linebreak
+    linebreak
+    linebreak
+    linebreak
+    linebreak
+    linebreak
+    linebreak
+    linebreak
+    linebreak
+    linebreak
+    linebreak
+    linebreak
+    linebreak
+    linebreak
+    linebreak
+    linebreak
+    linebreak
+    linebreak
+    linebreak
+    linebreak
+    linebreak
+    linebreak
+    linebreak
+    linebreak
+    linebreak
+    linebreak
+    linebreak
+    linebreak
+    linebreak
+    linebreak
+    linebreak
+    linebreak
+    linebreak
+    linebreak
+    linebreak
+    linebreak
+    linebreak
+    linebreak
+    linebreak
+    linebreak
+    linebreak
+    linebreak
+    linebreak
+    linebreak
+    linebreak
+    linebreak
+    linebreak
+    linebreak
+    linebreak
+    linebreak
+    linebreak
+    linebreak
+    linebreak
+    linebreak
+    linebreak
+    linebreak
+    linebreak
+    linebreak
+    linebreak
+    linebreak
+    linebreak
+    linebreak
+    linebreak
+    linebreak
+    linebreak
+    linebreak
+    linebreak
+    linebreak
+    "@(THE Mani Mani Statue IS glowing strangely...){wait}{sound(113)}" eob
+
+l_0xc98000:
+    "@(THE Mani Mani Statue IS glowing strangely...){wait}{sound(113)}" eob
+
+l_0xc98024:
+    "[06 7A 00 {e(l_0xc981c6)}][06 44 00 {e(l_0xc982b3)}]{set(flag 744)}@THANKS FOR coming!{pause(15)}  I'VE BEEN waiting FOR YOU." next
+    "@I NEED YOUR assistance TO HELP MAKE THE WORLD blue" next
+    "@AND change IT INTO A HAPPY AND peaceful society." next
+    "@WILL YOU BE MY RIGHT-hand assistant?" linebreak
+    "  [19 02]Yes[02]  [19 02]NO[02][1C 07 02][11]{clearline}[09 02 {e(l_0xc98148)} {e(l_0xc980c1)}]" goto(l_0xc980c1)
+
+l_0xc980c1:
+    "@IF YOU DON'T WANT TO BE MY RIGHT hand,{pause(15)} MY left WOULD BE JUST FINE..." next
+    "@JUST kidding!{pause(20)}  YOUR existence IS A problem FOR ME AND MY religion." next
+    "@Defy ME,{pause(15)} AND BE end YOUR pitiful GAME![03]" call(data_21.l_0xc6847a) "[1B 03 {e(data_21.l_0xc683de)}][1D 05 FF 01][1B 03 {e(l_0xc9817a)}]" eob
+
+l_0xc98148:
+    "@YOU fool,{pause(20)} I HAVE drawn YOU INTO MY trap.{wait}" call(data_21.l_0xc6847a) "[1B 03 {e(data_21.l_0xc683de)}][1D 05 FF 01][1B 03 {e(l_0xc9817a)}]" eob
+
+l_0xc9817a:
+    "{window_open(1)}" newline
+    "@DO YOU SEE THE Mani Mani Statue behind ME..." next
+    "@SINCE I GOT THE statue,{pause(15)} I HAVE BEEN DOING peculiar THINGS." next
+    "{set(flag 44)}" goto(l_0xc981c6)
+
+l_0xc981c6:
+    "@PLEASE forgive ME, IF YOU CAN...{pause(20)}  I JUST wanted TO HAVE A normal life." next
+    "@I apologize{pause(20)} TO EVERYONE." next
+    "@HERE'S THE key TO open THE jail IN THE mountain cabin where [1C 02 02] IS BEING held." next
+    "@TAKE THE key AND GO." next
+    "{set(flag 68)}{unset(flag 175)}{unset(flag 45)}{set(flag 351)}{set(flag 352)}{set(flag 353)}{set(flag 354)}{set(flag 355)}{set(flag 356)}[1D 03 FF][1B 02 {e(l_0xc9827c)}][1D 0E 00 AB]" call(data_33.l_0xc7dcb6) "{wait}{window_closeall}{unset(flag 122)}" eob
+
+l_0xc9827c:
+    "{set(flag 122)}@YOUR backpack IS FULL..." next
+    "@YOU SHOULD TAKE THIS EVEN IF YOU NEED TO throw away ONE OF YOUR ITEMS." end
+
+l_0xc982b3:
+    "@PLEASE forgive ME, IF YOU CAN...{pause(20)}  I JUST wanted TO HAVE A normal life." next
+    "@I apologize TO EVERYONE." end
+
+l_0xc982f2:
+    "[06 44 00 {e(l_0xc9833f)}]@Aai{pause(5)}I{pause(5)}I{pause(5)}I{pause(5)}e{pause(5)}e{pause(5)}e{pause(5)}e{pause(5)}e{pause(5)}e!{pause(20)}" linebreak
+    "  I screamed..." next
+    "@'CAUSE I didn'T KNOW WHAT ELSE TO DO!" end
+
+l_0xc9833f:
+    "@SO YOU'RE THE boy THAT... THAT..." next
+    "@YOU went AFTER MR. Carpainter AND...{pause(20)} YOU'RE awesome!" end
+
+l_0xc98374:
+    "[06 02 00 {e(l_0xc983de)}]@Blue, blue." next
+    "@OH, YOU'D LIKE TO BE ONE OF US?" next
+    "@THEN, GIVE UP WHAT" linebreak
+    "  YOU'RE DOING" next
+    "@AND GO meet THE GREAT MR. Carpainter AS soon AS possible.[03][1F F1 7A 01 15 01][1F 61]{set(flag 2)}" eob
+
+l_0xc983de:
+    "@Blue, blue." next
+    "@GIVE UP WHAT YOU'RE" linebreak
+    "  DOING AND" next
+    "@GO meet THE GREAT MR. Carpainter AS soon AS possible." end
+
+l_0xc98424:
+    "[06 03 00 {e(l_0xc98465)}]@Blue, blue." next
+    "@...WHAT?  I'M blocking YOU?{pause(20)}  Ok, BE move OUT OF YOUR WAY.[03][1F F1 7B 01 15 01][1F 61]{set(flag 3)}" eob
+
+l_0xc98465:
+    "@Blue, blue." next
+    "@I moved OUT OF YOUR WAY." end
+
+l_0xc9847f:
+    "[06 04 00 {e(l_0xc984e3)}]@Blue, blue." next
+    "@...DON'T bother US.{pause(20)}  WE'RE IN THE middle OF prayer." next
+    "@OKAY, BE move OUT OF YOUR WAY.  GO quickly![03][1F F1 7C 01 15 01][1F 61][1F F1 7C 01 2A 00]{set(flag 4)}" eob
+
+l_0xc984e3:
+    "@Blue, blue." next
+    "@...IS IT YOUR hobby OR SOMETHING TO bother OTHERS WHILE they pray?!" end
+
+l_0xc98517:
+    "[06 05 00 {e(l_0xc98571)}]@Blue, blue." next
+    "@...WHAT?  ARE YOU saying THAT I'M only capable OF walking IN PLACE?" next
+    "@THAT'S NOT true, SEE![03][1F F1 7D 01 16 01][1F 61][1F F1 7D 01 2A 00]{set(flag 5)}" eob
+
+l_0xc98571:
+    "@Blue, blue." next
+    "@YOU MUST NEED HELP, because YOU'RE JUST standing AROUND!" end
+
+l_0xc98598:
+    "[06 06 00 {e(l_0xc985e0)}]@Green, green." next
+    "@Ooops, THAT'S NOT IT...{pause(20)}  I'M STILL new AT THIS.[03][1F F1 7E 01 15 01][1F 61][1F F1 7E 01 2A 00]{set(flag 6)}" eob
+
+l_0xc985e0:
+    "@Blue, blue." next
+    "@NOW I GOT IT.{pause(20)}" linebreak
+    "  Blue, blue." end
+
+l_0xc98602:
+    "[06 07 00 {e(l_0xc98631)}]@Blue, blue." next
+    "@BE stand somewhere ELSE.[03][1F F1 7F 01 16 01][1F 61]{set(flag 7)}" eob
+
+l_0xc98631:
+    "@Blue, blue" next
+    "@Lagoon blue, blue." end
+
+l_0xc9864b:
+    "[06 08 00 {e(l_0xc986b0)}]@Blew, blew." next
+    "@I'M TRYING TO learn HOW TO whistle." next
+    "@I heard THAT whistling MAKES ONE smile.  BE practice over THERE.[03][1F F1 80 01 15 01][1F 61][1F F1 80 01 2A 00]{set(flag 8)}" eob
+
+l_0xc986b0:
+    "@Blew, blew." next
+    "@Whistling IS hard..." end
+
+l_0xc986cc:
+    "[06 5F 01 {e(data_32.l_0xc7c588)}]@Blue, blue." next
+    "@I SAY,{pause(15)} <ARM THE torpedoes, FULL SPEED ahead!>..." next
+    "@OR SOMETHING LIKE THAT.{pause(20)}  SO NOW BE crush YOU![03]" call(data_21.l_0xc68500) "[1B 03 {e(data_21.l_0xc683de)}]{pause(1)}[1F F1 81 01 7B 02]{set(flag 351)}" eob
+
+l_0xc9873b:
+    "[06 60 01 {e(data_32.l_0xc7c588)}]@Blue, blue." next
+    "@DON'T disrupt OUR meeting!{pause(15)}  BE stomp ON YOU![03]" call(data_21.l_0xc68507) "[1B 03 {e(data_21.l_0xc683de)}]{pause(1)}[1F F1 82 01 7B 02]{set(flag 352)}" eob
+
+l_0xc98785:
+    "[06 61 01 {e(data_32.l_0xc7c588)}]@Blue, blue." next
+    "@YOU strange, unmasked fellow.  DON'T GO TO heaven![03]" call(data_21.l_0xc6850e) "[1B 03 {e(data_21.l_0xc683de)}]{pause(1)}[1F F1 83 01 7B 02]{set(flag 353)}" eob
+
+l_0xc987cf:
+    "[06 62 01 {e(data_32.l_0xc7c588)}]@Blue, blue." next
+    "@HEY YOU!  Anti-blue boy!{pause(15)}  YOU'RE getting ON MY nerves![03]" call(data_21.l_0xc68515) "[1B 03 {e(data_21.l_0xc683de)}]{pause(1)}[1F F1 84 01 7B 02]{set(flag 354)}" eob
+
+l_0xc9881e:
+    "[06 63 01 {e(data_32.l_0xc7c588)}]@Blue, blue." next
+    "@THOSE WHO AREN'T believers MUST NOT BE GOOD!{pause(15)}  TO eternity WITH YOU![03]" call(data_21.l_0xc6851c) "[1B 03 {e(data_21.l_0xc683de)}]{pause(1)}[1F F1 85 01 7B 02]{set(flag 355)}" eob
+
+l_0xc9886f:
+    "[06 64 01 {e(data_32.l_0xc7c588)}]@Blue, blue." next
+    "@THIS SHOULD wake YOU UP!{pause(15)}" linebreak
+    "  Aa{pause(5)}A{pause(5)}A{pause(5)}A{pause(5)}A{pause(5)}g{pause(5)}g{pause(5)}h{pause(5)}h{pause(5)}h!!![03]" call(data_21.l_0xc68523) "[1B 03 {e(data_21.l_0xc683de)}]{pause(1)}[1F F1 86 01 7B 02]{set(flag 356)}" eob
+
+l_0xc988cb:
+    "@Blue, blue." next
+    "@YOUR outfit...{pause(20)} THE color IS wicked." end
+
+l_0xc988f1:
+    "@Blue, blue." next
+    "@WHY WOULD A person WHO'S NOT blue BE HERE?" end
+
+l_0xc98913:
+    "@Blue, blue." next
+    "@YOU CAN'T BE HAPPY unless YOU KNOW HAPPY-happyism." end
+
+l_0xc98940:
+    "@THANKS, ahead OF TIME." end
+
+l_0xc9894e:
+    "[06 44 00 {e(data_50.l_0xc98b07)}]{window_open(1)}@EXCUSE ME, tourist." next
+    "@I'M collecting donations TO HELP PROTECT THE WORLD FROM contaminants." next
+    "@Donate whatever YOU CAN." linebreak
+    "{open_wallet}[19 02]Yes[02]  [19 02]NO[02][1C 07 02][11]{clearline}[09 02 {e(data_50.l_0xc98a27)} {e(l_0xc989c5)}]" goto(l_0xc989c5)
+
+l_0xc989c5:
+    "[1D 14 01 00 00 00][1B 03 {e(data_50.l_0xc989ea)}]@BE BE YOUR shadow, THEN.{wait}{window_closeall}" goto(data_30.l_0xc79081)
+

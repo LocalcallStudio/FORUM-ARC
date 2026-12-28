@@ -1,0 +1,378 @@
+/*
+ * EarthBound Text Dump
+ * TIME: 18:05:00 - 09/08/2026
+ * Generated using CCScriptWriter.
+ */
+
+command e(label) "{long label}"
+
+// Text Data
+l_0xc83ecd:
+    "@I heard THE department STORE finally re-opened." next
+    "@Hope they HAVE A boffo sale." end
+
+l_0xc83efd:
+    "@Behind THIS wall, THINGS SEEM VERY strange." next
+    "@I FEEL LIKE THIS ISN'T MY PLACE..." next
+    "@MAYbe IT'S YOUR PLACE." end
+
+l_0xc83f3c:
+    "@THE boy stuck TO THE wall... MAY BE A Peeping Tom." end
+
+l_0xc83f5f:
+    "[06 8F 00 {e(l_0xc83faf)}]@(YOU WERE wandering AROUND THE warehouse WITH A vacant, far away LOOK IN YOUR eyes." next
+    "@WERE YOU daydreaming?)" end
+
+l_0xc83faf:
+    "@I'M lucky I'M A rat.{pause(20)}  WE HAVE such easy lives..." end
+
+l_0xc83fcf:
+    "@OH, [1C 01 08]," next
+    "[06 7E 02 {e(l_0xc83fe6)}]@[1C 01 1E]..." next
+    goto(l_0xc83fe6)
+
+l_0xc83fe6:
+    "@I'M Geldegarde Monotoli." next
+    "@DON'T YOU remember ME?" next
+    "@I returned THIS building TO MR. Enrich Flavor." next
+    "@NOW I'M working AS AN elevator MAN." next
+    "@I'M VERY HAPPY, AND IT'S GOOD TO BE ALIVE." next
+    "@I heard OF YOUR MANY successes.{pause(20)}  WONDERFUL." end
+
+l_0xc84079:
+    "@Wheeee!{pause(20)}  Hic!" next
+    "@[1C 02 01]." next
+    "@Pokey left ME, HIS own dad, AND JUST disappeared." next
+    "@IF YOU SEE him, TELL him THAT he SHOULD TAKE BETTER CARE OF HIS father." next
+    "@DON'T TELL MY WIFE IN ONETT THAT I'VE BEEN spending MY TIME HERE." next
+    "@Hic!{pause(15)}  Wheeeee!" end
+
+l_0xc84111:
+    "@I heard Venus made AN appearance AT THE Runaway FIVE sHOW." next
+    "@I missed HER 'CAUSE I went TO THE bathroom." next
+    "@BE HATE bathrooms FOR THE rest OF MY life." end
+
+l_0xc84168:
+    "@OH, I CAN'T SEE THE Runaway FIVE HERE ANYMORE...?" next
+    "@I SHOULD dump THIS SORRY EXCUSE OF A MAN AND become A Runaway FIVE groupie." end
+
+l_0xc841b3:
+    "@I'M VERY punctual ABOUT TIME AND careful WITH MONEY." next
+    "@I DON'T LOOK LIKE IT, THOUGH." end
+
+l_0xc841de:
+    "[06 49 00 {e(l_0xc842f6)}][06 80 01 {e(l_0xc842f3)}][06 99 00 {e(l_0xc842f0)}][06 DA 00 {e(l_0xc842ed)}][06 5C 01 {e(l_0xc842ea)}][06 56 01 {e(l_0xc842e7)}][06 D9 00 {e(l_0xc842e4)}][06 10 00 {e(l_0xc842e1)}][06 8F 00 {e(l_0xc842de)}][06 4B 00 {e(l_0xc842db)}][06 8B 00 {e(l_0xc842d8)}][06 39 00 {e(l_0xc842d5)}][06 D6 00 {e(l_0xc842d2)}][06 47 00 {e(l_0xc842cf)}][06 45 00 {e(l_0xc842cc)}][06 80 00 {e(l_0xc842c9)}][06 2E 00 {e(l_0xc842c6)}][06 D3 00 {e(l_0xc842c3)}][06 55 00 {e(l_0xc842c0)}][06 0D 00 {e(l_0xc842bd)}][06 44 00 {e(l_0xc842ba)}][06 56 00 {e(l_0xc842b7)}][06 76 00 {e(l_0xc842b4)}][06 69 00 {e(l_0xc842b1)}][06 B6 00 {e(l_0xc842ae)}][06 50 00 {e(l_0xc842ab)}][06 40 00 {e(l_0xc842a8)}][06 28 00 {e(l_0xc842a5)}]{counter(1)}" eob
+
+l_0xc842a5:
+    "{counter(2)}" eob
+
+l_0xc842a8:
+    "{counter(3)}" eob
+
+l_0xc842ab:
+    "{counter(4)}" eob
+
+l_0xc842ae:
+    "{counter(5)}" eob
+
+l_0xc842b1:
+    "{counter(6)}" eob
+
+l_0xc842b4:
+    "{counter(7)}" eob
+
+l_0xc842b7:
+    "{counter(8)}" eob
+
+l_0xc842ba:
+    "{counter(9)}" eob
+
+l_0xc842bd:
+    "{counter(10)}" eob
+
+l_0xc842c0:
+    "{counter(11)}" eob
+
+l_0xc842c3:
+    "{counter(12)}" eob
+
+l_0xc842c6:
+    "{counter(13)}" eob
+
+l_0xc842c9:
+    "{counter(14)}" eob
+
+l_0xc842cc:
+    "{counter(15)}" eob
+
+l_0xc842cf:
+    "{counter(16)}" eob
+
+l_0xc842d2:
+    "{counter(17)}" eob
+
+l_0xc842d5:
+    "{counter(18)}" eob
+
+l_0xc842d8:
+    "{counter(19)}" eob
+
+l_0xc842db:
+    "{counter(20)}" eob
+
+l_0xc842de:
+    "{counter(21)}" eob
+
+l_0xc842e1:
+    "{counter(22)}" eob
+
+l_0xc842e4:
+    "{counter(23)}" eob
+
+l_0xc842e7:
+    "{counter(24)}" eob
+
+l_0xc842ea:
+    "{counter(25)}" eob
+
+l_0xc842ed:
+    "{counter(26)}" eob
+
+l_0xc842f0:
+    "{counter(27)}" eob
+
+l_0xc842f3:
+    "{counter(28)}" eob
+
+l_0xc842f6:
+    "{counter(29)}" eob
+
+l_0xc842f9:
+    call(l_0xc841de) "{ctoarg}{swap}[1F C0 1D {e(l_0xc843f6)} {e(l_0xc8442c)} {e(l_0xc8444c)} {e(l_0xc84485)} {e(l_0xc844bd)} {e(l_0xc844ea)} {e(l_0xc84525)} {e(l_0xc8455f)} {e(l_0xc84608)} {e(l_0xc84657)} {e(l_0xc84693)} {e(l_0xc84693)} {e(l_0xc84693)} {e(l_0xc84693)} {e(l_0xc84693)} {e(l_0xc846b6)} {e(l_0xc846b6)} {e(l_0xc846fc)} {e(l_0xc84728)} {e(l_0xc8474d)} {e(l_0xc8477f)} {e(l_0xc847e6)} {e(l_0xc8481a)} {e(l_0xc8484c)} {e(l_0xc848a4)} {e(l_0xc848db)} {e(l_0xc84930)} {e(l_0xc84973)} {e(l_0xc849aa)}]" eob
+
+l_0xc8437a:
+    "@GOOD morning!" linebreak
+    "  HERE'S YOUR free copy OF THE morning newspaper!" next
+    eob
+
+l_0xc843a7:
+    "@HERE'S TODAY'S headlines IN THE ONETT Times..." next
+    eob
+
+l_0xc843c8:
+    "@THERE'S AN advertisement IN TODAY'S ONETT Times THAT LOOKS interesting." next
+    eob
+
+l_0xc843f6:
+    call(l_0xc8437a) call(l_0xc843a7) "@<Mysterious meteorite north OF ONETT STILL burning brightly>" end
+
+l_0xc8442c:
+    call(l_0xc8437a) call(l_0xc843a7) "@<Road TO Twoson STILL closed>" end
+
+l_0xc8444c:
+    call(l_0xc8437a) call(l_0xc843a7) "@<Complaints ABOUT Sharks gang suddenly melt INTO thin AIR>" end
+
+l_0xc84485:
+    call(l_0xc8437a) call(l_0xc843a7) "@<MAYor OF ONETT teaches Sharks A lesson, brings peace TO ONETT>" end
+
+l_0xc844bd:
+    call(l_0xc8437a) call(l_0xc843a7) "@<Tamer OF THE Sharks actually A boy IN A red cap!>" end
+
+l_0xc844ea:
+    call(l_0xc8437a) call(l_0xc843a7) "@<MANY citizens OF ONETT suffer due TO crooked REAL estate agents>" end
+
+l_0xc84525:
+    call(l_0xc8437a) call(l_0xc843a7) "@<Girl named [1C 01 1E] LISTED AS missing IN neighboring town OF Twoson>" end
+
+l_0xc8455f:
+    call(l_0xc8437a) "@Yes... THE ONETT Times... Uhhh..." next
+    "@WELL, {pause(10)} I made A mistake AND brought YOU A newspaper called OnettStar ON accident." next
+    "@Let ME read YOU THE headline ANYWAY..." next
+    "@<SO called MR. Leader GUY running FOR MAYor OF ONETT>" next
+    "@WELL,{pause(10)} THAT'S OnettStar FOR YOU." end
+
+l_0xc84608:
+    call(l_0xc8437a) call(l_0xc843c8) "@<ISN'T IT ABOUT TIME FOR A FANTASTIC vacation TO THE DREAM resort OF SUMMERS?" next
+    "@Someday, WE'LL SEE YOU THERE...>" end
+
+l_0xc84657:
+    call(l_0xc8437a) call(l_0xc843a7) "@<Twoson kidnap victim [1C 01 1E] rescued BY local ONETT hero [1C 02 01]>" end
+
+l_0xc84693:
+    call(l_0xc8437a) call(l_0xc843a7) "@<Situation IN THE town OF Threed IS dire>" end
+
+l_0xc846b6:
+    call(l_0xc8437a) call(l_0xc843c8) "@<EVEN OUR clerks GET lost IN THE STORE!" next
+    "@THE WORLD'S largest department STORE, THE Fourside Grand>" end
+
+l_0xc846fc:
+    call(l_0xc8437a) call(l_0xc843a7) "@<Meteorite north OF ONETT STILL burning hot>" end
+
+l_0xc84728:
+    call(l_0xc8437a) "@...{pause(10)}OH,{pause(10)} THERE'S NO issue TODAY... SORRY." end
+
+l_0xc8474d:
+    call(l_0xc8437a) call(l_0xc843a7) "@<[1C 01 04] found TO BE MAJOR source OF nutrition AND energy>" end
+
+l_0xc8477f:
+    call(l_0xc8437a) call(l_0xc843c8) "@<Exotic atmosphere!" linebreak
+    "  Historical sites!" next
+    "@COME TO THE glorious jewel named SCARABA!" next
+    "@SCARABA Tourist Association>" end
+
+l_0xc847e6:
+    call(l_0xc8437a) call(l_0xc843a7) "@<ONETT Police chief STILL NOT THROUGH playing EarthBound!>" end
+
+l_0xc8481a:
+    call(l_0xc8437a) call(l_0xc843a7) "@<Prince [1C 02 04] OF Dalaam traveling incognito TO ONETT?>" end
+
+l_0xc8484c:
+    call(l_0xc8437a) call(l_0xc843c8) "@<EVEN A seasoned WORLD traveler enjoys staying HERE." next
+    "@Hotel ONETT IN lovely downtown ONETT.>" next
+    "@...HEY, THIS IS OUR ad!" end
+
+l_0xc848a4:
+    call(l_0xc8437a) call(l_0xc843a7) "@<International news:  Pyramid IN SCARABA vandalized>" end
+
+l_0xc848db:
+    call(l_0xc8437a) call(l_0xc843a7) "@<ONETT Library facing crisis" next
+    "@MANY book borrowers giving library books away OR NEVER returning them>" end
+
+l_0xc84930:
+    call(l_0xc8437a) call(l_0xc843a7) "@<Local survey sHOWs MOST popular career among kids IN ONETT IS adventurer>" end
+
+l_0xc84973:
+    call(l_0xc8437a) call(l_0xc843a7) "@<Meteorite landing IN north ONETT finally beginning TO cool OFF>" end
+
+l_0xc849aa:
+    call(l_0xc8437a) call(l_0xc843a7) "@<ONETT police chief finishes EarthBound, asks, <Where IS THE sequel?>" end
+
+l_0xc849ed:
+    call(l_0xc841de) "{ctoarg}{swap}[1F C0 1D {e(l_0xc84aad)} {e(l_0xc84aad)} {e(l_0xc84aad)} {e(l_0xc84aad)} {e(l_0xc84aad)} {e(l_0xc84aad)} {e(l_0xc84ad7)} {e(l_0xc84b3f)} {e(l_0xc84b5e)} {e(l_0xc84bbb)} {e(l_0xc84bee)} {e(l_0xc84bee)} {e(l_0xc84bee)} {e(l_0xc84bee)} {e(l_0xc84bee)} {e(l_0xc84c1b)} {e(l_0xc84c1b)} {e(l_0xc84cac)} {e(l_0xc84cfa)} {e(l_0xc84d38)} {e(l_0xc84d6b)} {e(l_0xc84d9c)} {e(l_0xc84dbc)} {e(l_0xc84deb)} {e(l_0xc84e1f)} {e(l_0xc84e64)} {e(l_0xc84f19)} {e(l_0xc84f55)} {e(l_0xc84f98)}]" eob
+
+l_0xc84a6e:
+    "@HOW ABOUT reading THE newspaper before YOU GO?" next
+    eob
+
+l_0xc84a8a:
+    "@HERE IS THIS morning'S Twoson Tribune headline..." next
+    eob
+
+l_0xc84aad:
+    call(l_0xc84a6e) call(l_0xc84a8a) "@<Ghosts found TO inhabit tunnel TO Threed>" end
+
+l_0xc84ad7:
+    call(l_0xc84a6e) call(l_0xc84a8a) "@<THE brave local hero named [1C 02 01] WHO broke UP THE Sharks HAS left ONETT." next
+    "@Reports THAT THE MAYor stopped THE Sharks HAVE BEEN proven TO BE false>" end
+
+l_0xc84b3f:
+    call(l_0xc84a6e) call(l_0xc84a8a) "@<Missing girl STILL NOT found>" end
+
+l_0xc84b5e:
+    call(l_0xc84a6e) call(l_0xc84a8a) "@<Regarding MR. Carpainter" linebreak
+    "  Follower states HAPPY Happyism IS wrong" next
+    "@Follower claims temporary insanity...>" end
+
+l_0xc84bbb:
+    call(l_0xc84a6e) call(l_0xc84a8a) "@<[1C 02 02] found safe!" linebreak
+    "  Parents delighted TO HAVE HER BACK>" end
+
+l_0xc84bee:
+    call(l_0xc84a6e) call(l_0xc84a8a) "@<Ghosts continue TO inhabit tunnel TO Threed>" end
+
+l_0xc84c1b:
+    call(l_0xc84a6e) "@THIS morning'S Twoson Tribune..." next
+    "@...Ooops!  MY mistake... I brought THE TwosonStar newspaper INSTEAD..." next
+    "@WELL, let ME read THIS ANYWAY..." next
+    "@<Tessie IN Lake Tess IS cousin OF Nessie>" next
+    "@...THAT'S ABOUT IT." end
+
+l_0xc84cac:
+    call(l_0xc84a6e) call(l_0xc84a8a) "@<Explosion heard recently caused BY unknown craft crashing" next
+    "@INTO THE graveyard IN Threed>" end
+
+l_0xc84cfa:
+    call(l_0xc84a6e) call(l_0xc84a8a) "@<Runaway FIVE present popular sHOW AT THE Topolla Theater" next
+    "@IN downtown Fourside>" end
+
+l_0xc84d38:
+    call(l_0xc84a6e) call(l_0xc84a8a) "@<Everdred, Burglin Park crime boss, missing>" end
+
+l_0xc84d6b:
+    call(l_0xc84a6e) call(l_0xc84a8a) "@<Runaway FIVE'S debut release sells OUT IN minutes>" end
+
+l_0xc84d9c:
+    call(l_0xc84a6e) "@...THERE WAS NO morning edition TODAY..." end
+
+l_0xc84dbc:
+    call(l_0xc84a6e) call(l_0xc84a8a) "@<Prince [1C 02 04] OF Dalaam secretly VISITING Twoson?>" end
+
+l_0xc84deb:
+    call(l_0xc84a6e) call(l_0xc84a8a) "@<Former HAPPY Happyism followers claim TO HAVE BEEN naive>" end
+
+l_0xc84e1f:
+    call(l_0xc84a6e) call(l_0xc84a8a) "@<YOU!  WITH THE controller IN YOUR hand! HAVE YOU BEEN getting ENOUGH sleep lately?>" end
+
+l_0xc84e64:
+    call(l_0xc84a6e) "@THERE'S AN interesting advertisement IN TODAY'S Twoson Tribune." next
+    "@<ARE YOU shy?  DO YOU HAVE trouble talking TO people YOU DON'T KNOW?" next
+    "@IF SO, THE book <Overcoming Shyness> IS YOUR self-HELP guide TO becoming MORE outgoing." next
+    "@THIS title IS NOW available AT YOUR local bookstore OR library.>" end
+
+l_0xc84f19:
+    call(l_0xc84a6e) call(l_0xc84a8a) "@<IN Twoson, Nintendo'S eight-BIT system, THE NES, MAKES A comeback!>" end
+
+l_0xc84f55:
+    call(l_0xc84a6e) call(l_0xc84a8a) "@<ONETT Times A BETTER newspaper than WE imagined HERE AT THE Twoson Tribune>" end
+
+l_0xc84f98:
+    call(l_0xc84a6e) call(l_0xc84a8a) "@<Monsters disappear!" linebreak
+    " Animals calm DOWN!" linebreak
+    " THE town IS AT peace!>" end
+
+l_0xc84fd8:
+    call(l_0xc841de) "{ctoarg}{swap}[1F C0 1D {e(l_0xc850ff)} {e(l_0xc850ff)} {e(l_0xc850ff)} {e(l_0xc850ff)} {e(l_0xc850ff)} {e(l_0xc850ff)} {e(l_0xc850ff)} {e(l_0xc850ff)} {e(l_0xc850ff)} {e(l_0xc850ff)} {e(l_0xc850ff)} {e(l_0xc850ff)} {e(l_0xc8514f)} {e(l_0xc8519e)} {e(l_0xc851e9)} {e(l_0xc8522f)} {e(data_38.l_0xc85291)} {e(data_38.l_0xc852f0)} {e(data_38.l_0xc8533a)} {e(data_38.l_0xc85370)} {e(data_38.l_0xc853b0)} {e(data_38.l_0xc8544c)} {e(data_38.l_0xc8549d)} {e(data_38.l_0xc854cc)} {e(data_38.l_0xc85507)} {e(data_38.l_0xc85548)} {e(data_38.l_0xc855d4)} {e(data_38.l_0xc85610)} {e(data_38.l_0xc85651)}]" eob
+
+l_0xc85059:
+    "@S... sir...?" linebreak
+    eob
+
+l_0xc85065:
+    "@THE guest'S newspapers THAT WERE delivered TO THE hotel TODAY..." next
+    "@ARE different than normal." next
+    "@THE PAPER IS called THE Zombie Herald..." next
+    "@I'M scared, BUT let ME TELL YOU WHAT IS IN IT..." next
+    eob
+
+l_0xc850d8:
+    "@GOOD Morning!!" next
+    eob
+
+l_0xc850e6:
+    "@HERE'S YOUR copy OF THE Threed Journal." next
+    eob
+
+l_0xc850ff:
+    call(l_0xc85059) "  ARE YOU GOING OUT?" next
+    call(l_0xc85065) "@<Destroy THE humans!" next
+    "@HOLD THE town FOR OUR glory, AND FOR THE glory OF OUR master!>" end
+
+l_0xc8514f:
+    call(l_0xc85059) "  THE weather FOR TODAY IS dark AND gloomy." next
+    call(l_0xc85065) "@<TODAY'S weather: thick, gray clouds ALL DAY>" linebreak
+    end
+
+l_0xc8519e:
+    call(l_0xc85059) "  OH, YOU GOT UP early TODAY." next
+    call(l_0xc85065) "@<Two human kids escape BY someHOW opening THEIR cage>" end
+
+l_0xc851e9:
+    call(l_0xc85059) "  YOU'RE working hard, EVEN THOUGH YOU'RE young." next
+    call(l_0xc85065) "@<Boogey Tent falls!  Young human TO blame!>" end
+
+l_0xc8522f:
+    call(l_0xc850d8) "@THE pride OF THE Threed publishing community," next
+    "@THE Threed Journal, IS BACK WITH A vengeance!" next
+    "@<Zombies vanquished!" linebreak
+    "  Tunnel NOW open!>" end
+

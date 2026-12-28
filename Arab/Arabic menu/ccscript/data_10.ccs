@@ -1,0 +1,426 @@
+/*
+ * EarthBound Text Dump
+ * TIME: 18:05:00 - 09/08/2026
+ * Generated using CCScriptWriter.
+ */
+
+command e(label) "{long label}"
+
+// Text Data
+l_0xc5bc0d:
+    "@Ooops! YOU ALREADY HAVE TOO MUCH STUFF." end
+
+l_0xc5bc23:
+    "@THANK YOU VERY MUCH." next
+    eob
+
+l_0xc5bc2d:
+    "@THANK YOU FOR SHOPPING HERE." next
+    eob
+
+l_0xc5bc3c:
+    "@DO YOU HAVE ANY OTHER orders?" linebreak
+    eob
+
+l_0xc5bc4c:
+    "@[1C 02 00] seems TO HAVE TOO MANY THINGS." next
+    "@DOES SOMEONE ELSE WANT TO CARRY IT?" linebreak
+    eob
+
+l_0xc5bc70:
+    "@I LIKE TO SELL MY GOODIES ON THE street." next
+    "@SURE, flies land ON them, BUT IN MY opinion, IT MAKES them taste EVEN BETTER!" next
+    eob
+
+l_0xc5bcc2:
+    "@THANKS A lot." end
+
+l_0xc5bcca:
+    "@PLEASE COME AGAIN." end
+
+l_0xc5bcd2:
+    "@WHAT WOULD YOU LIKE?[03]" eob
+
+l_0xc5bcdd:
+    "@[1C 05 00]?" next
+    eob
+
+l_0xc5bce5:
+    "@WHO IS GOING TO CARRY THIS?[03]" eob
+
+l_0xc5bcf4:
+    "@PLEASE COME AGAIN." next
+    eob
+
+l_0xc5bcfd:
+    "@IT LOOKS LIKE YOU DON'T HAVE ENOUGH MONEY." next
+    eob
+
+l_0xc5bd0c:
+    "@YOU ARE ALREADY CARRYING TOO MUCH STUFF." next
+    "@YOU SHOULD SELL SOME THINGS, OR throw them away, OR JUST LEAVE them somewhere." end
+
+l_0xc5bd49:
+    "@THANK YOU VERY MUCH." next
+    eob
+
+l_0xc5bd53:
+    "@THANKS." next
+    eob
+
+l_0xc5bd59:
+    "@DO YOU WANT TO BUY ANYTHING ELSE?" linebreak
+    eob
+
+l_0xc5bd62:
+    "@[1C 02 00] IS CARRYING TOO MANY THINGS ALREADY." next
+    "@CAN ANYONE ELSE CARRY IT FOR {swap}" call(data_33.l_0xc7e6a4) "?" linebreak
+    eob
+
+l_0xc5bd92:
+    "@SO, where'S YOUR mom AND dad?" next
+    "@YOU mean YOU kids came IN HERE ALL BY yourselves...?" next
+    "@WELL, I CAN MAKE YOUR order TO GO." next
+    eob
+
+l_0xc5bde0:
+    "@THANK YOU." next
+    "@BE careful NOT TO drop OR spill IT." end
+
+l_0xc5be00:
+    "@WE ARE LOOKING forward TO seeing YOU AGAIN." end
+
+l_0xc5be16:
+    "@WHAT CAN I GET FOR YOU?[03]" eob
+
+l_0xc5be24:
+    "@YOU WANT" linebreak
+    "  A [1C 05 00]?" next
+    eob
+
+l_0xc5be34:
+    "@Whose order IS THIS?[03]" eob
+
+l_0xc5be45:
+    "@PLEASE COME AGAIN." next
+    eob
+
+l_0xc5be4e:
+    "@SORRY, BUT YOU HAVEN'T GOT enought TO cover THE check." next
+    eob
+
+l_0xc5be6f:
+    "@YOU ARE ALREADY CARRYING TOO MUCH STUFF." next
+    "@YOU CAN SELL YOUR STUFF, throw SOMETHING away, OR JUST abandon IT." next
+    "@THEN, COME AGAIN." end
+
+l_0xc5beb3:
+    "@THANK YOU." next
+    eob
+
+l_0xc5beba:
+    "@THANK YOU." next
+    eob
+
+l_0xc5bec1:
+    "@DO YOU WANT TO order ANYTHING ELSE?" linebreak
+    eob
+
+l_0xc5becd:
+    "@[1C 02 00] IS ALREADY CARRYING TOO MANY THINGS." next
+    "@CAN SOMEONE ELSE CARRY IT FOR {swap}" call(data_33.l_0xc7e6a4) "?" linebreak
+    eob
+
+l_0xc5bef9:
+    "@HELLO!  WOULD YOU LIKE SOME seasonings TO ADD TO YOUR foods AT meal TIME?" next
+    "@They ARE REALLLY QUITE miraculous!" next
+    "@Whenever YOU EAT SOMETHING, THE seasonings WILL sprinkle automatically." next
+    "@They COME IN THESE cute LITTLE packets AND jars." next
+    eob
+
+l_0xc5bf87:
+    "@COME AGAIN." end
+
+l_0xc5bf8e:
+    "@COME AGAIN." end
+
+l_0xc5bf95:
+    "@WHAT KIND DO YOU LIKE?[03]" eob
+
+l_0xc5bfa1:
+    "@YOU WANT" linebreak
+    "  THE [1C 05 00]?" next
+    eob
+
+l_0xc5bfb0:
+    "@WHO IS GOING TO TAKE IT?" next
+    eob
+
+l_0xc5bfbf:
+    "@COME AGAIN." next
+    eob
+
+l_0xc5bfc7:
+    "@OH, YOU DON'T HAVE ENOUGH MONEY." next
+    eob
+
+l_0xc5bfd3:
+    "@YOU ALREADY HAVE THE maximum number OF THINGS YOU CAN CARRY." next
+    "@YOU'RE GOING TO HAVE TO SELL SOME THINGS, OR JUST throw them away." next
+    "@THEN COME AGAIN." end
+
+l_0xc5c025:
+    "@THANK YOU." next
+    eob
+
+l_0xc5c02c:
+    "@THANK YOU." next
+    eob
+
+l_0xc5c033:
+    "@DO YOU WANT TO BUY ANYTHING ELSE?" linebreak
+    eob
+
+l_0xc5c03c:
+    "@[1C 02 00] IS ALREADY CARRYING TOO MANY THINGS." next
+    "@CAN SOMEONE ELSE CARRY IT?" linebreak
+    eob
+
+l_0xc5c05f:
+    "@Hissss, I'M Red Snake... COME ON IN!" next
+    "@Kissss OF FIRE! Armpit hair fertilizer!" linebreak
+    "  Yesssssss!" next
+    eob
+
+l_0xc5c0ad:
+    "@Yesssss, YOU GOT ssssome GOOD sssstuff!" end
+
+l_0xc5c0cb:
+    "@OH, NO..." next
+    "@YOU dissssappoint ME..." end
+
+l_0xc5c0e3:
+    "@WHAT issss IT YOU WANT TO BUY?[03]" eob
+
+l_0xc5c0f3:
+    "@Hisssss, HERE isssss" linebreak
+    "  YOUR [1C 05 00]!" next
+    eob
+
+l_0xc5c10f:
+    "@WHO issss GOING TO CARRY thisssss?[03]" eob
+
+l_0xc5c125:
+    "@OH, NO..." next
+    "@YOU dissssappoint ME..." next
+    eob
+
+l_0xc5c13e:
+    "@OH, NO..." next
+    "@YOU dissssappoint ME...  YOU DON'T HAVE ENOUGH MONEY..." next
+    eob
+
+l_0xc5c161:
+    "@YOU ARE CARRYING TOO MUCH ssssstuff" next
+    "@Ssssell IT, OR tossss IT, AND COME AGAIN!" end
+
+l_0xc5c192:
+    "@Thankssssss!" next
+    eob
+
+l_0xc5c19d:
+    "@Thanksssss!" next
+    eob
+
+l_0xc5c1a7:
+    "@CAN I DO ANYTHING elsssse FOR YOU?" linebreak
+    eob
+
+l_0xc5c1be:
+    "@YOU HAVE TOO MANY thingssss TO CARRY." next
+    "@CAN ANYONE elsssse CARRY IT?" linebreak
+    eob
+
+l_0xc5c1e5:
+    "@C'MON IN!" linebreak
+    "  WE'VE GOT THE GOODS, G!" next
+    eob
+
+l_0xc5c203:
+    "@THANKS A lot, bro!" end
+
+l_0xc5c210:
+    "@Mod-boy Jerk!" linebreak
+    "  YOU CAN'T DO ME LIKE THAT!" end
+
+l_0xc5c22e:
+    "@WHAT ARE YOU LOOKING FOR?!" next
+    eob
+
+l_0xc5c23b:
+    "@OKAY, MAN.  YOU WANT" linebreak
+    "  THE [1C 05 00]?" next
+    eob
+
+l_0xc5c252:
+    "@HEY GUYS, WHO'S GOING TO CARRY THIS?" next
+    eob
+
+l_0xc5c268:
+    "@I'M WITH YOU." linebreak
+    "  LOOKIN' FOR ANYTHING ELSE?" next
+    eob
+
+l_0xc5c27f:
+    "@HEY homiee!" linebreak
+    "  YOU ain'T GOT THE dough FOR THIS PURCHASE![03]" eob
+
+l_0xc5c2a5:
+    "@MOST unfortunately FOR YOU," linebreak
+    "  YOU'RE CARRYING TOO MUCH STUFF." end
+
+l_0xc5c2c6:
+    "@THANK YOU, THANK YOU." next
+    eob
+
+l_0xc5c2d2:
+    "@THANK YOU, THANK YOU." next
+    eob
+
+l_0xc5c2de:
+    "@DO YOU NEED ANYTHING ELSE?" linebreak
+    eob
+
+l_0xc5c2e7:
+    "@SORRY, BUDDY!" linebreak
+    "  [1C 02 00] HAS GOT TOO MUCH STUFF ALREADY." next
+    "@ONE OF YOU OTHER GUYS WANT TO haul IT FOR {swap}" call(data_33.l_0xc7e6a4) "?" linebreak
+    eob
+
+l_0xc5c32a:
+    "@YOU MUST HAVE A long, TOUGH road ahead OF YOU, DO YOU NOT?" next
+    "@NO, THERE IS NO NEED TO explain.  I ALREADY KNOW... YOU MUST BE hungry." next
+    "@THIS IS GOOD timing FOR YOU.  I happen TO BE CARRYING SOMETHING TO EAT." next
+    eob
+
+l_0xc5c39e:
+    "@IF YOU WANT TO fully RECOVER, THERE IS A village FULL OF..." next
+    "@interesting people... JUST ahead.  GO THERE AND TAKE A GOOD rest." next
+    "@I HAVE heard THAT THE name OF THIS village IS SATURN Valley," next
+    "@BUT IT CANNOT BE found ON ANY MAP." next
+    "@I enjoy HELPing THOSE WHO ARE IN trouble." next
+    "@...THOUGH I charge them FOR MY trouble." end
+
+l_0xc5c456:
+    "@PLEASE, BY ALL means, COME AGAIN.  ... Ah, I JUST remembered..." next
+    "@THERE IS A village WITH MANY... interesting people... JUST ahead." next
+    "@YOU SHOULD GO THERE AND visit." next
+    "@I heard THAT THE name OF THE village IS SATURN Valley," next
+    "@BUT IT CANNOT BE found ON ANY MAP." end
+
+l_0xc5c4e3:
+    "@WHAT WOULD YOU LIKE?[03]" eob
+
+l_0xc5c4ee:
+    "@YOU WANT" linebreak
+    "  THE [1C 05 00]?" next
+    eob
+
+l_0xc5c4fd:
+    "@WHO IS GOING TO CARRY THIS?" next
+    eob
+
+l_0xc5c50d:
+    "@I SEE.  THAT'S ...TOO BAD.[03]" eob
+
+l_0xc5c521:
+    "@YOU... DO NO SEEM TO HAVE ENOUGH MONEY." next
+    eob
+
+l_0xc5c536:
+    "@YOU'RE ALREADY CARRYING TOO MUCH STUFF." next
+    "@SELL SOMETHING, OR JUST abandon SOMETHING, AND COME AGAIN." end
+
+l_0xc5c564:
+    "@THANK YOU." next
+    eob
+
+l_0xc5c56b:
+    "@THANK YOU." next
+    eob
+
+l_0xc5c572:
+    "@DO YOU WANT TO BUY ANYTHING ELSE?" linebreak
+    eob
+
+l_0xc5c57b:
+    "@[1C 02 00] HAS TOO MANY THINGS ALREADY." next
+    "@CAN ANYONE ELSE CARRY IT?" linebreak
+    eob
+
+l_0xc5c59e:
+    "@HELLO THERE!  WELCOME TO MY HUMBLE SHOP!" next
+    "@HOW ABOUT SOME OF OUR FAMOUS SCARABA delicacies?" next
+    eob
+
+l_0xc5c5dd:
+    "@OH WELL, PLEASE FIND A WAY TO COME AGAIN." end
+
+l_0xc5c5f3:
+    "@THE sun IS merciless TODAY, SO PLEASE TAKE CARE OF YOURSELF." end
+
+l_0xc5c61a:
+    "@WE CARRY A variety OF THINGS.  WHAT WOULD YOU LIKE?[03]" eob
+
+l_0xc5c63a:
+    "@HERE YOU GO!" linebreak
+    "  YOUR [1C 05 00]!" next
+    eob
+
+l_0xc5c64d:
+    "@WHO IS GOING TO CARRY THIS?[03]" eob
+
+l_0xc5c65c:
+    "@OH?  YOU'RE NOT GOING TO BUY AFTER ALL?  IS THAT RIGHT?" next
+    eob
+
+l_0xc5c67a:
+    "@OH, MY!  YOU DON'T HAVE ENOUGH MONEY." next
+    eob
+
+l_0xc5c68a:
+    "@FOR heaven'S sake!  YOU'RE ALREADY CARRYING TOO MUCH STUFF." next
+    "@SELL SOMETHING, OR throw SOMETHING away, AND COME AGAIN." end
+
+l_0xc5c6c3:
+    "@THANK YOU VERY, VERY MUCH!" next
+    eob
+
+l_0xc5c6d2:
+    "@THANKS FOR SHOPPING HERE!" next
+    eob
+
+l_0xc5c6e3:
+    "@DO YOU WANT TO BUY ANYTHING ELSE?" linebreak
+    eob
+
+l_0xc5c6ec:
+    "@FOR heaven'S sake!" linebreak
+    "  [1C 02 00] ALREADY HAS TOO MANY THINGS!" next
+    "@CAN ANYONE ELSE CARRY IT?" linebreak
+    eob
+
+l_0xc5c71f:
+    "@OUT walking IN THE desert MUST MAKE YOU VERY hungry AND thirsty!" next
+    eob
+
+l_0xc5c74c:
+    "@THANK YOU VERY MUCH." end
+
+l_0xc5c755:
+    "@SO, YOU DON'T WANT TO BUY ANYTHING? " end
+
+l_0xc5c765:
+    "@WHAT DO YOU WANT?" next
+    eob
+

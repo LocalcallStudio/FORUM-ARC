@@ -1,0 +1,128 @@
+Ailments:
+  Ailment 01: Unconscious
+  Ailment 02: Diamondized
+  Ailment 03: Paralyzed
+  Ailment 04: Nauseous
+  Ailment 05: Poisoned
+  Ailment 06: Sunstroke
+  Ailment 07: Sniffling
+  Ailment 08: Mashroomized
+  Ailment 09: Possessed
+  Ailment 10: Homesick
+Battle Menu:
+  Auto Fight: .[c6][ba][cc] xa[b3]u
+  Bash: y[c4][bb][c0]
+  Defend: rath
+  Do Nothing: Do Nothing
+  Goods: ca[c4]h[cc]
+  Mirror: Mirror
+  PSI: PSI
+  Pray: Pray
+  Run Away: b[c4]j[c0]
+  Shoot: b[c4][c9]
+  Spy: n[bc]t
+Equip Menu:
+  Arms: '     Arms'
+  Arms Window Title: Arms
+  Body: '      Body'
+  Body Window Title: Body
+  Defense: Defense
+  No Equip: '(Nothing) '
+  Offense: Offense
+  Other: '     Other'
+  Other Window Title: Others
+  To: 'To:'
+  Unequip: None
+  Weapon: '  Weapon'
+  Weapon Window Title: Weapons
+Item Menu:
+  Drop: Drop
+  Give: Give
+  Help: Help!
+  Use: Use
+Menu Action Targets:
+  Where: Where?
+  Where 2: Where?
+  Which: Which?
+  Who: Who?
+  Whom: Whom?
+Other:
+  Lumine Hall Text: I'm ....  It's been a long road getting here...  Soon, I'll be...  Soon,
+    I'll be...  Soon, I'll be...  What will happen to us?  W...what's happening?  My
+    thoughts are being written out on the wall...  or are they?
+  Player Name Prompt: Register your name, please
+Out of Battle Menu:
+  Check: n[BC]t
+  Equip: b[c7]wj[b3]
+  Goods: ca[c4]h[cc]
+  PSI: PSI
+  Status: n[c8]a[c9][bd]
+  Talk to: y[ba]w[b3]
+PSI Menu:
+  PP Cost:  PP [b0]z[b4]
+  Row Back: .[c6]t[ba][bc][ba]a
+  Row Front: yhuz[ba]a
+  Row To: '[cd][ba][cb]'
+  To all enemies: .[c4]h[b5] xw[ba]
+  To all of us: a[b1][c7][ba][cb]
+  To all of us 2: a[b1][c7][ba][cb]
+  To enemy: .[c4]h[b5] [cd][ba][cb]
+  To one enemy: To one enemy
+  To one enemy 2: to One Enemy
+  To one of us: To one of us
+  To one of us 2: to One Friend
+  To row of foes: To row of foes
+  himself: .[c2]lt[b1]
+PSI Types:
+  Assist: y[b5]h[ba]a
+  Offense: y[c4][bb][c1][ba]a
+  Other: .[cd]j[bc][cc]
+  Recover: ra[bb]j[b3][be][CB]
+Starting Text:
+  Ask Name 1: y
+  Ask Name 2: TEST2
+  Ask Name 3: TEST3
+  Ask Name 4: TEST4
+  Ask Name Food: TEST5
+  Ask Name PSI: TEST6
+  Ask Name Pet: TEST7
+  Confirm All: TEST8
+  Confirm All No: TEST
+  Confirm All Yes: TES
+  Confirm Delete: TEST9
+  Confirm Delete No: 'TE'
+  Confirm Delete Yes: 'TET'
+  Confirm Food: 'TEST10:'
+  Confirm PSI: 'TEST11:'
+  Continue: TEST12
+  Copy: g[be][b1]
+  Copy to where?: TEST12
+  Delete: TEST13
+  Select Sound: TEST14
+  Select Sound Mono: TOT
+  Select Sound Stereo: TERO
+  Select Speed: TEST13
+  Select Style: Which style of windows do you prefer?
+  Set Up: Set Up
+  Start New Game: Start New Game
+  Text Speed: 'Text Speed:'
+  Text Speed Fast: Fast
+  Text Speed Medium: Medium
+  Text Speed Slow: Slow
+Status Window:
+  Defense: 'Defense:'
+  Exp. for next level: Exp. for next level.
+  Experience Points: 'Experience Points:'
+  Guts: 'Guts:'
+  Hit Points: 'Hit Points:'
+  IQ: 'IQ:'
+  Level: 'Level:'
+  Luck: 'Luck:'
+  Offense: 'Offense:'
+  PSI Prompt: '@Press the -A- Button for PSI info.'
+  Psychic Points: 'Psychic Points:'
+  Speed: 'Speed:'
+  Vitality: 'Vitality:'
+Window Titles:
+  Escargo Express Window Title: Stored Goods
+  Phone Window Title: 'Call:'

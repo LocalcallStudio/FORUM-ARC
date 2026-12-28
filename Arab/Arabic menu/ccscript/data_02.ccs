@@ -1,0 +1,541 @@
+/*
+ * EarthBound Text Dump
+ * TIME: 18:05:00 - 09/08/2026
+ * Generated using CCScriptWriter.
+ */
+
+command e(label) "{long label}"
+
+// Text Data
+l_0xc52dcc:
+    "@WILL THAT BE ALL?" linebreak
+    "  GOOD LUCK, BUDDY!" end
+
+l_0xc52de8:
+    "@SO THAT'S EVERYTHING?" linebreak
+    "  KEEP ON THE WATCH FOR BAD GUYS." end
+
+l_0xc52e0d:
+    "@I'VE GOT WHAT YOU NEED.[03]" eob
+
+l_0xc52e1c:
+    "@[1C 05 00]?" next
+    eob
+
+l_0xc52e24:
+    "@WHO'S GONNA LUG THIS AROUND?[03]" eob
+
+l_0xc52e3a:
+    "@OK.  I SUPPOSE YOU'RE GOING TO WANT TO EQUIP IT HERE?" linebreak
+    eob
+
+l_0xc52e59:
+    "@THE [1C 05 00]...?" linebreak
+    "  I'D SAY ABOUT {swap}$[1C 0A 00 00 00 00]." next
+    "@TAKE IT OR LEAVE IT." linebreak
+    eob
+
+l_0xc52e85:
+    "@[1C 02 00] WON'T BE ABLE TO EQUIP THIS." next
+    "@ARE YOU INTENT ON PURCHASING IT ANYWAY?" linebreak
+    eob
+
+l_0xc52eb2:
+    "@WELL, THAT'S SHOWING GOOD SENSE.  YOU SHOULDN'T STRAIN YOURSELF TOO MUCH." next
+    eob
+
+l_0xc52ed7:
+    "@HOLD IT JUST A SECOND!  YOU HAVEN'T GOT ENOUGH MONEY!" next
+    eob
+
+l_0xc52ef5:
+    "@YOU AREN'T GOING TO BE ABLE TO CARRY ANY MORE STUFF." next
+    "@YOU'RE DRAGGING AROUND ALL THAT JUNK..." next
+    "@I GUESS I COULD HELP YOU OUT BY BUYING SOME THINGS THAT YOU DON'T NEED..." next
+    eob
+
+l_0xc52f4a:
+    "@WHAT ARE YOU GOING TO PAWN OFF ON ME?[03]" eob
+
+l_0xc52f5f:
+    "@[1C 05 00]?" linebreak
+    "  BE GIVE YOU {swap}$[1C 0A 00 00 00 00], AND NOT A PENNY MORE." next
+    "@TAKE IT OR LEAVE IT." linebreak
+    eob
+
+l_0xc52f94:
+    "@...I DON'T THINK YOU'LL FIND A BETTER PRICE ANYWHERE ELSE." next
+    eob
+
+l_0xc52fb6:
+    "@WHAT ARE YOU TRYING TO PULL, ANYWAY?" next
+    "@YOU SAY YOU WANT TO SELL, BUT YOU HAVE NOTHING TO OFFER?!" next
+    "@YOU'VE GOT SOME NERVE, KID!" next
+    eob
+
+l_0xc52ffa:
+    "@FORGET IT!" linebreak
+    "  I DON'T WANT TO BUY THAT JUNK!" next
+    eob
+
+l_0xc53018:
+    "@EXCELLENT." linebreak
+    "  GLAD WE COULD WORK SOMETHING OUT." next
+    eob
+
+l_0xc53037:
+    "@THANK YOU.{pause(20)}  THINGS MUST BE PRETTY TOUGH, ESPECIALLY FOR A KID LIKE YOU." next
+    eob
+
+l_0xc53063:
+    "@SO, WILL THERE BE ANYTHING ELSE?" linebreak
+    eob
+
+l_0xc53072:
+    "@WHAT IS IT NOW?" linebreak
+    eob
+
+l_0xc5307d:
+    "@[1C 02 00]  CAN'T CARRY ANY MORE." next
+    "@IS ANYONE ELSE WILLING TO CARRY IT?" linebreak
+    eob
+
+l_0xc530a2:
+    "{font_saturn}@HI HI HI." linebreak
+    "  YOU COME" linebreak
+    "  BUYING?" next
+    "@YOU CAN SELL," linebreak
+    "  TOO." next
+    "@I, MR. SATURN,  BOING" next
+    "@CAN DO ALL  FOR YOU." next
+    "@WHAT DO YOU" linebreak
+    "  WANT ZOOM?" linebreak
+    "{font_normal}" eob
+
+l_0xc530fc:
+    "{font_saturn}@OH," linebreak
+    "  YOU THANK!{wait}{font_normal}" eob
+
+l_0xc5310f:
+    "{font_saturn}@THANK YOU." linebreak
+    "  BOING!{wait}{font_normal}" eob
+
+l_0xc5311f:
+    "{font_saturn}@WHAT YOU" linebreak
+    "  BUYING ZOOM?[03]{font_normal}" eob
+
+l_0xc53134:
+    "{font_saturn}@THE" linebreak
+    "  [1C 05 00]?" next
+    "{font_normal}" eob
+
+l_0xc53144:
+    "{font_saturn}@WHICH" linebreak
+    "  YOU CARRY" linebreak
+    "  THIS BURDEN?[03]{font_normal}" eob
+
+l_0xc53161:
+    "{font_saturn}@EQUIP" linebreak
+    "  HERE?" linebreak
+    "{font_normal}" eob
+
+l_0xc53172:
+    "{font_saturn}@[1C 05 00]?" next
+    "@Uhh," linebreak
+    "  THAT ONE IS" linebreak
+    "  {swap}$[1C 0A 00 00 00 00]." next
+    "@WHAT THINK YOU ABOUT" next
+    "@THAT PRICE..." linebreak
+    "  ZOOM?" linebreak
+    "{font_normal}" eob
+
+l_0xc531ba:
+    "{font_saturn}@[1C 02 00] IS NOT BE ABLE TO EQUIP THIS." next
+    "@BOING!" next
+    "@STILL WANNA" linebreak
+    "  BUY?" linebreak
+    "{font_normal}" eob
+
+l_0xc531ea:
+    "{font_saturn}@IF YOU NOT" linebreak
+    "  GONNA BUY," next
+    "@DON'T" linebreak
+    "  BUY ZOOM!" next
+    "{font_normal}" eob
+
+l_0xc53212:
+    "{font_saturn}@Uhh," next
+    "@AT A LOOKING BOING GLANCE," linebreak
+    "  NO CHANCE." next
+    "@NO" linebreak
+    "  ENOUGH" next
+    "@cashoooooola." linebreak
+    "  Zoicks!" next
+    "{font_normal}" eob
+
+l_0xc53259:
+    "{font_saturn}@WHAT A HAPPY HAPPY" next
+    "@SURPRISE." linebreak
+    "  ZOOM..." next
+    "@YOU HAVE" linebreak
+    "  MUCH" linebreak
+    "  JUNK." next
+    "{font_normal}" eob
+
+l_0xc5328f:
+    "{font_saturn}@YOU WANT TO" linebreak
+    "  SELL ME" linebreak
+    "  THINGS" next
+    "@AT ME BOING?[03]{font_normal}" eob
+
+l_0xc532b3:
+    "{font_saturn}@[1C 05 00]?" next
+    "@THE MOST" linebreak
+    "  US PAY THAT" linebreak
+    "  IS {swap}$[1C 0A 00 00 00 00]." next
+    "@THAT KAY-O" linebreak
+    "  ON YOU?" next
+    "@DING! DING!" linebreak
+    "{font_normal}" eob
+
+l_0xc532fa:
+    "{font_saturn}@OH JOY!  Zooooom!" next
+    "{font_normal}" eob
+
+l_0xc53312:
+    "{font_saturn}@Ah-choo!  HI HI HI!" next
+    "@TRY OF" linebreak
+    "  TRICKING BOING?" next
+    "@'CAUSE YOU" linebreak
+    "  HAVE NO" linebreak
+    "  ANYTHING" next
+    "@ SELLING.  DING DING!" next
+    "{font_normal}" eob
+
+l_0xc53363:
+    "{font_saturn}@DEAR, DEAR,  DEAR  ...BOING!" next
+    "@NO CAN" linebreak
+    "  BUY THAT." next
+    "{font_normal}" eob
+
+l_0xc5338f:
+    "{font_saturn}@OH," linebreak
+    "  YOU THANK." next
+    "{font_normal}" eob
+
+l_0xc533a3:
+    "{font_saturn}@THANKS!  DING ZOOM!" next
+    "{font_normal}" eob
+
+l_0xc533b6:
+    "{font_saturn}@IS THERE  ANYTHING  ZOOM" next
+    "@ELSE NEED?" next
+    "{font_normal}" eob
+
+l_0xc533d5:
+    "{font_saturn}@WHAT NEXT, BOING?" linebreak
+    "{font_normal}" eob
+
+l_0xc533e5:
+    "{font_saturn}@[1C 02 00] HAS" linebreak
+    "  KOOKIE MUCH" linebreak
+    "  JUNK?" next
+    "@DOES ANYONE" linebreak
+    "  WANT HELP" linebreak
+    "  ZOOM?" next
+    "{font_normal}" eob
+
+l_0xc5341d:
+    "@LET'S PLAY STORE.  MY FRIEND AY-GO LOVES THIS GAME.  SO..." next
+    "@HI!  MAY I HELP YOU?" linebreak
+    eob
+
+l_0xc53454:
+    "@BYE BYE!" linebreak
+    "  LET'S PLAY AGAIN SOME TIME!" end
+
+l_0xc5346f:
+    "@BYE BYE!" linebreak
+    "  LET'S PLAY AGAIN SOME TIME!" end
+
+l_0xc5348a:
+    "@ARE YOU LOOKING FOR ANYTHING IN PARTICULAR?[03]" eob
+
+l_0xc5349f:
+    "@[1C 05 00]?" next
+    eob
+
+l_0xc534a7:
+    "@WHO IS GOING TO CARRY THIS?[03]" eob
+
+l_0xc534b6:
+    "@DO YOU WANT TO TRY EQUIPPING IT HERE?" linebreak
+    eob
+
+l_0xc534c8:
+    "@DO YOU WANT ME TO BUY  YOUR [1C 05 00]" next
+    "@FOR {swap}$[1C 0A 00 00 00 00]?" linebreak
+    eob
+
+l_0xc534e9:
+    "@DID YOU REALIZE THAT [1C 02 00] CAN'T EQUIP THIS?" next
+    "@DO YOU STILL WANT TO PURCHASE IT?" linebreak
+    eob
+
+l_0xc53515:
+    "@WELL, THE CUSTOMER IS ALWAYS RIGHT." next
+    eob
+
+l_0xc5352c:
+    "[19 10 01]@" call(data_33.l_0xc7e6c5) ", IT APPEARS YOU DO NOT HAVE THE MONEY NECESSARY FOR THIS TRANSACTION." next
+    eob goto(l_0xc53562)
+
+l_0xc53562:
+    "@I REALLLY DON'T THINK YOU CAN CARRY ANY MORE PURCHASES." next
+    "@YOU CAN COME AGAIN AFTER YOU SELL SOMETHING," next
+    "@OR YOU CAN SIMPLY DISCARD AN ITEM TO LIGHTEN YOUR LOAD." next
+    "@OR, YOU MIGHT WANT TO SELL THE THINGS YOU DON'T NEED HERE!" next
+    eob
+
+l_0xc535d3:
+    "@WHAT WOULD YOU LIKE TO SELL?[03]" eob
+
+l_0xc535df:
+    "@[1C 05 00]?" linebreak
+    "  I'M AUTHORIZED TO PAY UP TO" linebreak
+    "  {swap}$[1C 0A 00 00 00 00] FOR THAT." next
+    "@HOW ABOUT IT?" linebreak
+    eob
+
+l_0xc53615:
+    "@THAT'S FINE.  IT'S THE CUSTOMER'S PREROGATIVE TO change HIS OR HER MIND." next
+    eob
+
+l_0xc53645:
+    "@THOUGH I REALLLY WOULD LIKE TO BUY SOMETHING FROM YOU, YOU HAVE NOTHING TO OFFER." next
+    eob
+
+l_0xc5366d:
+    "@SORRY, I'M NOT AUTHORIZED TO BUY THAT." next
+    eob
+
+l_0xc53687:
+    "[19 10 01]@THANK YOU VERY MUCH," linebreak
+    "  " call(data_33.l_0xc7e6b3) "." next
+    "[02]@BE GIVE AY-GO THESE COLORFUL PAPERS YOU GAVE ME." next
+    eob
+
+l_0xc536c1:
+    "@WILL THERE BE ANYTHING ELSE TODAY?" linebreak
+    eob
+
+l_0xc536d2:
+    "@WHAT ARE YOU GOING TO DO NOW?" linebreak
+    eob
+
+l_0xc536e1:
+    "@IT LOOKS LIKE [1C 02 00] IS OVERLOADED WITH ITEMS." next
+    "@YOU WANT TO HAVE ONE OF YOUR FRIENDS CARRY IT?" linebreak
+    eob
+
+l_0xc53711:
+    newline
+    " <[1C 05 01]>" next
+    "@BY KEEPING IT AS ONE OF YOUR ITEMS," next
+    "@IT DEFLECTS A LIGHTNING ATTACK BACK AT THE ATTACKER." end
+
+l_0xc53750:
+    newline
+    " <[1C 05 02]>" next
+    "@" call(data_05.l_0xc56b5d) end
+
+l_0xc53761:
+    newline
+    " <[1C 05 03]>" next
+    "@" call(data_05.l_0xc56b5d) end
+
+l_0xc53772:
+    newline
+    " <[1C 05 04]>" next
+    "@THERE'S NO WAY OF KNOWING ITS ORIGINAL USE." next
+    "@IT'S JUST SOME KIND OF BROKEN GADGET." next
+    call(data_05.l_0xc56b6f) end
+
+l_0xc537bc:
+    newline
+    " <[1C 05 05]>" next
+    "@THERE'S NO WAY OF KNOWING ITS ORIGINAL USE." next
+    "@IT'S JUST SOME KIND OF BROKEN MECHANISM." next
+    call(data_05.l_0xc56b6f) end
+
+l_0xc53809:
+    newline
+    " <[1C 05 06]>" next
+    "@A BROKEN AIR GUN." next
+    call(data_05.l_0xc56b6f) end
+
+l_0xc5382a:
+    newline
+    " <[1C 05 07]>" next
+    "@A BROKEN SPRAY CAN." next
+    call(data_05.l_0xc56b6f) end
+
+l_0xc5384d:
+    newline
+    " <[1C 05 08]>" next
+    "@A BROKEN LASER GUN." next
+    call(data_05.l_0xc56b6f) end
+
+l_0xc53870:
+    newline
+    " <[1C 05 09]>" next
+    "@A CONTRAPTION THAT LOOKS LIKE AN IRON." next
+    call(data_05.l_0xc56b6f) end
+
+l_0xc53897:
+    newline
+    " <[1C 05 0A]>" next
+    "@IT LOOKS LIKE A BUSTED WATER PIPE." next
+    call(data_05.l_0xc56b6f) end
+
+l_0xc538bc:
+    newline
+    " <[1C 05 0B]>" next
+    "@A BROKEN BEAM CANNON." next
+    call(data_05.l_0xc56b6f) end
+
+l_0xc538e0:
+    newline
+    " <[1C 05 0C]>" next
+    "@A BROKEN tube-SHAPED ITEM." next
+    call(data_05.l_0xc56b6f) end
+
+l_0xc53908:
+    newline
+    " <[1C 05 0D]>" next
+    "@A BROKEN BAZOOKA." next
+    call(data_05.l_0xc56b6f) end
+
+l_0xc53929:
+    newline
+    " <[1C 05 0E]>" next
+    "@A BROKEN APPARATUS THAT IS SHAPED LIKE A TRUMPET." next
+    call(data_05.l_0xc56b6f) end
+
+l_0xc53960:
+    newline
+    " <[1C 05 0F]>" next
+    "@A BROKEN DEVICE THAT LOOKS LIKE A HARMONICA." next
+    call(data_05.l_0xc56b6f) end
+
+l_0xc5398e:
+    newline
+    " <[1C 05 10]>" next
+    "@A PIECE OF BROKEN EQUIPMENT THAT LOOKS LIKE A SATELLITE DISH." next
+    call(data_05.l_0xc56b6f) end
+
+l_0xc539c4:
+    newline
+    " <[1C 05 11]>" next
+    call(data_05.l_0xc56b8e) end
+
+l_0xc539d4:
+    newline
+    " <[1C 05 12]>" next
+    call(data_05.l_0xc56b8e) end
+
+l_0xc539e4:
+    newline
+    " <[1C 05 13]>" next
+    call(data_05.l_0xc56b8e) end
+
+l_0xc539f4:
+    newline
+    " <[1C 05 14]>" next
+    call(data_05.l_0xc56b8e) end
+
+l_0xc53a04:
+    newline
+    " <[1C 05 15]>" next
+    call(data_05.l_0xc56b8e) end
+
+l_0xc53a14:
+    newline
+    " <[1C 05 16]>" next
+    call(data_05.l_0xc56b8e) next
+    "@THIS ITEM LOOKS LIKE IT COULD HAVE HAD CORK PUT INTO THE CORE!" end
+
+l_0xc53a47:
+    newline
+    " <[1C 05 17]>" next
+    call(data_05.l_0xc56b8e) end
+
+l_0xc53a57:
+    newline
+    " <[1C 05 18]>" next
+    call(data_05.l_0xc56b8e) end
+
+l_0xc53a67:
+    newline
+    " <[1C 05 19]>" next
+    call(data_05.l_0xc56b8e) end
+
+l_0xc53a77:
+    newline
+    " <[1C 05 1A]>" next
+    call(data_05.l_0xc56b8e) next
+    "@WHEN EQUIPPED, IT INCREASES YOUR GUTS." end
+
+l_0xc53a9f:
+    newline
+    " <[1C 05 1B]>" next
+    call(data_05.l_0xc56b8e) next
+    "@YOU CAN'T HELP BUT SWING THIS BAT WITH ALL YOUR MIGHT." next
+    "@THERE'S A GOOD CHANCE THAT YOU MAY JUST WHIFF." end
+
+l_0xc53ae6:
+    newline
+    " <[1C 05 1C]>" next
+    call(data_05.l_0xc56b97) end
+
+l_0xc53af6:
+    newline
+    " <[1C 05 1D]>" next
+    call(data_05.l_0xc56b97) end
+
+l_0xc53b06:
+    newline
+    " <[1C 05 1E]>" next
+    call(data_05.l_0xc56b97) end
+
+l_0xc53b16:
+    newline
+    " <[1C 05 1F]>" next
+    call(data_05.l_0xc56b97) end
+
+l_0xc53b26:
+    newline
+    " <[1C 05 20]>" next
+    call(data_05.l_0xc56b97) end
+
+l_0xc53b36:
+    newline
+    " <[1C 05 21]>" next
+    call(data_05.l_0xc56b97) end
+
+l_0xc53b46:
+    newline
+    " <[1C 05 22]>" next
+    call(data_05.l_0xc56b97) end
+
+l_0xc53b56:
+    newline
+    " <[1C 05 23]>" next
+    call(data_05.l_0xc56ba9) next
+    "@IT INCREASES YOUR OFFENSE." end
+
+l_0xc53b76:
+    newline
+    " <[1C 05 24]>" next
+    call(data_05.l_0xc56ba0) end
+

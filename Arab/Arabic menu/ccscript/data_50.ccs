@@ -1,0 +1,375 @@
+/*
+ * EarthBound Text Dump
+ * TIME: 18:05:00 - 09/08/2026
+ * Generated using CCScriptWriter.
+ */
+
+command e(label) "{long label}"
+
+// Text Data
+l_0xc989e9:
+    eob
+
+l_0xc989ea:
+    "@Incredible!" next
+    "@I CAN'T believe people exist WHO HAVE NO MONEY AT ALL..." next
+    "@Blue, blue!{wait}{window_closeall}" goto(data_30.l_0xc7907a)
+
+l_0xc98a27:
+    "@HOW MUCH WOULD YOU LIKE TO donate?" linebreak
+    "    $[1F 52 02]{clearline}{swap}[18 07 01 00 00 00 01][1B 02 {e(data_49.l_0xc989c5)}][1D 14 00 00 00 00][1B 03 {e(l_0xc98ae8)}]{sound(118)}[1D 09 00 00]{open_wallet}@YOUR GOOD deed WILL BE rewarded.{pause(20)}  HERE'S A postcard FOR YOU." next
+    "[1D 03 FF][1B 02 {e(l_0xc98ab2)}][1D 0E 00 A5]" call(data_33.l_0xc7dccf) "[03]" newline
+    "@GO AND BE HAPPY!{wait}{window_closeall}" goto(data_30.l_0xc7907a)
+
+l_0xc98ab2:
+    "@I wanted TO GIVE YOU A postcard.{pause(20)}  BUT... YOU CAN'T ACCEPT IT." next
+    "@YOU HAVE TOO MANY ITEMS.{wait}{window_closeall}" eob
+
+l_0xc98ae8:
+    "[1D 14 01 00 00 00][1B 03 {e(l_0xc989ea)}]@...NO jokes allowed.{wait}{window_closeall}" eob
+
+l_0xc98b07:
+    "@Finally, I HAVE A CHANCE TO apologize.{wait}{window_closeall}" eob
+
+l_0xc98b24:
+    "{font_saturn}[06 44 00 {e(l_0xc98b5a)}]@I NOT KNOW YOU." next
+    "@MY KIND ARE IN valley over THERE." next
+    "@BYE BYE.{wait}{font_normal}" eob
+
+l_0xc98b5a:
+    "@HI,{pause(15)} YOU." next
+    "{wait}{font_normal}" eob
+
+l_0xc98b68:
+    call(data_12.l_0xc5d30b) eob
+
+l_0xc98b6e:
+    "[06 49 00 {e(data_49.l_0xc98940)}][06 44 00 {e(l_0xc98be1)}]@MR. Carpainter wants A girl." next
+    "@NO, I DON'T mean IT LIKE THAT." next
+    "@I meant he'S LOOKING FOR A girl WHO CAN BE THE high priestess OF HAPPY-happyism." next
+    "@I heard he'S ALREADY GOT HER." end
+
+l_0xc98be1:
+    "@I apologize." end
+
+l_0xc98bef:
+    "[06 49 00 {e(data_49.l_0xc98940)}][06 44 00 {e(l_0xc98cc1)}][06 02 00 {e(l_0xc98cb2)}]@Psss psss Psss psss" next
+    "@THAT overweight KID HELPed ME.{pause(20)}  WE kidnapped [1C 02 02]." next
+    "@YOU KNOW, she'S hidden IN A mountain cabin." next
+    "@OH, {pause(20)}OH!  {pause(20)}NOW I'VE done IT!" next
+    "@I thought YOU WERE ONE OF US!{pause(20)}  YOU KNOW I WAS joking!" next
+    "@Ha ha ha!... JUST FORGET ABOUT THIS...{sound(114)}{wait}{set(flag 2)}" eob
+
+l_0xc98cb2:
+    "@I WON'T TELL YOU ANYTHING." end
+
+l_0xc98cc1:
+    "@YOU REALLLY THINK I WAS A BAD boy?" end
+
+l_0xc98cd3:
+    "[1F F1 9B 01 6F 02] [1F 61][1F E6 9B 01]{window_open(1)}@WHAT A horrible nightmare.{pause(20)}  I someHOW woke UP." next
+    "@[1C 02 01],{pause(15)} LET'S BE FRIENDS AGAIN." next
+    "@PLEASE answer ME.  I promise TO BE GOOD.{pause(60)} ...UH ...OKAY?" next
+    "{window_closeall}[1F E9 9B 01][1F 61][1F E6 9B 01]{window_open(1)}@Hah!  I lied!{pause(20)}  SEE YOU, sucker![03]{window_closeall}[1F E9 9B 01]{unset(flag 44)}[1F 41 06]" eob
+
+l_0xc98d78:
+    "[06 49 00 {e(l_0xc98e5e)}][06 44 00 {e(l_0xc98e33)}][06 43 00 {e(l_0xc98df9)}]@I'M monitoring THOSE WHO DON'T PAY AT THE FOOD stand.[06 78 00 {e(l_0xc98db4)}]" end
+
+l_0xc98db4:
+    "[03][06 79 00 {e(l_0xc98dd9)}]" newline
+    "@HAVE YOU ALREADY paid?{pause(20)}  Ok, ok.{wait}{unset(flag 120)}" eob
+
+l_0xc98dd9:
+    newline
+    "@I noticed YOU didn'T PAY![03]" call(data_21.l_0xc6852a) "[1B 03 {e(data_21.l_0xc683de)}]{window_open(1)}" newline
+    goto(l_0xc98df9)
+
+l_0xc98df9:
+    "@YOU won THIS confrontation." next
+    "@BUT THE GOOD side OF YOU MUST ache WITH regret.  Ha ha ha.{wait}{set(flag 67)}" eob
+
+l_0xc98e33:
+    "@They SAID SOMEONE named Pokey stole ALL THE FOOD FROM THE FOOD stand." end
+
+l_0xc98e5e:
+    "@IN A different WAY than before, MR. Carpainter HAS become A VERY GOOD MAN." end
+
+l_0xc98e8d:
+    "[06 44 00 {e(l_0xc98e9a)}]" call(data_19.l_0xc64eca) eob
+
+l_0xc98e9a:
+    "@(THANKS FOR YOUR support over THE years." next
+    "@THE FOOD stand IS GOING OUT OF BUSINESS due TO personal reasons.)" end
+
+l_0xc98ede:
+    "[06 49 00 {e(data_49.l_0xc98940)}][06 44 00 {e(l_0xc98f27)}]@ONE DAY, MR. Carpainter received A revelation." next
+    "@He NOW speaks THE REAL truth." end
+
+l_0xc98f27:
+    "@I woke UP FROM THE DREAM." end
+
+l_0xc98f37:
+    "[06 49 00 {e(data_49.l_0xc98940)}][06 44 00 {e(l_0xc99002)}]@YOU DON'T SEEM TO understand,{pause(15)} SO BE explain IT TO YOU." next
+    "@WHEN THE WORLD IS CHANGED TO blue,{pause(15)} A peaceful country CAN BE established." next
+    "@DO YOU understand NOW?" linebreak
+    "  [19 02]Yes[02]  [19 02]NO[02][1C 07 02][11]{clearline}[09 02 {e(l_0xc98fd3)} {e(l_0xc98fb9)}]" goto(l_0xc98fb9)
+
+l_0xc98fb9:
+    "@Although YOU DON'T understand NOW, SOME DAY YOU WILL." end
+
+l_0xc98fd3:
+    "@I CAN TELL BY YOUR face THAT YOU'RE only pretending TO understand." next
+    "@YOU JUST WANT SOMETHING!" end
+
+l_0xc99002:
+    "@I TOO WAS wrong IN MANY ways." end
+
+l_0xc99018:
+    "[06 49 00 {e(l_0xc99088)}][06 44 00 {e(l_0xc99061)}]@MR. Carpainter communicates WITH THE divine," next
+    "@SO he IS ABLE TO deliver inspired messages." end
+
+l_0xc99061:
+    "@WE MIGHT HAVE BEEN listening TO evil messages rather than GOOD." end
+
+l_0xc99088:
+    "@DON'T YOU THINK THE mental health OF EVERYONE IN THE village IS improved?" end
+
+l_0xc990b3:
+    "[06 49 00 {e(data_49.l_0xc98940)}][06 44 00 {e(l_0xc99104)}]@YOU MIGHT misunderstand WHAT I HAVE TO SAY," next
+    "@BUT Carpainter'S voice affects ONE'S minds, LIKE A hypnotist." end
+
+l_0xc99104:
+    "@Seems LIKE I'M NO longer hypnotized." end
+
+l_0xc99120:
+    "[06 49 00 {e(l_0xc9919b)}][06 44 00 {e(l_0xc99171)}]@WHEN I painted EVERYTHING blue, AS MR. Carpainter SAID," next
+    "@MY WIFE WHO HAD RUN OUT ON ME returned home!" end
+
+l_0xc99171:
+    "@MY WIFE HAS RUN away FOR A SECOND TIME.{pause(20)}  I'M such A lucky MAN!" end
+
+l_0xc9919b:
+    "@Wow, IT'S BEEN A long TIME.{pause(20)}  YOUR cap...  DO YOU EVER wash IT?" end
+
+l_0xc991c7:
+    "[06 D3 00 {e(l_0xc99260)}][06 44 00 {e(l_0xc9922d)}]@I THINK THAT THOSE WHO WON'T paint EVERYTHING blue ARE opposed TO peace." next
+    "@I WANT them ALL TO listen,{pause(15)} EVEN IF IT requires kicking THEIR butts." end
+
+l_0xc9922d:
+    "@WE NEED TO return THE town TO ITS ORIGINAL colors.{pause(20)}  BE BE VERY busy." end
+
+l_0xc99260:
+    "@I SHOULDN'T BE SO desperate TO chase AFTER happiness." end
+
+l_0xc99282:
+    "[06 49 00 {e(l_0xc992d1)}][06 44 00 {e(l_0xc992b6)}]@Blue, blue!" next
+    "@I wish FOR EVERYTHING IN THIS WORLD TO become blue." end
+
+l_0xc992b6:
+    "@IT WAS hard ON THE eyes TO HAVE EVERYTHING blue." end
+
+l_0xc992d1:
+    "@HEY,{pause(15)} long TIME NO SEE." next
+    "@YOU'RE A FRIEND OF THE FAMOUS Runaway FIVE." end
+
+l_0xc992fa:
+    "[06 49 00 {e(l_0xc99389)}][06 44 00 {e(l_0xc99362)}]@YOU WANT TO TALK TO MR. Carpainter directly?" next
+    "@YOU MUST THINK YOU'RE PRETTY important, AND boy DO YOU HAVE A lot OF NERVE!" next
+    "@YOU deserve TO BE struck BY LIGHTNING." end
+
+l_0xc99362:
+    "@MR. Carpainter WAS PRETTY strange.{pause(20)}  BUT SO WAS EVERYONE ELSE." end
+
+l_0xc99389:
+    "@HI!{pause(20)}  I'M FINE.{pause(30)}  YOU LOOK FINE ALSO." end
+
+l_0xc993a5:
+    "[06 49 00 {e(l_0xc9946f)}][06 44 00 {e(l_0xc99411)}][06 0A 00 {e(l_0xc99438)}][06 7B 00 {e(l_0xc99405)}]@(I'M JUST A plain ol' cow,{pause(15)}  BUT MR. Carpainter'S messages ALWAYS mo{pause(5)}o{pause(5)}o{pause(5)}ve ME.){wait}{set(flag 123)}" eob
+
+l_0xc99405:
+    "@(Moo!){wait}{unset(flag 123)}" eob
+
+l_0xc99411:
+    "@(THE blue cow THING wasn'T such A GREAT idea AFTER ALL, HUH.)" end
+
+l_0xc99438:
+    "@(YOU GOT mo{pause(5)}o{pause(5)}o{pause(5)}o{pause(5)}ved HERE because YOU GAVE MR. Carpainter SOME lip.)" end
+
+l_0xc9946f:
+    "@(I HAVE mo{pause(5)}o{pause(5)}o{pause(5)}o{pause(5)}re respect FOR MR. Carpainter than OTHERS." next
+    "@EVEN IF I become SOMEONE'S steak dinner,{pause(15)} BE STILL respect him.)" end
+
+l_0xc994cb:
+    "@(Peaceful Rest Valley ahead.{pause(20)}  Proceed THROUGH cave.)" end
+
+l_0xc994f5:
+    call(data_43.l_0xc903ed) eob
+
+l_0xc994fb:
+    "[06 49 00 {e(l_0xc99555)}]@Blue, blue..." next
+    "@Oops!  I WON'T SAY IT AGAIN." next
+    "@I fixed THE bridge AS A sign OF apology.{pause(20)}  I'M JUST TRYING TO HELP." end
+
+l_0xc99555:
+    "@IS THAT [1C 01 08]?{pause(15)}  YOU'RE ALWAYS SO cheerful!" next
+    "@THANKS FOR THE HELP THE OTHER DAY." end
+
+l_0xc99582:
+    "[06 BF 00 {e(l_0xc99635)}][06 44 00 {e(l_0xc995e4)}]@THERE'S A PLACE ahead THAT CAN'T BE painted blue." next
+    "@IT'S A strange AND anti-blue PLACE." next
+    "@I CAN'T stop thinking ABOUT IT... AND I CAN'T EVEN GO near THAT PLACE." end
+
+l_0xc995e4:
+    "@I'M A CHANGED person.{pause(20)}  I'M NO longer A believer IN HAPPY-happyism." next
+    "@ANYWAY, I'M VERY curious ABOUT THE PLACE THAT lies ahead OF HERE." end
+
+l_0xc99635:
+    "@WHAT WAS THE anti-blue PLACE LIKE?" next
+    "@WAS IT scary?" linebreak
+    "[19 02]Yes[02][19 02]NO[02][1C 07 02][11]{clearline}[09 02 {e(l_0xc99686)} {e(l_0xc9966e)}]" goto(l_0xc9966e)
+
+l_0xc9966e:
+    "@YOU SEEM TO thrive IN PLACES LIKE THAT." end
+
+l_0xc99686:
+    "@DID YOU SEE A huge mole, LIKE I'VE heard lives THERE?" end
+
+l_0xc996aa:
+    "@I heard MANY footprints exist deep DOWN IN THE east cave." next
+    "@People call THAT PLACE Lilliput Steps, AND IT MAKES them FEEL uneasy." end
+
+l_0xc99703:
+    "@IT LOOKS LIKE almost EVERYONE woke UP AND left..." end
+
+l_0xc99720:
+    "@THERE ARE only three people remaining..." next
+    "@I DON'T WANT TO stay.{pause(20)}  BE GET OUT OF HERE..." end
+
+l_0xc99757:
+    "@SORRY ABOUT EVERYTHING!{pause(15)}  LET'S BE buddies." end
+
+l_0xc99776:
+    "@WE wanted TO join THE HAPPY-HAPPY religious group." next
+    "@WE'RE A married couple FROM Twoson." end
+
+l_0xc997ae:
+    "@OUR child IS waiting FOR US IN Twoson." next
+    "@AS A souvenir WE'D LIKE TO bring him SOME happiness." end
+
+l_0xc997ee:
+    "@THIS IS THE FAMOUS HAPPY-Happyism counseling office." next
+    "@WHEN YOU obtain happiness" next
+    "@YOU SHOULD visit THE HAPPY-Happyism headquarters." next
+    "@IT'S located AT THE center OF THE village." end
+
+l_0xc9985a:
+    "@HEY [1C 01 08], IT'S BEEN A long TIME." next
+    "@SINCE WE last met, THE WHOLE town HAS woken UP." next
+    "@THE best happiness comes FROM BEING free... YOU kids made ME REALIZE THAT." end
+
+l_0xc998c1:
+    "[06 44 00 {e(l_0xc998fd)}]@(ALL OF OUR products ARE blessed.{pause(20)}" linebreak
+    "             --Blue-Blue Drugstore)" end
+
+l_0xc998fd:
+    "@(NOT ALL OF OUR products ARE blessed." linebreak
+    "     --NOTHING Blue Drugstore)" end
+
+l_0xc9992f:
+    eob
+
+l_0xc99930:
+    "[06 D1 00 {e(l_0xc9992f)}][06 05 02 {e(l_0xc9992f)}][1F 63 {e(l_0xc99945)}]" eob
+
+l_0xc99945:
+    "{pause(30)}{set(flag 517)}[1F E1 10 03 1E][06 D5 01 {e(l_0xc9992f)}]{set(flag 476)}{set(flag 11)}" eob
+
+l_0xc9995d:
+    "{set(flag 513)}{isset(flag 469)}[1B 02 {e(l_0xc9992f)}][06 1E 00 {e(l_0xc99991)}]{isset(flag 97)}[1B 02 {e(l_0xc9992f)}][06 25 03 {e(l_0xc99981)}]" eob
+
+l_0xc99981:
+    "{isset(flag 94)}[1B 02 {e(l_0xc9992f)}]{set(flag 310)}{unset(flag 301)}" eob
+
+l_0xc99991:
+    "{isset(flag 95)}[1B 02 {e(l_0xc9992f)}][1F 63 {e(data_14.l_0xc5e819)}]" eob
+
+l_0xc999a1:
+    "[06 78 02 {e(data_52.l_0xc9b20e)}]{isset(flag 469)}[1B 02 {e(l_0xc9992f)}][06 68 00 {e(l_0xc9992f)}][06 12 00 {e(l_0xc9992f)}]{window_open(1)}[06 02 00 {e(l_0xc99a3c)}]@HEY [1C 01 08]!" linebreak
+    "[19 22 01 01 05 00][1F 13 01 00]  LIKE I SAID, MY dad ISN'T home yet!" next
+    "@YOU'VE GOT TO bring Picky BACK before he comes home!" next
+    "@BE TRY TO HELP YOU A LITTLE.[19 22 01 01 05 00][1F 13 01 00]{wait}{window_closeall}{set(flag 2)}" eob goto(l_0xc99a3c)
+
+l_0xc99a3c:
+    "@[1C 01 08]!" next
+    "[19 22 01 01 05 00][1F 13 01 00]@YOU HAVEN'T GOT A clue ABOUT WHAT TO DO.{wait}{window_closeall}{unset(flag 2)}" eob goto(l_0xc99a6b)
+
+l_0xc99a6b:
+    "{isset(flag 107)}[1B 02 {e(l_0xc9992f)}][1F 63 {e(l_0xc99a7b)}]" eob
+
+l_0xc99a7b:
+    "{music(122)}{pause(155)}[1F E1 01 00 FF]{set(flag 422)}{unset(flag 107)}{music_resume}" eob
+
+l_0xc99a8f:
+    "{unset(flag 103)}" eob
+
+l_0xc99a93:
+    "[06 78 02 {e(data_52.l_0xc9b20e)}][06 69 00 {e(l_0xc9992f)}]{unset(flag 38)}{set(flag 289)}{set(flag 290)}{set(flag 291)}{set(flag 292)}{set(flag 293)}[06 B6 00 {e(l_0xc99abb)}]" eob
+
+l_0xc99abb:
+    "{set(flag 39)}{unset(flag 36)}[06 69 00 {e(l_0xc9992f)}]{set(flag 449)}" eob
+
+l_0xc99acc:
+    "[06 D3 00 {e(l_0xc99ae3)}]{set(flag 43)}{isset(flag 309)}[1B 02 {e(l_0xc9992f)}][1F 67 01]" eob
+
+l_0xc99ae3:
+    "{window_open(1)}@(WE WILL BE closed FOR A short period." next
+    "@THANK YOU FOR YOUR MANY years OF support." next
+    "@MR. Poochyfud, Manager, Chaos Theater.){wait}{window_closeall}" eob
+
+l_0xc99b3f:
+    "{set(flag 416)}{set(flag 417)}{set(flag 418)}{set(flag 419)}{set(flag 420)}{set(flag 421)}[06 0E 00 {e(l_0xc9992f)}]{set(flag 50)}" eob
+
+l_0xc99b5c:
+    "{unset(flag 51)}" eob
+
+l_0xc99b60:
+    call(data_52.l_0xc9b10b) eob
+
+l_0xc99b66:
+    "{set(flag 106)}" eob
+
+l_0xc99b6a:
+    "[06 78 02 {e(data_52.l_0xc9b20e)}]{set(flag 110)}" eob
+
+l_0xc99b75:
+    "{set(flag 750)}{unset(flag 383)}{isset(flag 533)}" call(l_0xc99bb2) "{isset(flag 469)}[1B 02 {e(l_0xc9992f)}][06 62 00 {e(l_0xc99c15)}][06 5F 00 {e(l_0xc99bb6)}]{isset(flag 30)}[1B 02 {e(l_0xc9992f)}][1F F1 15 00 29 00]{set(flag 95)}{set(flag 753)}{pause(120)}" eob
+
+l_0xc99bb2:
+    "{unset(flag 533)}" eob
+
+l_0xc99bb6:
+    "{window_open(1)}@THE phone IS ringing!{pause(15)}  Answer IT!" next
+    "@AT MY house, MY dad gets bent IF I DON'T GET THE phone..." next
+    "@within THE first three rings!{wait}{window_closeall}" eob
+
+l_0xc99c15:
+    "{set(flag 209)}{set(flag 200)}" call(l_0xc99c24) "{unset(flag 514)}" eob
+
+l_0xc99c24:
+    "{isset(flag 688)}[1B 02 {e(l_0xc9992f)}]{set(flag 201)}" eob
+
+l_0xc99c31:
+    "{set(flag 210)}[06 34 01 {e(l_0xc9992f)}]{set(flag 31)}{unset(flag 32)}{unset(flag 33)}{unset(flag 306)}{unset(flag 307)}" eob
+
+l_0xc99c4b:
+    "{unset(flag 315)}" eob
+
+l_0xc99c4f:
+    "{set(flag 213)}" eob
+
+l_0xc99c53:
+    "{set(flag 214)}{unset(flag 590)}[06 60 02 {e(l_0xc99c61)}]" eob
+
+l_0xc99c61:
+    "{unset(flag 608)}{set(flag 174)}" eob
+

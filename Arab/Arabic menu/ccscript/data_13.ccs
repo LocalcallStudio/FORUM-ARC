@@ -1,0 +1,372 @@
+/*
+ * EarthBound Text Dump
+ * TIME: 18:05:00 - 09/08/2026
+ * Generated using CCScriptWriter.
+ */
+
+command e(label) "{long label}"
+
+// Text Data
+l_0xc5d7b5:
+    "[1A 06 3A]" eob
+
+l_0xc5d7b9:
+    "[1A 06 3B]" eob
+
+l_0xc5d7bd:
+    "[1A 06 19]" eob
+
+l_0xc5d7c1:
+    "[1A 06 1A]" eob
+
+l_0xc5d7c5:
+    "[1A 06 1B]" eob
+
+l_0xc5d7c9:
+    "[1A 06 1C]" eob
+
+l_0xc5d7cd:
+    "[1A 06 1D]" eob
+
+l_0xc5d7d1:
+    "[1A 06 1F]" eob
+
+l_0xc5d7d5:
+    "[1A 06 20]" eob
+
+l_0xc5d7d9:
+    "[1A 06 21]" eob
+
+l_0xc5d7dd:
+    "[1A 06 1E]" eob
+
+l_0xc5d7e1:
+    "[1A 06 22]" eob
+
+l_0xc5d7e5:
+    "[1A 06 23]" eob
+
+l_0xc5d7e9:
+    "[1A 06 26]" eob
+
+l_0xc5d7ed:
+    "[1A 06 28]" eob
+
+l_0xc5d7f1:
+    "[1A 06 27]" eob
+
+l_0xc5d7f5:
+    "[1A 06 03]" eob
+
+l_0xc5d7f9:
+    "[1A 06 0A]" eob
+
+l_0xc5d7fd:
+    "[1A 06 3D]" eob
+
+l_0xc5d801:
+    "[1A 06 29]" eob
+
+l_0xc5d805:
+    "[1A 06 2B]" eob
+
+l_0xc5d809:
+    "[1A 06 2C]" eob
+
+l_0xc5d80d:
+    "[1A 06 2D]" eob
+
+l_0xc5d811:
+    "[1A 06 3F]" eob
+
+l_0xc5d815:
+    "[1A 06 3E]" eob
+
+l_0xc5d819:
+    "[1A 06 15]" eob
+
+l_0xc5d81d:
+    "[1A 06 33]" eob
+
+l_0xc5d821:
+    "[1A 06 2E]" eob
+
+l_0xc5d825:
+    "[1A 06 34]" eob
+
+l_0xc5d829:
+    "[1A 06 35]" eob
+
+l_0xc5d82d:
+    "[1A 06 24]" eob
+
+l_0xc5d831:
+    "[1A 06 3C]" eob
+
+l_0xc5d835:
+    "[06 90 02 {e(l_0xc5d840)}]{sound(12)}" eob
+
+l_0xc5d840:
+    "{sound(120)}" eob
+
+l_0xc5d844:
+    "{unset(flag 446)}{set(flag 226)}" call(l_0xc5d894) "{unset(flag 226)}" call(data_33.l_0xc7de72) eob
+
+l_0xc5d858:
+    "{unset(flag 646)}{set(flag 227)}" call(l_0xc5d894) "{unset(flag 227)}" call(data_33.l_0xc7de72) eob
+
+l_0xc5d86c:
+    "{unset(flag 647)}{set(flag 228)}" call(l_0xc5d894) "{unset(flag 228)}" call(data_33.l_0xc7de72) eob
+
+l_0xc5d880:
+    "{unset(flag 648)}{set(flag 229)}" call(l_0xc5d894) "{unset(flag 229)}" call(data_33.l_0xc7de72) eob
+
+l_0xc5d894:
+    call(data_19.l_0xc659bf) call(l_0xc5d917) goto(l_0xc5d89e)
+
+l_0xc5d89e:
+    "{open_hp}" call(data_14.l_0xc5e456) "[1B 02 {e(l_0xc5d905)}]{store_registers}[19 19 00 00][1D 0B 00][1B 02 {e(l_0xc5d8fb)}]" call(l_0xc5d974) call(data_33.l_0xc7dd4f) "[11]{clearline}[09 02 {e(l_0xc5d8da)} {e(l_0xc5d8d0)}]" goto(l_0xc5d8d0)
+
+l_0xc5d8d0:
+    call(l_0xc5d993) goto(l_0xc5d89e)
+
+l_0xc5d8da:
+    "[1D 08 00 00]{open_wallet}{sound(118)}{load_registers}[1D 0F 00 00]" call(l_0xc5d936) "{window_closeall}" call(data_33.l_0xc7dde8) call(data_19.l_0xc659c8) eob
+
+l_0xc5d8fb:
+    call(l_0xc5d9b2) goto(l_0xc5d89e)
+
+l_0xc5d905:
+    call(l_0xc5d955) "{window_closeall}" call(data_33.l_0xc7dde8) call(data_19.l_0xc659c8) eob
+
+l_0xc5d917:
+    "[1B 05][06 E2 00 {e(l_0xc5d9d1)}][06 E3 00 {e(l_0xc5db01)}][06 E4 00 {e(l_0xc5dc17)}][06 E5 00 {e(l_0xc5dcf9)}]" eob
+
+l_0xc5d936:
+    "[1B 05][06 E2 00 {e(l_0xc5da27)}][06 E3 00 {e(l_0xc5db32)}][06 E4 00 {e(l_0xc5dc3c)}][06 E5 00 {e(l_0xc5dd29)}]" eob
+
+l_0xc5d955:
+    "[1B 05][06 E2 00 {e(l_0xc5da58)}][06 E3 00 {e(l_0xc5db54)}][06 E4 00 {e(l_0xc5dc63)}][06 E5 00 {e(l_0xc5dd52)}]" eob
+
+l_0xc5d974:
+    "[1B 05][06 E2 00 {e(l_0xc5da85)}][06 E3 00 {e(l_0xc5db7f)}][06 E4 00 {e(l_0xc5dc91)}][06 E5 00 {e(l_0xc5dd6c)}]" eob
+
+l_0xc5d993:
+    "[1B 05][06 E2 00 {e(l_0xc5dab3)}][06 E3 00 {e(l_0xc5dbbf)}][06 E4 00 {e(l_0xc5dcc1)}][06 E5 00 {e(l_0xc5dda3)}]" eob
+
+l_0xc5d9b2:
+    "[1B 05][06 E2 00 {e(l_0xc5dacb)}][06 E3 00 {e(l_0xc5dbeb)}][06 E4 00 {e(l_0xc5dcdf)}][06 E5 00 {e(l_0xc5ddcc)}]" eob
+
+l_0xc5d9d1:
+    "@Huff, puff, huff... wheeeeze!  I ran HERE AS fast AS I COULD." next
+    "@I'M plum tuckered OUT." next
+    "@WHAT HAVE YOU GOT FOR sale?[03]" eob
+
+l_0xc5da27:
+    "@THANKS, sonny." next
+    "@YOU certainly made IT WORTH MY WHILE TO COME ALL THIS WAY!" end
+
+l_0xc5da58:
+    newline
+    "@OH, SAY IT ain'T SO!  AND AFTER I ran HERE AS fast AS I COULD!" end
+
+l_0xc5da85:
+    "[1B 06]" newline
+    "@[1C 05 00]?" linebreak
+    "  BE GIVE YOU {swap}$[1C 0A 00 00 00 00]." next
+    "@HOW'S THAT FOR A fair OFFER?" linebreak
+    eob
+
+l_0xc5dab3:
+    "@THAT'S TOO BAD..." next
+    "@DO YOU HAVE ANYTHING ELSE YOU WANT TO SELL?[03]" eob
+
+l_0xc5dacb:
+    newline
+    "@OH, jumpin' jehosaphat!  I DON'T THINK I CAN BUY THAT." next
+    "@WHAT ELSE CAN YOU SELL ME?[03]" eob
+
+l_0xc5db01:
+    "@I saw YOUR sign.  SO, I thought I'D stop BY." next
+    "@WHAT'RE YOU peddlin'?[03]" eob
+
+l_0xc5db32:
+    newline
+    "@OH, THANK YOU SO MUCH!  IT WAS WELL WORTH THE trip!" end
+
+l_0xc5db54:
+    newline
+    "@I CAN'T believe IT!" next
+    "@AFTER I took ALL THE trouble TO GET OUT HERE!" end
+
+l_0xc5db7f:
+    "[1B 06]" newline
+    "@THE [1C 05 00]?" linebreak
+    "  Hmmm...  HOW ABOUT" linebreak
+    "  {swap}$[1C 0A 00 00 00 00]?" next
+    "@HOW DOES THAT OFFER strike YOU?" linebreak
+    eob
+
+l_0xc5dbbf:
+    newline
+    "@MY, MY!" linebreak
+    "  YOU CAN'T DO THAT TO ME!" next
+    "@WELL, HAVE YOU GOT ANYTHING ELSE FOR sale?[03]" eob
+
+l_0xc5dbeb:
+    newline
+    "@ALREADY GOT ME ONE OF THOSE." next
+    "@ANYTHING ELSE worthwhile FOR sale?[03]" eob
+
+l_0xc5dc17:
+    "@HI!" linebreak
+    "  IS THIS A tool SHOP?  Cool!" next
+    "@WHAT ARE YOU SELLING?[03]" eob
+
+l_0xc5dc3c:
+    newline
+    "@THANKS A lot!" linebreak
+    "  IT SURE WAS WORTH IT TO COME ALL THE WAY OUT HERE!" end
+
+l_0xc5dc63:
+    newline
+    "@OH, C'MON!" next
+    "@YOU HAVE NO idea HOW MUCH trouble IT WAS FOR ME TO GET HERE!" end
+
+l_0xc5dc91:
+    "[1B 06]" newline
+    "@THE [1C 05 00]?" linebreak
+    "  HOW ABOUT {swap}$[1C 0A 00 00 00 00]..." next
+    "@IS THAT A fair trade?" linebreak
+    eob
+
+l_0xc5dcc1:
+    newline
+    "@YOU DON'T THINK SO?  OK, HAVE YOU GOT ANYTHING ELSE THEN?[03]" eob
+
+l_0xc5dcdf:
+    newline
+    "@Uhhh, I CAN'T BUY THAT..." next
+    "@GOT ANYTHING ELSE?[03]" eob
+
+l_0xc5dcf9:
+    "@HI, HOW ARE YA?  IS THIS A tool SHOP OR SOMETHING?" next
+    "@WHAT ARE YOU SELLING, ANYWAY?[03]" eob
+
+l_0xc5dd29:
+    newline
+    "@THANKS!  I HAVE TO SAY, IT WAS WELL WORTH MY trouble TO COME OUT HERE." end
+
+l_0xc5dd52:
+    newline
+    "@THAT'S JUST GREAT!" linebreak
+    "  YOU CAN'T DO THIS TO ME!" end
+
+l_0xc5dd6c:
+    "[1B 06]" newline
+    "@THE [1C 05 00]?" linebreak
+    "  I'D OFFER ABOUT" linebreak
+    "  {swap}$[1C 0A 00 00 00 00] FOR THAT." next
+    "@IS IT A deal?" linebreak
+    eob
+
+l_0xc5dda3:
+    newline
+    "@HAVE IT YOUR WAY." next
+    "@DID YOU SAY YOU HAVE SOME OTHER THINGS FOR sale?[03]" eob
+
+l_0xc5ddcc:
+    newline
+    "@I'M NOT INTERESTED IN ONE OF THOSE." next
+    "@CAN YOU sHOW ME ANYTHING ELSE?[03]" eob
+
+l_0xc5ddf1:
+    call(data_33.l_0xc7de2f) "{unset(flag 446)}{unset(flag 646)}{unset(flag 647)}{unset(flag 648)}{window_open(1)}@HELLO!" linebreak
+    "  (gasp... pant...)" next
+    "@I saw YOUR sign" linebreak
+    "  (gasp... pant...)," next
+    "@AND thought I SHOULD stop AND BUY SOMETHING." next
+    "@I tried AND tried TO FIND IT" linebreak
+    "  (gasp... pant...)" linebreak
+    "  BUT NO such LUCK." next
+    "@I THINK YOU SHOULD GIVE THIS UP AND GO home." next
+    "@IF YOU took YOUR BUSINESS MORE seriously," next
+    "@YOU WOULD BE MORE considerate OF YOUR customers![03]" call(data_33.l_0xc7de54) "{unset(flag 754)}" eob
+
+l_0xc5decb:
+    "{unset(flag 657)}" call(data_00.l_0xc50000) goto(l_0xc5ded3)
+
+l_0xc5ded3:
+    "[19 02]BUY[02][19 02]SELL[02][1C 07 02][11]{clearline}[09 02 {e(l_0xc5df05)} {e(l_0xc5df3a)}]" goto(l_0xc5deef)
+
+l_0xc5deef:
+    "[06 91 02 {e(l_0xc5defc)}]" call(data_00.l_0xc50330) eob
+
+l_0xc5defc:
+    call(data_00.l_0xc50198) "{unset(flag 657)}" eob
+
+l_0xc5df05:
+    call(data_00.l_0xc504c8) "{open_hp}" call(data_12.l_0xc5d5ab) "[1B 02 {e(l_0xc5df61)}]" call(data_14.l_0xc5e3bc) "{store_registers}[1D 03 FF][1B 02 {e(l_0xc5df89)}]{load_registers}" call(l_0xc5e0a9) "[06 E0 00 {e(l_0xc5df56)}]" goto(l_0xc5df61)
+
+l_0xc5df3a:
+    call(data_14.l_0xc5e431) "[1B 02 {e(l_0xc5dfa7)}]" call(data_14.l_0xc5e1ef) "[06 E1 00 {e(l_0xc5df56)}]" goto(l_0xc5df61)
+
+l_0xc5df56:
+    call(data_00.l_0xc51568) "{unset(flag 224)}{unset(flag 225)}" goto(l_0xc5df61)
+
+l_0xc5df61:
+    call(data_00.l_0xc51700) call(data_33.l_0xc7dd4f) call(data_33.l_0xc7dd5e) "[09 02 {e(l_0xc5df7f)} {e(l_0xc5deef)}]" goto(l_0xc5deef)
+
+l_0xc5df7f:
+    call(data_00.l_0xc51898) goto(l_0xc5ded3)
+
+l_0xc5df89:
+    call(data_00.l_0xc50f66) call(data_33.l_0xc7dd4f) call(data_33.l_0xc7dd5e) "[09 02 {e(l_0xc5df3a)} {e(l_0xc5deef)}]" goto(l_0xc5deef)
+
+l_0xc5dfa7:
+    call(data_00.l_0xc513a4) goto(l_0xc5df61)
+
+l_0xc5dfb1:
+    "{unset(flag 657)}" newline
+    call(data_00.l_0xc50000) goto(l_0xc5dfba)
+
+l_0xc5dfba:
+    call(data_00.l_0xc504c8) "{open_hp}" call(data_12.l_0xc5d5ab) "[1B 02 {e(l_0xc5e013)}]{store_registers}[1D 03 FF][1B 02 {e(l_0xc5e029)}]{load_registers}" call(data_14.l_0xc5e3bc) call(l_0xc5e0a9) "[06 E0 00 {e(l_0xc5dfef)}]" goto(l_0xc5dffa)
+
+l_0xc5dfef:
+    call(data_00.l_0xc51568) "{unset(flag 224)}{unset(flag 225)}" goto(l_0xc5dffa)
+
+l_0xc5dffa:
+    call(data_00.l_0xc51700) call(data_33.l_0xc7dd4f) call(data_33.l_0xc7dd5e) "[09 02 {e(l_0xc5dfba)} {e(l_0xc5e013)}]" goto(l_0xc5e013)
+
+l_0xc5e013:
+    "[06 91 02 {e(l_0xc5e020)}]" call(data_00.l_0xc50330) eob
+
+l_0xc5e020:
+    "{unset(flag 657)}" call(data_00.l_0xc50198) eob
+
+l_0xc5e029:
+    call(data_00.l_0xc50f66) eob
+
+l_0xc5e02f:
+    "{unset(flag 657)}" newline
+    call(data_00.l_0xc50000) goto(l_0xc5e038)
+
+l_0xc5e038:
+    call(data_00.l_0xc504c8) "{open_hp}" call(data_12.l_0xc5d5ab) "[1B 02 {e(l_0xc5e08d)}]{store_registers}[1D 03 FF][1B 02 {e(l_0xc5e0a3)}]{load_registers}" call(data_14.l_0xc5e3bc) call(l_0xc5e0a9) "[06 E0 00 {e(l_0xc5e069)}]" eob
+
+l_0xc5e069:
+    call(data_00.l_0xc51568) "{unset(flag 224)}{unset(flag 225)}" call(data_00.l_0xc51700) call(data_33.l_0xc7dd4f) call(data_33.l_0xc7dd5e) "[09 02 {e(l_0xc5e038)} {e(l_0xc5e08d)}]" goto(l_0xc5e08d)
+
+l_0xc5e08d:
+    "[06 91 02 {e(l_0xc5e09a)}]" call(data_00.l_0xc50330) eob
+
+l_0xc5e09a:
+    "{unset(flag 657)}" call(data_00.l_0xc50198) eob
+
+l_0xc5e0a3:
+    call(data_00.l_0xc50f66) eob
+
+l_0xc5e0a9:
+    call(data_14.l_0xc5e24b) "[1B 03 {e(data_14.l_0xc5e1d6)}]{load_registers}" call(data_00.l_0xc50660) "[1D 19 02][1B 02 {e(data_14.l_0xc5e0cc)}][19 10 01]" goto(data_14.l_0xc5e0de)
+

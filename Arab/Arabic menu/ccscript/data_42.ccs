@@ -1,0 +1,403 @@
+/*
+ * EarthBound Text Dump
+ * TIME: 18:05:00 - 09/08/2026
+ * Generated using CCScriptWriter.
+ */
+
+command e(label) "{long label}"
+
+// Text Data
+l_0xc8dc4f:
+    "[06 D6 00 {e(l_0xc8dd12)}][06 47 00 {e(l_0xc8dcf9)}][06 7C 00 {e(l_0xc8dcb2)}][06 28 02 {e(l_0xc8dc8d)}]@I'M GLAD YOU'RE GOING TO HELP US,{pause(20)} BUT YOU'RE PRETTY young." end
+
+l_0xc8dc8d:
+    "@WELL, WE'LL GIVE IT A TRY.{pause(20)}  IT'S BETTER than NOTHING, I GUESS." end
+
+l_0xc8dcb2:
+    "@HERE, zombie, zombie, zombie...  I HAVE A NICE bone FOR YOU..." end
+
+l_0xc8dcd6:
+    "@YOU MIGHT NOT understand MY saying THIS,{pause(10)} BUT,{pause(10)} POOR zombies..." end
+
+l_0xc8dcf9:
+    "@NOW YOU CAN GO THROUGH THE tunnel anytime YOU WANT!" end
+
+l_0xc8dd12:
+    "@Actually, I'M KIND OF GLAD I GOT TO SEE REAL zombies." end
+
+l_0xc8dd35:
+    "[06 D6 00 {e(l_0xc8df28)}][06 47 00 {e(l_0xc8de88)}][06 7C 00 {e(l_0xc8de2c)}][06 28 02 {e(l_0xc8de13)}][06 0E 00 {e(l_0xc8dd98)}]@THE zombies ARE slowly advancing toward THE tent." next
+    "@EVERYONE, I repeat--{pause(15)}THE zombies ARE ON THE move!" end
+
+l_0xc8dd98:
+    "@SO, THIS weird object WAS flying AROUND AND crashed IN THE graveyard..." next
+    "@IT looked LIKE IT WAS straight OUT OF A{pause(20)} Saturday morning cartoon!" next
+    "@Wow!  DID YOU COME HERE IN THAT flying CONTRAPTION?" end
+
+l_0xc8de13:
+    "@SO YOU'RE GOING TO USE THIS tent AS A trap..." end
+
+l_0xc8de2c:
+    "@HEY, HEY, HEY! ...stupid zombies... COME ON over!" end
+
+l_0xc8de4a:
+    "@WE DID IT!{pause(15)}  DID YOU LOOK IN THE tent?" next
+    "@YA ha!  WE taught THOSE stupid zombies A lesson!" end
+
+l_0xc8de88:
+    "@THAT round flying object... A KID WITH glasses WAS ON board." next
+    "@THE craft landed near THE graveyard, RIGHT?" next
+    "@CAN YOU fix IT?" linebreak
+    "[19 02]Yes[02] [19 02]NO[02][1C 07 02][11]{clearline}[09 02 {e(l_0xc8def6)} {e(l_0xc8df0d)}]" goto(l_0xc8def6)
+
+l_0xc8def6:
+    "@IT WAS heavily damaged, THOUGH, RIGHT?" end
+
+l_0xc8df0d:
+    "@IT'S such A waste, BUT WE CAN'T DO MUCH ABOUT IT..." end
+
+l_0xc8df28:
+    "@I didn'T LIKE fighting THE zombies,{pause(15)} BUT THOSE days WERE NEVER dull!" end
+
+l_0xc8df51:
+    "@WE painted over ALL THE damaged parts OF THE Sky Runner." next
+    "@NOW I wonder HOW YOU start THIS THING UP?" end
+
+l_0xc8df8a:
+    "@I WANT YOU TO stay,{pause(15)} BUT IF YOU CAN'T ...SO long!" next
+    "@THANKS FOR every LITTLE ol' THING." end
+
+l_0xc8dfbb:
+    call(data_21.l_0xc680e2) eob
+
+l_0xc8dfc1:
+    "[06 47 00 {e(l_0xc8dff7)}]@BE careful WHILE walking AROUND outside,{pause(15)} ESPECIALLY near THE graveyard." end
+
+l_0xc8dff7:
+    "@ESPECIALLY near THE graveyard,{pause(15)} IT'S dangerous." next
+    "@BUT NOW IT'S BEEN cleaned UP, SO IT'S safe, {pause(20)}JUST TO let YOU KNOW." end
+
+l_0xc8e044:
+    call(data_43.l_0xc900bd) eob
+
+l_0xc8e04a:
+    "[06 47 00 {e(l_0xc8e07c)}]@I'M stronger than A zombie,{pause(15)} BUT A BUNCH OF zombies ganged UP ON ME." end
+
+l_0xc8e07c:
+    "@IF YOU WOULD HAVE taken ME along TO hunt zombies OR SOMETHING," next
+    "@I WOULD HAVE BEEN A BIG HELP." end
+
+l_0xc8e0ad:
+    "[06 47 00 {e(l_0xc8e0d8)}]@THE zombies GOT ME..." next
+    "@I SHOULD HAVE gotten SOME zombie insurance." end
+
+l_0xc8e0d8:
+    "@I'M NOT AFRAID OF NO zombie." next
+    "@WHEN they COME OUT, BE beat them BY myself." next
+    "@Actually I DON'T WANT them TO COME OUT.{pause(20)}  They'RE WAY TOO scary." end
+
+l_0xc8e132:
+    call(data_43.l_0xc9002b) eob
+
+l_0xc8e138:
+    call(data_12.l_0xc5d317) eob
+
+l_0xc8e13e:
+    call(data_12.l_0xc5d323) eob
+
+l_0xc8e144:
+    call(data_12.l_0xc5d341) eob
+
+l_0xc8e14a:
+    "[06 47 00 {e(l_0xc8e176)}]@Zombies AND ghosts ARE ON THE loose HERE.{pause(20)}  WELCOME TO Threed." end
+
+l_0xc8e176:
+    "@Zombies AND ghosts ARE{pause(20)} NOT ON THE loose ANYMORE." next
+    "@OH yeah, YOU GUYS GOT rid OF THE monsters.  Ooops!  He he." end
+
+l_0xc8e1bd:
+    "[06 47 00 {e(l_0xc8e251)}][06 7D 00 {e(l_0xc8e218)}]@Zombies AND ghosts ARE ON THE loose HERE, SO I CAN'T GET TO Twoson OR Fourside." next
+    "@MAYbe THE hidden road IN THE graveyard IS safe..." end
+
+l_0xc8e218:
+    "@YOU GUYS GOT rid OF THE zombies," next
+    "@'cept THE ghosts IN THE tunnel SEEM scarier than EVER!" end
+
+l_0xc8e251:
+    "@IF YOU weren'T HERE,{pause(15)} I MIGHT HAVE HAD TO BE friendly WITH THE zombies!" end
+
+l_0xc8e275:
+    "[06 47 00 {e(l_0xc8e2c7)}]@THIS town seems VERY dark, RIGHT?" next
+    "@THE people ARE mostly living AT THE center OF town." next
+    "@I wonder HOW WE SHOULD GET THE town BACK FROM THE zombies?" end
+
+l_0xc8e2c7:
+    "@THIS town used TO BE dark,{pause(15)} BUT THANKS TO YOU, NOW IT'S bright." end
+
+l_0xc8e2ea:
+    "[06 47 00 {e(l_0xc8e33b)}]@HEY, YOU DON'T LOOK SO HAPPY,{pause(15)} YOU'D BETTER cheer UP, OR YOU'LL become A zombie." next
+    "@SOME people HAVE ALREADY become tools OF THE zombies." end
+
+l_0xc8e33b:
+    "[19 10 01]{result_is(2)}@I'M SO GLAD YOU wiped OUT THE zombies.{pause(15)}  Let ME GIVE YOU A kiss." next
+    "@*smooch*  Tee hee hee...  I'M blushing." end goto(l_0xc8e388)
+
+l_0xc8e388:
+    "[06 47 00 {e(l_0xc8e42a)}][06 7D 00 {e(l_0xc8e3fb)}]@THE headquarters OF THE Zombie Relief Corps" next
+    "@IS IN THE circus tent AT THE center OF town." next
+    "@WE WANT TO crush THE zombies, except I THINK they'LL crush US." end
+
+l_0xc8e3fb:
+    "@I thought THE zombies WERE gone...  BUT LOOK AT THE surroundings..." next
+    "@IT'S STILL dark!" end
+
+l_0xc8e42a:
+    "@WE won because OF OUR brains,{pause(15)} GUTS,{pause(15)} AND togetherness." next
+    "@Wow!{pause(15)}  WHAT A rush!" end
+
+l_0xc8e467:
+    "[06 47 00 {e(l_0xc8e501)}]@THERE'S A rumor THAT THERE IS AN underground path AT THE edge OF THE graveyard" next
+    "@THAT takes YOU somewhere." next
+    "@WHEN YOU GET THROUGH THE path," next
+    "@YOU'LL meet A dirty,{pause(15)} stinky,{pause(15)} ugly,{pause(15)} POWERFUL monster." next
+    "@I WET MY pants JUST thinking ABOUT IT." end
+
+l_0xc8e501:
+    "@YOU'VE BEEN THROUGH SOME TOUGH battles!" end
+
+l_0xc8e515:
+    "[06 47 00 {e(l_0xc8e5a4)}][06 45 00 {e(l_0xc8e576)}]@?{pause(5)}?{pause(5)}?  THERE'S BEEN A circus tent AT THE center OF town FOR A long TIME." next
+    "@I saw ANOTHER tent TO THE south.  I wonder WHEN IT went UP?" end
+
+l_0xc8e576:
+    "@THAT strange tent...{pause(20)}  IT WAS A monster!" next
+    "@I'M GLAD I didn'T GO inside!" end
+
+l_0xc8e5a4:
+    "@Visit Threed AGAIN!" end
+
+l_0xc8e5b1:
+    "[06 47 00 {e(l_0xc8e5f7)}][06 7D 00 {e(l_0xc8e5f7)}]@I'M SO scared OF THE zombies, I spend ALL OF MY TIME running FROM them." next
+    "@I CAN'T EVEN GET home!" end
+
+l_0xc8e5f7:
+    "@I HAD TO RUN ALL over TO escape THE zombies." next
+    "@NOW I CAN'T remember where MY house IS..." end
+
+l_0xc8e62c:
+    "@HEY, DO YOU remember ME?" next
+    "@I HAD TO RUN ALL over TO escape THE zombies." next
+    "@NOW I CAN'T remember where MY house IS..." next
+    "@I told YOU THIS before, remember?" next
+    "@HUH?  I NEVER saw YOU before?" next
+    "@I GUESS I CAN'T remember ANYTHING RIGHT." end
+
+l_0xc8e6a9:
+    "@(YOU'RE awfully KIND taking TIME OUT TO TALK TO A mouse.{pause(20)}  THIS mouse LOVES YOU!)" end
+
+l_0xc8e6e3:
+    "@Owoooo![03]" eob
+
+l_0xc8e6ed:
+    "[06 47 00 {e(l_0xc8e715)}]@HOW CAN YOU smile LIKE THAT IN A dangerous PLACE LIKE THIS?" end
+
+l_0xc8e715:
+    "@I thought THERE WAS SOMETHING MORE TO YOU than JUST YOUR smile." end
+
+l_0xc8e734:
+    "[06 47 00 {e(l_0xc8e7b3)}]@I saw A beat-UP tour bus GOING TO Fourside.{pause(20)}  WE CAN'T GO THROUGH THE tunnel." next
+    "@THE band WAS REALLLY noisy,{pause(15)} SO THE ghosts didn'T approach THE bus." next
+    "@IT MUST BE GREAT TO BE SO HAPPY-GO-lucky, HUH!" end
+
+l_0xc8e7b3:
+    "@I wanted TO CATCH ONE OF THE ghosts IN THE tunnel AND KEEP IT AS A pet." next
+    "@I'M JUST teasin'.  I CAN tease LIKE THAT NOW THAT they'RE gone." end
+
+l_0xc8e804:
+    "[06 49 00 {e(l_0xc8e9e8)}][06 47 00 {e(l_0xc8e95d)}]@I'M only telling YOU THIS because YOU LOOK LIKE YOU'RE JUST passing THROUGH." next
+    "@THE truth IS,{pause(15)} I WORK FOR THE monsters." next
+    "@THE humans SEEM TO BE losing," next
+    "@SO I'M ON THE zombies' side FOR MY own protection." next
+    "@THE zombies' leader likes Fly Honey.  He MAKES HIS followers collect IT." next
+    "@YOU KNOW--bees MAKE bee honey AND flies MAKE Fly Honey." next
+    "@THE zombie leader IS STRONG because" next
+    "@he ALWAYS eats peanut butter AND Fly Honey sandwiches...[06 45 00 {e(l_0xc8e95b)}]" next
+    "@I GOT lots OF Fly Honey stored IN THE tent TO THE south." next
+    "@BE deliver IT TO THE zombie leader soon." end
+
+l_0xc8e95b:
+    end
+
+l_0xc8e95d:
+    "@I heard THAT YOU beat THE zombie leader" next
+    "@AFTER YOU GOT SOME important info FROM ME." next
+    "@Heh heh heh..." next
+    "@YOU SHOULD AT least THANK ME... OR HOW ABOUT A shoulder massage..." next
+    "@WHY ARE YOU giving ME such A dirty LOOK, YOU brat!{pause(10)}  Ptooie!" end
+
+l_0xc8e9e8:
+    "@...SINCE THEN, I'VE REALLLY matured." next
+    "@I AM DOING WELL IN THE health FOOD BUSINESS." next
+    "@People CAN GET over ANY illness they MIGHT CATCH." next
+    "@DON'T YOU THINK IT'S A GREAT BUSINESS?" linebreak
+    "[19 02]Yes[02] [19 02]NO[02][1C 07 02][11]{clearline}[09 02 {e(l_0xc8ea79)} {e(l_0xc8ea6a)}]" goto(l_0xc8ea6a)
+
+l_0xc8ea6a:
+    "@OKAY... SO IT'S NOT FOR YOU." end
+
+l_0xc8ea79:
+    "@I COULD MAKE YOU believe ANYTHING..." end
+
+l_0xc8ea8b:
+    "@AFTER THE buses started running AGAIN," next
+    "@I DECIDED TO COME SEE MY boyfriend... I REALLLY SHOULDN'T HAVE, THOUGH." end
+
+l_0xc8eace:
+    "@Wo!  DUDE!{pause(15)}  LIKE,{pause(15)} MY old girlfriend FROM Twoson hunted ME DOWN, MAN." next
+    "@I'M totally bummed, 'CAUSE I HAVE ANOTHER girlfriend HERE IN Threed." end
+
+l_0xc8eb2c:
+    "@Ha ha ha ...check him OUT." next
+    "@I THINK he'S THE bee'S knees,{pause(15)} oops, I mean WAY cool.{pause(20)}  He used TO BE IN A band." end
+
+l_0xc8eb75:
+    "{window_open(1)}@Ga{pause(5)}A{pause(5)}o{pause(5)}o{pause(1)}o{pause(1)}o{pause(1)}r{pause(1)}r{pause(1)}g{pause(1)}g!!![03]{window_closeall}{pause(1)}{unset(flag 49)}" call(data_21.l_0xc68538) "[1B 03 {e(l_0xc8ebdd)}][1F 1E 13 02 09][1F 1E 14 02 09][1F 1E 15 02 09]{pause(120)}{set(flag 669)}{set(flag 69)}{unset(flag 373)}{pause(1)}[1F 21 A0]{pause(1)}[1F E5 FF]" call(data_40.l_0xc88761) "{unset(flag 11)}" goto(data_31.l_0xc7a2f7)
+
+l_0xc8ebdd:
+    "{unset(flag 11)}{set(flag 49)}" eob
+
+l_0xc8ebe4:
+    "{window_open(1)}@(He stares INTO YOUR soul.)[03]{window_closeall}[06 0E 00 {e(data_50.l_0xc9992f)}]{set(flag 46)}{set(flag 433)}{set(flag 588)}" eob
+
+l_0xc8ec0f:
+    "[19 23 16 02 01 FF 00][1F 16 16 02 00][1F 1A 16 02 03]{pause(30)}[1F 1B 16 02]{window_open(1)}@(He stares INTO YOUR soul.)[03]{window_closeall}{sound(114)}{pause(60)}[1F F1 17 02 F7 02][1F 61][1F E6 17 02][19 23 17 02 01 01 00][1F 16 17 02 00][1F 1A 17 02 03]{pause(30)}[1F 1B 17 02]{window_open(1)}@(He LOOKS YOU over.)[03]{window_closeall}[1F E9 17 02][06 0E 00 {e(data_50.l_0xc9992f)}]{set(flag 46)}{set(flag 433)}{set(flag 588)}" eob goto(l_0xc8ec90)
+
+l_0xc8ec90:
+    "{window_open(1)}@(He LOOKS YOU over.)[03]{window_closeall}[06 0E 00 {e(data_50.l_0xc9992f)}]{set(flag 46)}{set(flag 433)}{set(flag 588)}" eob
+
+l_0xc8ecb4:
+    call(data_12.l_0xc5d32f) eob
+
+l_0xc8ecba:
+    "@TAKE A LOOK AT THAT chick IN front OF THE hotel." next
+    "@Regardless OF SOME OF THE people I'VE seen HER hanging OUT WITH," next
+    "@I THINK I'D LIKE TO spend SOME TIME WITH HER!" end
+
+l_0xc8ed1e:
+    "[06 D6 00 {e(l_0xc8edcc)}][06 47 00 {e(l_0xc8ed87)}]@I overheard THE zombies whisper," next
+    "@<Master BELCH WILL GIVE US OUR lives BACK.>" next
+    "@...Master BELCH IS THE zombie leader.{pause(15)}  He MUST BE REALLLY pukey." end
+
+l_0xc8ed87:
+    "@LIKE I told YOU, THERE WAS A barfy BAD GUY named BELCH." next
+    "@THANK YOU FOR giving him THE BIG flush." end
+
+l_0xc8edcc:
+    "@THIS town HAS COMPLETELY CHANGED FROM THE first TIME YOU WERE HERE." next
+    "@CAN YOU FEEL THE love?" end
+
+l_0xc8ee02:
+    "[06 49 00 {e(l_0xc8eeb4)}][06 47 00 {e(l_0xc8ee6e)}]@THAT'S RIGHT, THERE IS A rumor THAT A monster called BELCH IS screwing UP THE town." next
+    "@BELCH!{pause(20)}  THAT'S A gross,{pause(15)} twisted name EVEN FOR A monster!" end
+
+l_0xc8ee6e:
+    "@Bu{pause(5)}u{pause(5)}u{pause(5)}u{pause(5)}rp!" next
+    "@Oops... NOW BE GET <BELCH> FOR A nickname.  Hee hee hee... UH... crud." end
+
+l_0xc8eeb4:
+    "@ISN'T YOUR backpack WORN OUT?{pause(20)}  OH, IF only THOSE straps COULD TALK..." end
+
+l_0xc8eee5:
+    "@Yeah, I worked FOR THE zombies," next
+    "@BUT I betrayed them TOO.{pause(20)}  I'M A con MAN, SO I KNOW THE score." next
+    "@BELCH GIVES life TO THE zombies, BUT BELCH works FOR Giygas," next
+    "@WHO I heard MIGHT BE female." next
+    "@WELL, I'M NOT REALLLY SURE whether Giygas IS A male OR A female." next
+    "@I'M A HELPful con MAN, DON'T YOU THINK?" end
+
+l_0xc8ef99:
+    "@I saw A suspicious woman talking WITH THE zombies AROUND HERE." end
+
+l_0xc8efb9:
+    "[06 47 00 {e(l_0xc8f0d2)}][06 7D 00 {e(l_0xc8f086)}][06 7C 00 {e(l_0xc8f066)}][06 28 02 {e(l_0xc8f031)}]@Frankly, I'M running scared." next
+    "@I DON'T mean THAT I actually RUN AROUND.{pause(20)}  I JUST mean I AM frightened." next
+    "@Conditions IN THE town ARE getting worse." end
+
+l_0xc8f031:
+    "@THIS GUY AT THE PIZZA joint told ME ABOUT A new product called <Zombie PAPER.>" end
+
+l_0xc8f066:
+    "@<Zombie PAPER> IS A stupid product name." end
+
+l_0xc8f086:
+    "@Zombie PAPER REALLLY works, SO I hope SOMEONE comes UP WITH <PRETTY girl PAPER.>" next
+    "@Oops,{pause(15)} THAT wasn'T A NICE THING TO SAY." end
+
+l_0xc8f0d2:
+    "@YOU made OUR lives peaceful.  I CAN sleep AGAIN." next
+    "@IT'S LIKE YOU used A BUNCH OF <peace PAPER,> RIGHT?  Ha ha ha." end
+
+l_0xc8f11b:
+    "[06 47 00 {e(l_0xc8f208)}][06 7D 00 {e(l_0xc8f1b5)}][06 28 02 {e(l_0xc8f193)}]@People used TO call ME evil, BUT THESE zombies ARE MUCH MORE scary." next
+    "@I left MY WIFE AND kids AT home TO escape TO THIS tent." next
+    "@THAT'S HOW scary THE zombies ARE." end
+
+l_0xc8f193:
+    "@YOU CAN DO whatever YOU WANT--" next
+    "@JUST save MY life." end
+
+l_0xc8f1b5:
+    "@THOSE zombies stuck TO THE floor..." next
+    "@I wonder IF they COULD STILL GET ME." next
+    "@I DON'T CARE WHAT happens TO ANYONE ELSE,{pause(15)} I JUST WANT TO save MY own skin!" end
+
+l_0xc8f208:
+    "@THE town IS AT peace,{pause(15)} BUT MY WIFE AND kids WON'T speak TO ME." next
+    "@WHAT'S THE problem?" end
+
+l_0xc8f240:
+    "@A few days ago, THE zombies GOT SOME kids AT THIS hotel." next
+    "{unset(flag 589)}{counter(1)}" call(data_33.l_0xc7dc7f) "[1B 02 {e(l_0xc8f296)}]@THE boy HAD A red cap...{pause(30)} OR WAS IT A blue cap?" end
+
+l_0xc8f296:
+    "@THE boy HAD A red cap...{pause(30)}  HEY!{pause(15)}  IT WAS YOU!" end
+
+l_0xc8f2b7:
+    "@THANK YOU FOR bringing peace AND happiness BACK TO Threed.  THANKS!" next
+    "@Peace!{pause(20)}  Love!" end
+
+l_0xc8f2ef:
+    "@I REALLLY didn'T THINK THOSE kids COULD HAVE saved THE town." next
+    "@WHO WOULD HAVE EVER imagined IT?" end
+
+l_0xc8f324:
+    "@I WON'T FORGET YOU." next
+    "@WON'T YOU COME BACK TO Threed sometime?" end
+
+l_0xc8f344:
+    "@SINCE THE leader OF THE monsters IS gone," next
+    "@THE ghosts IN THE tunnel HAVE disappeared." next
+    "@THE buses CAN GET THROUGH THE tunnel NOW." end
+
+l_0xc8f392:
+    "@I WANT TO GO THROUGH THE desert AND ON TO THE BIG city." next
+    "@I WANT TO SEE THE city," linebreak
+    "  AND I WANT TO smell LIKE THE BIG city." next
+    "@I'M A REAL urban-type OF GUY." end
+
+l_0xc8f3eb:
+    "@FROM THE bus stop AT THE hotel ALL THE WAY TO Fourside..." next
+    "@IS HOW MUCH?  DO YOU remember?" end
+
+l_0xc8f41f:
+    "[19 10 01]{rtoarg}@THANK YOU!" end goto(l_0xc8f42a)
+
+l_0xc8f42a:
+    "@YOU'RE heroes.{pause(20)}  THAT ROCKS!" end
+
+l_0xc8f43f:
+    "@Sweet!" end
+
+l_0xc8f448:
+    "@ALL RIGHTY!" end
+

@@ -1,0 +1,456 @@
+/*
+ * EarthBound Text Dump
+ * TIME: 18:05:00 - 09/08/2026
+ * Generated using CCScriptWriter.
+ */
+
+command e(label) "{long label}"
+
+// Text Data
+l_0xc63d40:
+    "@BE COME AND HELP YOU personally!" next
+    eob
+
+l_0xc63d54:
+    "[06 49 00 {e(l_0xc63dc8)}]{counter(1)}" call(data_33.l_0xc7dc7f) "[1B 03 {e(l_0xc63d93)}]@HEY BIG brother [1C 01 08]," linebreak
+    "  WE DON'T HAVE ANY OF YOUR STUFF IN storage RIGHT NOW." next
+    eob
+
+l_0xc63d93:
+    "[19 10 01]@" call(data_33.l_0xc7e6c5) ", WE DO NOT HAVE ANYTHING stored FOR SOMEONE" next
+    "[19 10 01]{swap}@BY THE name OF [1C 02 00]." next
+    eob goto(l_0xc63dc8)
+
+l_0xc63dc8:
+    "@I DON'T THINK WE HAVE ANYTHING OF yours IN storage." next
+    eob
+
+l_0xc63de3:
+    "[06 49 00 {e(l_0xc63e5a)}]@HELLO!" linebreak
+    "  THIS IS Escargo Express." next
+    "@I'M VERY SORRY, BUT ALL OUR delivery people ARE OUT, serving OTHER customers." next
+    "@WE CAN'T TAKE ANY delivery orders RIGHT NOW." next
+    "@PLEASE call BACK A LITTLE LATER.[03]" eob
+
+l_0xc63e5a:
+    "@HELLO, YOU HAVE reached Escargo Express." next
+    "@ALL OF OUR staff members ARE currently OUT OF THE office." next
+    "@PLEASE call AGAIN." linebreak
+    "  THIS IS A recording.[03]" eob
+
+l_0xc63eb0:
+    call(data_19.l_0xc659bf) "{unset(flag 645)}[1D 0C 01 01][18 07 02 00 00 00 00][1B 03 {e(l_0xc641b0)}][06 49 00 {e(l_0xc63f42)}]@HELLO, THIS IS Escargo Express!" next
+    "@YOUR delivery charge IS $18." next
+    "@YOU CAN cover THE bill, RIGHT?" linebreak
+    call(data_33.l_0xc7dd4d) "[11]{clearline}[09 02 {e(l_0xc63f74)} {e(l_0xc63f1f)}]" goto(l_0xc63f1f)
+
+l_0xc63f1f:
+    "@OH, I SEE." linebreak
+    "  PLEASE TRY US AGAIN.{wait}{window_closeall}" call(data_33.l_0xc7dde8) call(data_19.l_0xc659c8) eob
+
+l_0xc63f42:
+    "@HI, I'M FROM Escargo Express." next
+    "@I'M HERE TO pick UP YOUR STUFF." next
+    goto(l_0xc63f80)
+
+l_0xc63f74:
+    "[1D 14 12 00 00 00][1B 03 {e(l_0xc6427c)}]" goto(l_0xc63f80)
+
+l_0xc63f80:
+    "@WHAT DO YOU WANT ME TO TAKE?" next
+    "@I CAN TAKE UP TO three THINGS.[03]{open_hp}" goto(l_0xc63fa2)
+
+l_0xc63fa2:
+    call(data_14.l_0xc5e456) newline
+    "[1B 02 {e(l_0xc63f1f)}]{store_registers}[1D 0C 00 00][1B 03 {e(l_0xc64192)}]{load_registers}[19 1C 00 00][19 1D 01 00]@[1C 05 00]?[1D 0C 01 01][18 07 02 00 00 00 00][1B 03 {e(l_0xc64240)}]" newline
+    "  WILL THERE BE ANYTHING ELSE?" linebreak
+    call(data_33.l_0xc7dd4f) "[11]{clearline}[09 02 {e(l_0xc63ffd)} {e(l_0xc640a1)}]" goto(l_0xc640a1)
+
+l_0xc63ffd:
+    "@WHAT DO YOU WANT ME TO TAKE?[03]" goto(l_0xc6400a)
+
+l_0xc6400a:
+    call(data_14.l_0xc5e456) newline
+    "[1B 02 {e(l_0xc640a1)}]{store_registers}[1D 0C 00 00][1B 03 {e(l_0xc6419c)}]{load_registers}[19 1C 00 00][19 1D 02 00]@[1C 05 00]?" linebreak
+    "[1D 0C 01 01][18 07 02 00 00 00 00][1B 03 {e(l_0xc64240)}]" newline
+    "  WILL THERE BE ANYTHING ELSE?" linebreak
+    call(data_33.l_0xc7dd4f) "[11]{clearline}[09 02 {e(l_0xc64066)} {e(l_0xc640a1)}]" goto(l_0xc640a1)
+
+l_0xc64066:
+    "@WHICH ONE DO YOU WANT ME TO TAKE?[03]" goto(l_0xc64078)
+
+l_0xc64078:
+    call(data_14.l_0xc5e456) newline
+    "[1B 02 {e(l_0xc640a1)}]{store_registers}[1D 0C 00 00][1B 03 {e(l_0xc641a6)}]{load_registers}[19 1C 00 00][19 1D 03 00]@[1C 05 00]?" next
+    goto(l_0xc640a1)
+
+l_0xc640a1:
+    "@Let ME JUST confirm YOUR request.  YOU WANT ME TO TAKE" next
+    "[19 1D 01 00]@THE [1C 05 00][19 1D 02 00][1B 02 {e(l_0xc640f1)}]" linebreak
+    "  THE [1C 05 00][19 1D 03 00][1B 02 {e(l_0xc640f1)}]" linebreak
+    "  AND THE [1C 05 00]." goto(l_0xc640f1)
+
+l_0xc640f1:
+    next
+    "@IS THIS correct?" linebreak
+    call(data_33.l_0xc7dd4f) "[11]{clearline}[09 02 {e(l_0xc64116)} {e(l_0xc64155)}]" goto(l_0xc64155)
+
+l_0xc64116:
+    "[1D 09 12 00]{isset(flag 73)}[1F C0 01 {e(l_0xc6462e)}]{open_wallet}{sound(118)}" call(l_0xc64650) "@ALL RIGHT, certainly," linebreak
+    "  THANKS A lot!{wait}{window_closeall}" call(data_33.l_0xc7dde8) call(data_19.l_0xc659c8) eob
+
+l_0xc64155:
+    "[19 1D 01 01][1D 0E 00 00][19 1D 02 01][1B 02 {e(l_0xc64179)}][1D 0E 00 00][19 1D 03 01][1B 02 {e(l_0xc64179)}][1D 0E 00 00]" goto(l_0xc64179)
+
+l_0xc64179:
+    "@WELL, LET'S start AGAIN, shall WE?[03]" goto(l_0xc63fa2)
+
+l_0xc64192:
+    call(l_0xc64633) goto(l_0xc63fa2)
+
+l_0xc6419c:
+    call(l_0xc64633) goto(l_0xc6400a)
+
+l_0xc641a6:
+    call(l_0xc64633) goto(l_0xc64078)
+
+l_0xc641b0:
+    "@EXCUSE ME." next
+    "@WE checked YOUR records AND found" next
+    "@THAT WE ARE ALREADY storing TOO MANY OF YOUR ITEMS." next
+    "@WE CANNOT ACCEPT ANY MORE GOODS FROM YOU AT THIS TIME." next
+    "@PLEASE contact US LATER WHEN WE MAY HAVE space FOR YOUR ITEMS.{wait}{window_closeall}" call(data_33.l_0xc7dde8) call(data_19.l_0xc659c8) eob
+
+l_0xc64240:
+    next
+    "@WE'RE SORRY, WE CANNOT CARRY MORE than three ITEMS." next
+    "@PLEASE understand THAT IT'S OUR policy." next
+    goto(l_0xc640a1)
+
+l_0xc6427c:
+    "@YOU DON'T HAVE ENOUGH MONEY." next
+    "@Call US AT ANOTHER TIME.{wait}{window_closeall}" call(data_33.l_0xc7dde8) call(data_19.l_0xc659c8) eob
+
+l_0xc642a3:
+    call(data_19.l_0xc659bf) "{unset(flag 181)}@I'M FROM Escargo Express!!" next
+    "@I'M HERE TO deliver YOUR" next
+    "[19 1D 01 00]@[1C 05 00][19 1D 02 00][1B 02 {e(l_0xc642fc)}]," linebreak
+    "  [1C 05 00][19 1D 03 00][1B 02 {e(l_0xc642fc)}]," linebreak
+    "  AND [1C 05 00]" goto(l_0xc642fc)
+
+l_0xc642fc:
+    "." next
+    "[06 49 00 {e(l_0xc643de)}]@YOUR charge IS $18." linebreak
+    "  YOU CAN PAY FOR THIS, RIGHT?" next
+    call(data_33.l_0xc7dd4d) "[11]{clearline}[09 02 {e(l_0xc643ce)} {e(l_0xc64339)}]" goto(l_0xc64339)
+
+l_0xc64339:
+    "@WELL, I NEED TO TAKE THESE THINGS BACK THEN." next
+    "@IS THAT OK?" linebreak
+    call(data_33.l_0xc7dd4f) "[11]{clearline}[09 02 {e(l_0xc643a7)} {e(l_0xc6436a)}]" goto(l_0xc6436a)
+
+l_0xc6436a:
+    "@Hmmm, WHAT SHOULD I DO?" next
+    "@YOU actually DON'T HAVE ANY MONEY, RIGHT?" linebreak
+    call(data_33.l_0xc7dd4f) "[11]{clearline}[09 02 {e(l_0xc643ce)} {e(l_0xc64339)}]" goto(l_0xc64339)
+
+l_0xc643a7:
+    "@OKAY." linebreak
+    "  Call US AGAIN LATER.{wait}" call(l_0xc64650) "{window_closeall}" call(data_33.l_0xc7dde8) call(data_19.l_0xc659c8) eob
+
+l_0xc643ce:
+    "[1D 14 12 00 00 00][1B 03 {e(l_0xc644e3)}][19 1D 01 00]" goto(l_0xc643de)
+
+l_0xc643de:
+    "[1D 03 FF][1B 02 {e(l_0xc6442f)}][1D 0E 00 00][1D 09 12 00][19 1D 02 00][1B 02 {e(l_0xc6441d)}][1D 03 FF][1B 02 {e(l_0xc6445f)}][1D 0E 00 00][19 1D 03 00][1B 02 {e(l_0xc6441d)}][1D 03 FF][1B 02 {e(l_0xc644a0)}][1D 0E 00 00]" goto(l_0xc6441d)
+
+l_0xc6441d:
+    call(l_0xc64600) "[19 1D 01 01][19 1D 02 01][19 1D 03 01]" eob goto(l_0xc6442f)
+
+l_0xc6442f:
+    "@OH, YOU HAVE TOO MANY THINGS." linebreak
+    "  PLEASE call US AGAIN LATER.{wait}" call(l_0xc64650) "{window_closeall}" call(data_33.l_0xc7dde8) call(data_19.l_0xc659c8) eob
+
+l_0xc6445f:
+    "@I DON'T THINK YOU CAN CARRY EVERYTHING." next
+    "[19 1D 01 01]@WELL,  BE LEAVE JUST" linebreak
+    "  THE [1C 05 00]." next
+    call(l_0xc64600) "[19 1D 02 01][1D 18 00][19 1D 03 01][1B 02 {e(l_0xc6449f)}][1D 18 00]" goto(l_0xc6449f)
+
+l_0xc6449f:
+    eob goto(l_0xc644a0)
+
+l_0xc644a0:
+    "@I DON'T THINK YOU CAN CARRY EVERYTHING." next
+    "[19 1D 01 01]@WELL, BE LEAVE JUST" linebreak
+    "  THE [1C 05 00]" linebreak
+    "  AND[19 1D 02 01] THE [1C 05 00]." next
+    call(l_0xc64600) "[19 1D 03 01][1D 18 00]" eob goto(l_0xc644e3)
+
+l_0xc644e3:
+    "@Ah, I SEE...  YOU DON'T HAVE ENOUGH MONEY.  Call US AGAIN LATER.{wait}" call(l_0xc64650) "{window_closeall}" call(data_33.l_0xc7dde8) call(data_19.l_0xc659c8) eob
+
+l_0xc64515:
+    call(l_0xc64650) goto(l_0xc6451a)
+
+l_0xc6451a:
+    "{unset(flag 181)}{unset(flag 645)}" call(data_33.l_0xc7de2f) "{window_open(1)}@HELLO!" linebreak
+    "  THIS IS Escargo Express." linebreak
+    " (hee, ha, he, ha)" next
+    "@I JUST (hee, ha, he, ha)couldn'T FIND YOUR location..." next
+    "@...YOU MUST BE somewhere REALLLY strange.(hee, ha, he, ha)" next
+    "@I'VE DECIDED, honestly, THAT... I SHOULD GIVE UP." next
+    "@I'M outta HERE.  (hee, ha, he, ha)" next
+    "@Sometimes THIS happens, YOU KNOW?[03]" call(data_33.l_0xc7de54) call(data_33.l_0xc7de72) eob
+
+l_0xc645f2:
+    newline
+    "{sound(11)}@(Click!)" end
+
+l_0xc64600:
+    "{isset(flag 73)}[1F C0 01 {e(l_0xc6462e)}]{open_wallet}{sound(118)}@OK, HERE WE ARE." linebreak
+    "  THANK YOU!{wait}{window_closeall}" call(data_33.l_0xc7dde8) call(data_19.l_0xc659c8) eob
+
+l_0xc6462e:
+    "[1D 08 12 00]" eob
+
+l_0xc64633:
+    "@I THINK YOU SHOULD KEEP IT." next
+    "@DO YOU HAVE ANYTHING ELSE YOU WANT ME TO TAKE?[03]" eob
+
+l_0xc64650:
+    "[19 1D 01 01][1D 18 00][19 1D 02 01][1B 02 {e(l_0xc64671)}][1D 18 00][19 1D 03 01][1B 02 {e(l_0xc64671)}][1D 18 00]" goto(l_0xc64671)
+
+l_0xc64671:
+    eob goto(l_0xc64672)
+
+l_0xc64672:
+    "@OH, IT'S MY line NOW? Ooops!" linebreak
+    goto(l_0xc64687)
+
+l_0xc64687:
+    call(data_33.l_0xc7dd4f) "[11]{clearline}[09 02 {e(l_0xc646ae)} {e(l_0xc64698)}]" goto(l_0xc64698)
+
+l_0xc64698:
+    "@WHAT THE HEY?" linebreak
+    "  WELL, SEE YOU!" end
+
+l_0xc646ae:
+    "@WHAT DO YOU WANT ME TO DO?" linebreak
+    goto(l_0xc646bb)
+
+l_0xc646bb:
+    "[19 02]STORE[02][19 02]Check OUT[02][1C 07 02][11]{clearline}[09 02 {e(l_0xc6474f)} {e(l_0xc6483c)}][06 49 00 {e(l_0xc646fa)}]@WELL, TAKE CARE AND BE TALK TO YOU LATER!" end
+
+l_0xc646fa:
+    "@WELL, TAKE CARE AND TALK TO YOU LATER!" next
+    "@OH, I SAID <TAKE CARE>!" next
+    "@IT JUST slipped OUT OF MY mouth," next
+    "@JUST LIKE I WAS talking TO YOU WHEN YOU WERE gone..." end
+
+l_0xc6474f:
+    call(data_14.l_0xc5e431) "[1B 02 {e(l_0xc6480c)}][1D 0C 01 01][18 07 02 00 00 00 00][1B 03 {e(l_0xc647ef)}]@WHAT DO YOU WANT TO STORE?[03]{open_hp}" call(data_14.l_0xc5e456) newline
+    "[1B 02 {e(l_0xc6491e)}]{store_registers}[1D 0C 00 00][1B 03 {e(l_0xc64823)}]{load_registers}[19 19 00 00]{sound(118)}" newline
+    "@THE [1C 05 00]?" linebreak
+    "  DON'T worry, BE KEEP IT safe." next
+    "{load_registers}[1D 12 00 00]" goto(l_0xc647bd)
+
+l_0xc647bd:
+    newline
+    "@DO YOU HAVE ANYTHING ELSE THAT YOU WANT ME TO STORE?" linebreak
+    "[19 02]Yes[02][19 02]NO[02][1C 07 02][11]{clearline}[09 02 {e(l_0xc6474f)} {e(l_0xc6491e)}]" goto(l_0xc6491e)
+
+l_0xc647ef:
+    newline
+    "@I'M SORRY." linebreak
+    "  MY locker IS FULL.[03]" goto(l_0xc6491e)
+
+l_0xc6480c:
+    newline
+    "@I DON'T THINK YOU HAVE ANYTHING TO STORE.[03]" goto(l_0xc6491e)
+
+l_0xc64823:
+    newline
+    "@I THINK YOU SHOULD hang ON TO THAT." next
+    goto(l_0xc647bd)
+
+l_0xc6483c:
+    "{counter(1)}[19 14][1B 02 {e(l_0xc648e3)}][1D 03 FF][1B 02 {e(l_0xc648fc)}]" newline
+    "@WHAT WOULD YOU LIKE" linebreak
+    "  returned?[03]{open_hp}[18 02]" goto(l_0xc64865)
+
+l_0xc64865:
+    "[1A 07]" newline
+    "[1B 02 {e(l_0xc64916)}]{swap}{store_registers}[18 02]" call(data_14.l_0xc5e54a) "[1B 02 {e(l_0xc648da)}][1B 05]{window_switch(13)}{window_closetop}{window_switch(1)}[1B 06]{sound(116)}[1D 13 00 00][19 19 00 00]@THE [1C 05 00]?" linebreak
+    "  TAKE GOOD CARE OF IT." next
+    "@IS THERE ANYTHING ELSE YOU WANT returned?" linebreak
+    "[19 02]Yes[02][19 02]NO[02][1C 07 02][11]{clearline}[09 02 {e(l_0xc6483c)} {e(l_0xc6491e)}]" goto(l_0xc6491e)
+
+l_0xc648da:
+    "{swap}{open_hp}" goto(l_0xc64865)
+
+l_0xc648e3:
+    newline
+    "@I'M NOT storing ANY OF YOUR STUFF." next
+    goto(l_0xc6491e)
+
+l_0xc648fc:
+    newline
+    "@I THINK YOU ARE ALREADY CARRYING TOO MANY THINGS." next
+    goto(l_0xc6491e)
+
+l_0xc64916:
+    "{window_switch(13)}{window_closetop}{window_switch(1)}" goto(l_0xc6491e)
+
+l_0xc6491e:
+    newline
+    "@DO YOU NEED ANYTHING ELSE FROM ME?" linebreak
+    goto(l_0xc646bb)
+
+l_0xc64930:
+    newline
+    "@I THINK [1C 02 00] IS CARRYING TOO MANY THINGS.[03]" eob
+
+l_0xc64946:
+    "@ARE YOU calling ABOUT THE delivery OF THE <Pencil Eraser>?" linebreak
+    "[19 02]Yes[02][19 02]NO[02][1C 07 02][11]{clearline}[09 02 {e(l_0xc64996)} {e(l_0xc64983)}]" goto(l_0xc64983)
+
+l_0xc64983:
+    "@OH, THAT'S NOT WHAT YOU WANT?" next
+    goto(data_17.l_0xc6372d)
+
+l_0xc64996:
+    "@WE'LL send SOMEONE RIGHT away." next
+    call(l_0xc645f2) "{set(flag 694)}[1F D3 09]{set(flag 754)}" eob
+
+l_0xc649b7:
+    "@THIS IS ABOUT THE delivery OF THE <[1C 05 AF]>?" linebreak
+    "[19 02]Yes[02][19 02]NO[02][1C 07 02][11]{clearline}[09 02 {e(l_0xc649fb)} {e(l_0xc649e8)}]" goto(l_0xc649e8)
+
+l_0xc649e8:
+    "@OH, THAT'S NOT WHAT YOU WANT?" next
+    goto(data_17.l_0xc6372d)
+
+l_0xc649fb:
+    "@WE'LL send SOMEONE RIGHT away." next
+    call(l_0xc645f2) "{set(flag 695)}[1F D3 0A]{set(flag 754)}" eob
+
+l_0xc64a1c:
+    "@HELLO! THIS IS Mach PIZZA![06 49 00 {e(l_0xc64b59)}]" call(data_33.l_0xc7dd8d) "[1B 03 {e(l_0xc64b18)}][06 B4 00 {e(l_0xc64b18)}]" goto(l_0xc64a47)
+
+l_0xc64a47:
+    "  WHAT WOULD YOU LIKE TO order?" next
+    newline
+    "[18 02]{window_open(37)}[19 02]small[02][19 02]medium[02][19 02]large[02][1C 0C 01][11][1B 05]{window_closetop}{window_switch(1)}[1B 06][09 03 {e(l_0xc64ab8)} {e(l_0xc64aa0)} {e(l_0xc64acf)}]" goto(l_0xc64a92)
+
+l_0xc64a92:
+    "@Call AGAIN!" next
+    goto(l_0xc64b0b)
+
+l_0xc64aa0:
+    "@SORRY, they ARE ALL sold OUT." linebreak
+    goto(l_0xc64a47)
+
+l_0xc64ab8:
+    "@YOU WANT ONE small PIZZA?" linebreak
+    goto(l_0xc64ae6)
+
+l_0xc64acf:
+    "@YOU WANT ONE large PIZZA?" linebreak
+    "{set(flag 179)}" goto(l_0xc64ae6)
+
+l_0xc64ae6:
+    "{rtoarg}  WE'LL deliver IT within 3 minutes." next
+    "{set(flag 180)}[1F D3 01]{set(flag 754)}" goto(l_0xc64b0b)
+
+l_0xc64b0b:
+    "{sound(11)}@(Click!)" end
+
+l_0xc64b18:
+    next
+    "@OUR deliverymen ARE NOT available RIGHT NOW." next
+    "@WE CAN'T deliver ANY PIZZA FOR THE TIME BEING." next
+    goto(l_0xc64a92)
+
+l_0xc64b59:
+    next
+    "@OUR delivery men GOT tired AND quit." next
+    "@SO, WE DECIDED TO close THE SHOP." next
+    "@THANK YOU FOR consistently using US FOR ALL OF YOUR PIZZA needs." next
+    "{sound(11)}  (Click!)" end
+
+l_0xc64bbf:
+    call(data_19.l_0xc659bf) "{unset(flag 180)}@HELLO! Mach PIZZA delivery!" linebreak
+    "  HERE IS YOUR PIZZA pie, sir." next
+    "[1D 03 FF][1B 02 {e(l_0xc64c9e)}]{rtoarg}{store_registers}[06 B3 00 {e(l_0xc64c60)}]{counter(95)}" goto(l_0xc64c0a)
+
+l_0xc64c0a:
+    "{ctoarg}[1D 0A 00]{swap}@THAT'LL BE $[1C 0A 00 00 00 00].  YOU HAVE THE MONEY, DON'T YOU?" linebreak
+    "{store_registers}" call(data_33.l_0xc7dd4d) "[11]{clearline}[09 02 {e(l_0xc64c6a)} {e(l_0xc64c42)}]" goto(l_0xc64c42)
+
+l_0xc64c42:
+    "@I SEE." linebreak
+    "  Call US AGAIN." goto(l_0xc64c52)
+
+l_0xc64c52:
+    "{wait}{window_closeall}" call(data_33.l_0xc7dde8) call(data_19.l_0xc659c8) eob
+
+l_0xc64c60:
+    "{unset(flag 179)}{counter(97)}" goto(l_0xc64c0a)
+
+l_0xc64c6a:
+    "[1D 14 00 00 00 00][1B 03 {e(l_0xc64cc9)}]{load_registers}{swap}[1D 03 FF][1B 02 {e(l_0xc64c9e)}][1D 0E 00 00]{load_registers}[1D 09 00 00]{open_wallet}{sound(118)}@THANK YOU VERY MUCH." goto(l_0xc64c52)
+
+l_0xc64c9e:
+    "{unset(flag 179)}@OH, IT LOOKS LIKE YOU CAN NOT CARRY ANY MORE." linebreak
+    "  Call US AGAIN SOME OTHER TIME." goto(l_0xc64c52)
+
+l_0xc64cc9:
+    "@OH? YOU ARE A LITTLE short OF cash.  WELL, call US AGAIN SOME OTHER TIME." goto(l_0xc64c52)
+
+l_0xc64cf8:
+    "{unset(flag 180)}{unset(flag 179)}" call(data_33.l_0xc7de2f) "{window_open(1)}@HELLO!" linebreak
+    "  THIS IS Mach PIZZA." linebreak
+    " (hee, ha, he, ha)" next
+    "@...YOU MUST BE AT somewhere REALLLY strange, (hee, ha, he, ha)..." next
+    "@I couldn'T deliver THE PIZZA." linebreak
+    "  THE PIZZA GOT REALLLY cold AND hard, AND MY legs ARE tired..." next
+    "@I AM GOING TO GIVE UP AND GO BACK." next
+    "@...I hope I CAN FIND THE WAY home..." linebreak
+    " (hee, ha, he, ha)[03]" call(data_33.l_0xc7de54) call(data_33.l_0xc7de72) eob
+
+l_0xc64dd0:
+    newline
+    "@WOULD YOU LIKE TO return SOMETHING?" linebreak
+    call(data_33.l_0xc7dd4f) "[11]{clearline}[09 02 {e(l_0xc64e04)} {e(l_0xc64dee)}]" goto(l_0xc64dee)
+
+l_0xc64dee:
+    "@OH, THAT'S GOOD." next
+    goto(l_0xc64df8)
+
+l_0xc64df8:
+    "@PLEASE stop BY AGAIN." end
+
+l_0xc64e04:
+    "@WHAT DO YOU WANT TO return?[03]{open_wallet}" call(data_14.l_0xc5e456) newline
+    "[1B 02 {e(l_0xc64dee)}]{store_registers}[19 19 00 00][1D 0B 00][1B 02 {e(l_0xc64ea4)}]@THE [1C 05 00]?" linebreak
+    "  WE CAN GIVE YOU" linebreak
+    "  BACK {swap}$[1C 0A 00 00 00 00]." next
+    "@WOULD YOU LIKE TO DO THAT?" linebreak
+    call(data_33.l_0xc7dd4f) "[11]{clearline}[09 02 {e(l_0xc64e6e)} {e(l_0xc64e69)}]" goto(l_0xc64e69)
+
+l_0xc64e69:
+    goto(l_0xc64e86)
+
+l_0xc64e6e:
+    "[1D 08 00 00]{open_wallet}{sound(118)}{load_registers}[1D 0F 00 00]@THANK YOU VERY MUCH." next
+    goto(l_0xc64e86)
+
+l_0xc64e86:
+    "@DO YOU HAVE ANYTHING ELSE?" linebreak
+    call(data_33.l_0xc7dd4f) "[11]{clearline}[09 02 {e(l_0xc64e04)} {e(l_0xc64df8)}]" goto(l_0xc64df8)
+
+l_0xc64ea4:
+    "@WE'RE VERY SORRY, BUT WE DON'T deal WITH THAT product." next
+    goto(l_0xc64e86)
+

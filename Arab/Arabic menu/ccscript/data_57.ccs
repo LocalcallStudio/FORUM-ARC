@@ -1,0 +1,482 @@
+/*
+ * EarthBound Text Dump
+ * TIME: 18:05:00 - 09/08/2026
+ * Generated using CCScriptWriter.
+ */
+
+command e(label) "{long label}"
+
+// Text Data
+l_0xef6e03:
+    newline
+    "@{target} WAS totally scrapped!{sound(33)}" eob
+
+l_0xef6e19:
+    newline
+    "@{target} turned BACK TO normal!{sound(33)}" eob
+
+l_0xef6e31:
+    newline
+    "@{target} returned TO THE dust OF THE earth!{sound(33)}" eob
+
+l_0xef6e4a:
+    newline
+    "@{target}'S BODY" linebreak
+    "  returned TO normal!{sound(37)}[03]" eob
+
+l_0xef6e67:
+    newline
+    "@{target}'S" linebreak
+    "  numbness IS gone!{sound(37)}[03]" eob
+
+l_0xef6e81:
+    newline
+    "@{target} felt" linebreak
+    "  MUCH BETTER!{sound(37)}[03]" eob
+
+l_0xef6e97:
+    newline
+    "@THE poison WAS removed FROM" linebreak
+    "  {target}'S BODY!{sound(37)}[03]" eob
+
+l_0xef6ebc:
+    newline
+    "@{target} GOT over" linebreak
+    "  THE cold!{sound(37)}[03]" eob
+
+l_0xef6ed1:
+    newline
+    "@{target} finally" linebreak
+    "  stopped crying...{sound(37)}[03]" eob
+
+l_0xef6eed:
+    newline
+    "@{target}'S BODY" linebreak
+    "  AGAIN moved freely!{sound(37)}[03]" eob
+
+l_0xef6f0b:
+    newline
+    "@{target} WAS" linebreak
+    "  ABLE TO move!{sound(37)}[03]" eob
+
+l_0xef6f1e:
+    newline
+    "@{target} went" linebreak
+    "  BACK TO normal!{sound(37)}[03]" eob
+
+l_0xef6f38:
+    newline
+    "@{target}'S" linebreak
+    "  sunstroke WAS cured!{sound(37)}[03]" eob
+
+l_0xef6f54:
+    newline
+    "@{target} woke UP!{sound(37)}[03]" eob
+
+l_0xef6f64:
+    newline
+    "@{target} WAS" linebreak
+    "  ABLE TO concentrate!{sound(37)}[03]" eob
+
+l_0xef6f7c:
+    newline
+    "@{target} WAS revived!{sound(37)}[03]" eob
+
+l_0xef6f8e:
+    newline
+    "@IT didn'T WORK...[03]" eob
+
+l_0xef6f9a:
+    newline
+    "@{target}'S BODY WAS protected BY THE shield OF LIGHT![03]" eob
+
+l_0xef6fbd:
+    newline
+    "@{target}'S shield became stronger![03]" eob
+
+l_0xef6fd3:
+    newline
+    "@{target}'S BODY WAS protected BY THE power shield![03]" eob
+
+l_0xef6ff4:
+    newline
+    "@{target}'S power shield became stronger![03]" eob
+
+l_0xef700c:
+    newline
+    "@{target}'S BODY WAS protected BY THE psychic shield![03]" eob
+
+l_0xef7032:
+    newline
+    "@{target}'S psychic shield became stronger![03]" eob
+
+l_0xef7050:
+    newline
+    "@{target}'S BODY WAS protected BY" next
+    "  THE psychic power shield![03]" eob
+
+l_0xef707a:
+    newline
+    "@{target}'S psychic power shield became stronger![03]" eob
+
+l_0xef7099:
+    newline
+    "@{target}'S shield" linebreak
+    "  disappeared![03]" eob
+
+l_0xef70b1:
+    newline
+    "@THE power shield" linebreak
+    "  deflected THE ATTACK!{sound(93)}{pause(30)}[03]" eob
+
+l_0xef70d2:
+    newline
+    "@THE psychic power shield" linebreak
+    "[19 1F]{swap}  deflected [1C 12 00]!{sound(93)}[03]" eob newline
+    "@{target}'S psychic shield made[19 1F]{swap} [1C 12 00] disappear![03]" eob newline
+    "@THE effects OF PSI ON" linebreak
+    "  {target} IS gone!{sound(41)}[03]" eob
+
+l_0xef7142:
+    newline
+    "@[1C 01 4A] returned" linebreak
+    "  TO HIS ORIGINAL form![03]" eob
+
+l_0xef7160:
+    newline
+    "@THE Franklin Badge deflected" linebreak
+    "  THE LIGHTNING!{sound(93)}[03]" eob
+
+l_0xef7186:
+    newline
+    "@{user} CANNOT move![03]" eob
+
+l_0xef7192:
+    newline
+    "@{user}'S BODY IS" linebreak
+    "  numb AND " call(data_33.l_0xc7e602) " CAN'T move![03]" eob
+
+l_0xef71b4:
+    newline
+    "@{user} feels" linebreak
+    "  TOO sick TO move...[03]" eob
+
+l_0xef71cc:
+    newline
+    "@{target} IS" linebreak
+    "  poisoned![03]" eob
+
+l_0xef71df:
+    newline
+    "@{user} HAS" linebreak
+    "  fallen asleep![03]" eob
+
+l_0xef71f6:
+    newline
+    "@{user} CANNOT" linebreak
+    "  move AROUND![03]" eob
+
+l_0xef720c:
+    newline
+    "[1F 41 08][1B 02 {e(l_0xef721e)}]{sound(55)}" goto(l_0xef7221)
+
+l_0xef721e:
+    "{sound(29)}" goto(l_0xef7221)
+
+l_0xef7221:
+    "@{user}[19 1F]{swap} tried" linebreak
+    "  [1C 12 00]!{sound(87)}" next
+    "@BUT IT didn'T WORK VERY WELL![03]" eob newline
+    "@{target} IS" linebreak
+    "  ON guard![03]" eob
+
+l_0xef725a:
+    newline
+    "@{user} lost" linebreak
+    "  HIS MIND BY wolfing DOWN <Fly Honey>![03]" eob
+
+l_0xef727f:
+    "[1D 21 03][09 03 {e(l_0xef72a0)} {e(l_0xef72b9)} {e(l_0xef72db)}]" newline
+    "@{user} misses home.[03]" eob
+
+l_0xef72a0:
+    newline
+    "@{user} suddenly thought ABOUT HIS Mom.[03]" eob
+
+l_0xef72b9:
+    newline
+    "@{user} thought ABOUT eating SOME [1C 01 04] AND started craving IT.[03]" eob
+
+l_0xef72db:
+    newline
+    "@{user} lost ALL motivation" linebreak
+    "  IN battle.[03]" eob
+
+l_0xef72f6:
+    eob
+
+l_0xef72f7:
+    newline
+    "@Black smoke poured FROM" linebreak
+    "  {user}'S BODY!{prompt}" linebreak
+    "@" call(data_33.l_0xc7e6d7) " WAS" linebreak
+    "  overcome BY THE smoke!{prompt}" linebreak
+    "@YOU CAN'T SEE A THING!{prompt}" eob
+
+l_0xef733d:
+    newline
+    "@ALL OF A sudden," linebreak
+    "  SOME GUYS rushed INTO THE room!{prompt}{music(149)}{pause(60)}" newline
+    "@IT WAS THE Runaway FIVE!{prompt}{window_closetop}{pause(30)}{window_open(1)}" newline
+    "[1F 62 00]@Lucky quickly ducked behind THE robot!{prompt}{sound(11)}{pause(60)}{window_clear}@<I flipped THE switch, AND IT stopped. >" next
+    "@<Ha ha ha hah..." linebreak
+    "  Geez, WHAT A LOSER robot.  IT WAS SO easy TO stop!>{pause(20)}{prompt}{window_clear}@<THAT WAS quick thinking!>{prompt}{pause(60)}[1F 62 01]{window_closetop}{window_open(14)}{set(flag 318)}" eob
+
+l_0xef7415:
+    "[1F 71 04 02]" newline
+    "@Suddenly, [1C 02 04] swooped DOWN" linebreak
+    "  FROM THE sky!" eob
+
+l_0xef743b:
+    newline
+    "@[1C 02 04] used HIS new power,{prompt}" linebreak
+    "  PSI Starstorm!{prompt}" linebreak
+    eob
+
+l_0xef745f:
+    "[1D 21 08][09 08 {e(l_0xef749d)} {e(l_0xef74b0)} {e(l_0xef74c9)} {e(l_0xef74e6)} {e(l_0xef74fa)} {e(l_0xef7514)} {e(l_0xef7530)} {e(l_0xef7548)}]" newline
+    "@Pokey used [1C 01 08]" linebreak
+    "  AS A shield![03]" eob
+
+l_0xef749d:
+    newline
+    "@Pokey played dead![03]" eob
+
+l_0xef74b0:
+    newline
+    "@Pokey pretended" linebreak
+    "  TO cry![03]" eob
+
+l_0xef74c9:
+    newline
+    "@Pokey apologized" linebreak
+    "  profusely![03]" eob
+
+l_0xef74e6:
+    newline
+    "@Pokey thought" linebreak
+    "  TO himself![03]" eob
+
+l_0xef74fa:
+    newline
+    "@Pokey acted" linebreak
+    "  ALL innocent![03]" eob
+
+l_0xef7514:
+    newline
+    "@Pokey smiled" linebreak
+    "  insincerely![03]" eob
+
+l_0xef7530:
+    newline
+    "@Pokey complained" linebreak
+    "  TO [1C 01 08]![03]" eob
+
+l_0xef7548:
+    newline
+    "@Pokey tried TO" linebreak
+    "  edge closer TO THE enemy![03]" eob
+
+l_0xef7569:
+    newline
+    "@{user} IS" linebreak
+    "  barking![03]" eob
+
+l_0xef7579:
+    newline
+    "@{user} IS" linebreak
+    "  chanting A magic spell![03]" eob
+
+l_0xef7591:
+    newline
+    eob
+
+l_0xef7593:
+    newline
+    "@{user} IS" linebreak
+    "  scratching HIS head![03]" eob
+
+l_0xef75ab:
+    newline
+    "{sound(46)}@{delta} HP OF damage" linebreak
+    "  TO {target}![03]" eob
+
+l_0xef75c2:
+    newline
+    "{sound(30)}@{delta} HP OF damage" linebreak
+    "  TO {target}![03]" eob
+
+l_0xef75d9:
+    newline
+    "{sound(46)}@{delta} HP OF damage" linebreak
+    "  TO {target}![03]" eob
+
+l_0xef75f0:
+    newline
+    "{sound(30)}@{delta} HP OF damage" linebreak
+    "  TO {target}![03]" eob
+
+l_0xef7607:
+    newline
+    "{sound(47)}@{delta} HP OF mortal damage" linebreak
+    "  TO {target}![03]" eob
+
+l_0xef7624:
+    newline
+    "{sound(31)}  [1C 08 01]" linebreak
+    "[03]" eob
+
+l_0xef7630:
+    newline
+    "  [1C 08 01]" linebreak
+    "{sound(47)}[03]" eob
+
+l_0xef763c:
+    newline
+    "{sound(35)}@{target} dodged" linebreak
+    "  quickly![03]" eob
+
+l_0xef7655:
+    newline
+    "{sound(35)}@{target} dodged" linebreak
+    "  quickly![03]" eob
+
+l_0xef766e:
+    newline
+    "@IT DID NOT WORK" linebreak
+    "  ON {target}![03]" eob
+
+l_0xef7682:
+    newline
+    "@IT DID NOT WORK" linebreak
+    "  ON {target}![03]" eob
+
+l_0xef7696:
+    newline
+    "@IT HAD NO visible effect" linebreak
+    "  ON {target}![03]" eob
+
+l_0xef76b3:
+    newline
+    "@IT DID NOT WORK" linebreak
+    "  ON {target}![03]" eob
+
+l_0xef76c7:
+    newline
+    "{sound(34)}@JUST missed![03]" eob
+
+l_0xef76d8:
+    newline
+    "{sound(34)}@...narrowly missed" linebreak
+    "  hitting THE target![03]" eob
+
+l_0xef76fd:
+    newline
+    "@BUT {target} WAS" linebreak
+    "  ALREADY gone...[03]" eob
+
+l_0xef7710:
+    newline
+    "@{user} drained " call(data_33.l_0xc7e66e) " own HP![03]" eob
+
+l_0xef7729:
+    newline
+    "@Drained {delta} HP" linebreak
+    "  FROM {target}![03]" eob
+
+l_0xef773f:
+    newline
+    "@Drained {delta} PP" linebreak
+    "  FROM {target}![03]" eob
+
+l_0xef7755:
+    newline
+    "@{target} lost" linebreak
+    "  {delta} PP![03]" eob
+
+l_0xef7768:
+    newline
+    "@{user} felt sick" linebreak
+    "  AND took {delta} HP damage![03]" eob
+
+l_0xef7787:
+    newline
+    "@{target} felt pain" linebreak
+    "  FROM THE poison" next
+    "  AND took {delta} HP damage.[03]" eob
+
+l_0xef77b1:
+    newline
+    "@{target} felt dizzy" linebreak
+    "  AND weak AND received {delta} HP damage![03]" eob
+
+l_0xef77db:
+    newline
+    "@{target} sneezed" linebreak
+    "  AND received {delta} HP damage![03]" eob
+
+l_0xef77fd:
+    newline
+    "@{target} joined" linebreak
+    "  THE battle.[03]" eob
+
+l_0xef7810:
+    newline
+    "@{target} started" linebreak
+    "  TO GROW.[03]" eob
+
+l_0xef7824:
+    newline
+    "@BUT NO ONE came.[03]" eob
+
+l_0xef7830:
+    newline
+    "@BUT, THE seed didn'T sprout.[03]" eob
+
+l_0xef7843:
+    "{music(98)}" newline
+    "@TIME started AGAIN.[03]" eob
+
+l_0xef7858:
+    newline
+    "@" call(data_58.l_0xef790b) " attacked![03]" eob
+
+l_0xef7866:
+    newline
+    "@" call(data_58.l_0xef790b) " blocked THE WAY![03]" eob
+
+l_0xef7879:
+    newline
+    "@" call(data_58.l_0xef790b) " came AFTER YOU![03]" eob
+
+l_0xef788b:
+    newline
+    "@" call(data_58.l_0xef790b) " trapped YOU![03]" eob
+
+l_0xef789c:
+    "@YOU encounter " call(data_58.l_0xef794b) "[03]" eob
+
+l_0xef78ab:
+    "@YOU meet " call(data_58.l_0xef794b) "[03]" eob
+
+l_0xef78b8:
+    "@YOU engage " call(data_58.l_0xef794b) "[03]" eob
+
+l_0xef78c7:
+    "@YOU confront " call(data_58.l_0xef794b) "[03]" eob
+
+l_0xef78d8:
+    newline
+    "@HERE IS A CHANCE" linebreak
+    "  FOR A SURPRISE opening ATTACK![03]" eob
+

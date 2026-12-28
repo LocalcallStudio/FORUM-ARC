@@ -1,0 +1,504 @@
+/*
+ * EarthBound Text Dump
+ * TIME: 18:05:00 - 09/08/2026
+ * Generated using CCScriptWriter.
+ */
+
+command e(label) "{long label}"
+
+// Text Data
+l_0xc60b71:
+    "{pause(2)}[1F F1 FD 02 08 00]{pause(2)}[1F F1 FE 02 08 00]{pause(2)}[1F F1 FF 02 08 00]" eob
+
+l_0xc60b8a:
+    "@I'M BIG brother Pancho." end
+
+l_0xc60b9b:
+    "@I'M KID brother Pincho." end
+
+l_0xc60bae:
+    "@I'M Tomas Jefferson." end
+
+l_0xc60bbf:
+    "@(...I'M JUST A pile OF bleached bones.{pause(20)}  I CAN'T TALK.)" end
+
+l_0xc60be3:
+    "@(EVEN THOUGH I'M JUST A pile OF bones," next
+    "@I CAN TALK AND I'M lonely OUT HERE IN THE desert.)" end
+
+l_0xc60c1b:
+    "@(WHY WOULD YOU FEEL LIKE talking TO A tiny black sesame LIKE ME." next
+    "@I WANNA apologize TO THE white sesame THAT I HURT before." next
+    "@IF I COULD JUST SEE HER.)[06 8A 00 {e(l_0xc60c95)}]{wait}{window_closeall}{set(flag 135)}[06 C6 02 {e(data_50.l_0xc9992f)}]{pause(60)}" call(data_22.l_0xc68880) eob
+
+l_0xc60c95:
+    next
+    "@(WHAT?{pause(20)}  THE white sesame STILL... LOVES ME?!  Weep, weep...){wait}{window_closeall}{set(flag 135)}[06 C6 02 {e(data_50.l_0xc9992f)}]{pause(60)}" call(data_22.l_0xc68880) eob
+
+l_0xc60cd8:
+    "@(I heard THAT THE black sesame I used TO love IS somewhere IN THIS desert." next
+    "@IF YOU SEE him,{pause(15)} PLEASE TELL him THAT I STILL love him.)[06 87 00 {e(l_0xc60d31)}]{set(flag 138)}" end
+
+l_0xc60d31:
+    next
+    "@(REALLLY?{pause(20)}  YOU'VE seen him ALREADY?  WAS he OKAY?{pause(20)}  ...Hmmm, I SEE.){wait}{set(flag 138)}" eob
+
+l_0xc60d6c:
+    "[19 10 01]{rtoarg}@[1C 02 00] spotted SOMETHING shiny." next
+    "@IT WAS A SET OF contact lenses!" next
+    "[1D 03 FF][1B 02 {e(l_0xc60db8)}][1D 0E FF BB][1F 1E 1A 03 06]" call(data_33.l_0xc7dccf) "{set(flag 385)}" end goto(l_0xc60db8)
+
+l_0xc60db8:
+    "@YOU HAVE NO MORE room." end
+
+l_0xc60dc4:
+    "@AS sea monkeys live IN THE sea...{pause(20)} desert monkeys live IN THE dessert." next
+    "@I mean desert, NOT dessert!" next
+    "@I AM HAPPY THAT THERE ARE animals IN THE desert, AREN'T YOU?" end
+
+l_0xc60e2a:
+    call(data_12.l_0xc5d3cb) eob
+
+l_0xc60e30:
+    "[06 49 00 {e(l_0xc611e2)}][06 FC 02 {e(l_0xc61139)}][06 2A 02 {e(l_0xc60ff3)}]{music(119)}@THE truth OF space AND TIME moves THROUGH THE universe LIKE A wave..." next
+    "@Truth speaks THROUGH space AND matter AND MAKES itself known TO human beings." next
+    "@I WAS waiting FOR YOU,{pause(15)} AND YOU came.{pause(30)}  THIS WAS destined TO happen." next
+    "@IN truth,{pause(15)} ALL IS pre-determined..." next
+    "@[1C 01 08],{counter(1)}" call(data_45.l_0xc91675) "{sound(37)}{pause(20)} [1C 01 1E]," linebreak
+    "{counter(2)}" call(data_45.l_0xc91675) "{pause(20)}  [1C 01 34]{counter(3)}" call(data_45.l_0xc91675) "{sound(37)}{pause(20)} AND [1C 01 4A]," next
+    "@WHEN THESE four powers gather," next
+    "@twisted space WILL bring BACK peace TO THE WORLD." next
+    "@DO YOU understand?" next
+    "@IT doesn'T matter.{pause(20)}  Proceed AS YOU wish." next
+    "@Open THE TREASURE box AND TAKE WHAT IS inside WITH YOU." next
+    "{pause(60)}" linebreak
+    "@...DID YOU COME IN search OF THIS?" next
+    "@SOMEONE left IT behind IN THIS hole." next
+    "[1D 03 FF][1B 02 {e(l_0xc610f1)}][1D 0E 00 8B]{set(flag 554)}" call(data_33.l_0xc7dcb6) next
+    goto(l_0xc60ff3)
+
+l_0xc60ff3:
+    "{window_open(1)}@THE adventure THAT lies ahead WON'T BE easy." next
+    "@BE GIVE YOU A SPECIAL skill TO HELP YOU move THROUGH space AS YOU wish." next
+    "@Learn THE skill FROM THE MONKEY over THERE..." next
+    "@WOULD YOU LIKE TO learn THIS SPECIAL power?" linebreak
+    "[19 02]Yes[02][19 02]NO[02][1C 07 02][11]{clearline}[09 02 {e(l_0xc610c1)} {e(l_0xc61082)}]" goto(l_0xc61082)
+
+l_0xc61082:
+    "@Ha ha ha." linebreak
+    "  THAT'S YOUR PREROGATIVE." next
+    "@BE SURE THAT YOU DO NOT TALK TO THE MONKEY, AND GO.{wait}{set(flag 2)}{window_closeall}[1F 07 03]{pause(20)}{music_resume}" eob
+
+l_0xc610c1:
+    "@Ha ha ha." linebreak
+    "  THAT'S WONDERFUL!" next
+    "@Speak TO THE MONKEY over THERE.{wait}{set(flag 2)}{window_closeall}[1F 07 03]{pause(20)}{music_resume}" eob
+
+l_0xc610f1:
+    "@YOU CANNOT CARRY ANYTHING ELSE." next
+    "@WHY DON'T YOU GET rid OF SOMETHING YOU DON'T NEED." next
+    "@YOU WILL NEED THIS, THE Gourmet Yogurt Machine.{wait}[1F 07 03]{pause(20)}{music_resume}" eob
+
+l_0xc61139:
+    "@THE truth OF space AND TIME moves THROUGH THE universe LIKE A wave..." next
+    "@Truth speaks THROUGH space AND matter AND MAKES itself known TO human beings." next
+    "@I WAS waiting FOR YOU,{pause(15)} AND YOU came.{pause(20)}  THIS WAS destined TO happen." next
+    "@IN truth,{pause(15)} ALL IS pre-determined..." end
+
+l_0xc611e2:
+    "@YOU'VE BEEN exceedingly patient." next
+    "@YOU'VE overcome MANY hardships." next
+    "@I praise ALL OF YOU FOR YOUR courage." end
+
+l_0xc61228:
+    "@I didn'T HAVE A problem digging until THIS...{pause(20)} I found A maze." next
+    "@Lots OF monsters appeared, SO I couldn'T proceed." next
+    "@THERE'S 5 BIG moles...!" next
+    "@IF I beat THE monsters, I CAN continue ON." next
+    "@I THINK I HAVE A bleeding ulcer FROM worrying TOO MUCH." next
+    "@I'M HELPless TO REALLLY DO ANYTHING." end
+
+l_0xc612d2:
+    "[06 15 01 {e(data_32.l_0xc7c588)}]" call(l_0xc613b3) call(data_21.l_0xc6858a) "[1B 03 {e(data_21.l_0xc683de)}]" call(l_0xc615e9) "{pause(1)}[1F F1 3F 03 7B 02]{set(flag 277)}" call(l_0xc615a7) eob
+
+l_0xc612ff:
+    "[06 16 01 {e(data_32.l_0xc7c588)}]" call(l_0xc613b3) call(data_21.l_0xc68591) "[1B 03 {e(data_21.l_0xc683de)}]" call(l_0xc615e9) "{pause(1)}[1F F1 40 03 7B 02]{set(flag 278)}" call(l_0xc615a7) eob
+
+l_0xc6132c:
+    "[06 17 01 {e(data_32.l_0xc7c588)}]" call(l_0xc613b3) call(data_21.l_0xc68598) "[1B 03 {e(data_21.l_0xc683de)}]" call(l_0xc615e9) "{pause(1)}[1F F1 41 03 7B 02]{set(flag 279)}" call(l_0xc615a7) eob
+
+l_0xc61359:
+    "[06 18 01 {e(data_32.l_0xc7c588)}]" call(l_0xc613b3) call(data_21.l_0xc6859f) "[1B 03 {e(data_21.l_0xc683de)}]" call(l_0xc615e9) "{pause(1)}[1F F1 45 03 7B 02]{set(flag 280)}" call(l_0xc615a7) eob
+
+l_0xc61386:
+    "[06 19 01 {e(data_32.l_0xc7c588)}]" call(l_0xc613b3) call(data_21.l_0xc685a6) "[1B 03 {e(data_21.l_0xc683de)}]" call(l_0xc615e9) "{pause(1)}[1F F1 46 03 7B 02]{set(flag 281)}" call(l_0xc615a7) eob
+
+l_0xc613b3:
+    "{music(155)}[06 09 02 {e(l_0xc614f2)}][06 08 02 {e(l_0xc614b1)}][06 07 02 {e(l_0xc6146d)}][06 06 02 {e(l_0xc61443)}]{window_open(1)}@I'M ONE OF THE masters OF THIS hole." next
+    "@THERE ARE FIVE masters IN ALL.{pause(20)}  WE ARE ALL moles, OF COURSE." next
+    "@I believe I'M THE THIRD strongest amongst US." next
+    "@TAKE YOUR best shot![03]{window_closeall}" eob
+
+l_0xc61443:
+    "{window_open(1)}@I'M REALLLY THE THIRD strongest master." next
+    "@BE destroy YOU NOW![03]{window_closeall}" eob
+
+l_0xc6146d:
+    "{window_open(1)}@MY strength falls between THE SECOND AND fourth strongest masters." next
+    "@DO YOU WANNA test ME?" next
+    "{window_closeall}" eob
+
+l_0xc614b1:
+    "{window_open(1)}@I'M truly THE THIRD strongest master OF THIS hole." next
+    "@BE demonstrate THE power OF BEING THIRD TO YOU![03]{window_closeall}" eob
+
+l_0xc614f2:
+    "{window_open(1)}@Ha ha ha." next
+    "@YOU'VE fought THE strongest master OF THIS hole," next
+    "@THE SECOND strongest master OF THIS hole," next
+    "@THE fourth strongest master OF THIS hole," next
+    "@AND THE weakest master OF THIS hole!" next
+    "@I'M truly THE THIRD strongest master OF THIS hole." next
+    "@NOW YOU SEE THE true advantage OF BEING THIRD![03]{window_closeall}" eob
+
+l_0xc615a7:
+    "{isset(flag 277)}[1B 02 {e(l_0xc615e8)}]{isset(flag 278)}[1B 02 {e(l_0xc615e8)}]{isset(flag 279)}[1B 02 {e(l_0xc615e8)}]{isset(flag 280)}[1B 02 {e(l_0xc615e8)}]{isset(flag 281)}[1B 02 {e(l_0xc615e8)}]{set(flag 282)}{set(flag 72)}" call(data_33.l_0xc7dd85) "{unset(flag 54)}{unset(flag 55)}{set(flag 492)}" goto(l_0xc615e8)
+
+l_0xc615e8:
+    eob
+
+l_0xc615e9:
+    "[06 09 02 {e(l_0xc61615)}][06 08 02 {e(l_0xc61611)}][06 07 02 {e(l_0xc6160d)}][06 06 02 {e(l_0xc61609)}]{set(flag 518)}" eob
+
+l_0xc61609:
+    "{set(flag 519)}" eob
+
+l_0xc6160d:
+    "{set(flag 520)}" eob
+
+l_0xc61611:
+    "{set(flag 521)}" eob
+
+l_0xc61615:
+    eob
+
+l_0xc61616:
+    "[06 C3 01 {e(l_0xc61702)}]@Ukippkyako Ukikiki?" next
+    "@(DO YOU HAVE" linebreak
+    "  A [1C 05 E0]?)" next
+    "@Ukii Ukieki..." next
+    "@(BE move away IF YOU GIVE ME ONE.)" next
+    "@Ukiki?" next
+    "@(CAN YOU GIVE ME ONE?)" linebreak
+    call(data_33.l_0xc7dd4f) "[11]{clearline}[09 02 {e(l_0xc616b2)} {e(l_0xc61696)}]" goto(l_0xc61696)
+
+l_0xc61696:
+    "@Uki, Ukyakikya" next
+    "@(I WON'T move.)" end
+
+l_0xc616b2:
+    call(data_14.l_0xc5e456) "[1B 02 {e(l_0xc61696)}]{store_registers}" call(l_0xc623aa) "[1B 02 {e(l_0xc61696)}]{load_registers}[1D 0F 00 00]{sound(118)}{pause(10)}@Ukippu Kyako!" next
+    "@(A [1C 05 E0]!){wait}{wait}{window_closeall}[1F 1E 20 03 06][1F 17 22 03 2B 00 01]{set(flag 451)}" eob
+
+l_0xc61702:
+    "@Ukki." next
+    "@(Lucky.){wait}" end
+
+l_0xc61715:
+    "[06 C4 01 {e(l_0xc61803)}]@Kikiki Kiki!" next
+    "@(I WANNA EAT A [1C 05 5D]!)" next
+    "@Kikiki Kiki" next
+    "@(IF YOU grant MY wish,{pause(15)} I MIGHT open THE entrance.)" next
+    "@Kikiki Kiki?" next
+    "@(WILL YOU GIVE ME A [1C 05 5D]?)" linebreak
+    call(data_33.l_0xc7dd4f) "[11]{clearline}[09 02 {e(l_0xc617bb)} {e(l_0xc6179b)}]" goto(l_0xc6179b)
+
+l_0xc6179b:
+    "@Kikiki Kiki!" next
+    "@(I WANNA EAT A [1C 05 5D]!)" end
+
+l_0xc617bb:
+    call(data_14.l_0xc5e456) "[1B 02 {e(l_0xc6179b)}]{store_registers}[19 19 00 00]{swap}{result_is(93)}[1B 02 {e(l_0xc6179b)}]{load_registers}[1D 0F 00 00]{sound(118)}{pause(10)}@Kikie!" next
+    "@(GREAT!){wait}{window_closeall}[1F 1E 1F 03 06][1F 17 21 03 2B 00 01]{set(flag 452)}" eob goto(l_0xc61803)
+
+l_0xc61803:
+    "@Kikki" next
+    "@(Hee he he)" end
+
+l_0xc61817:
+    "[06 C5 01 {e(l_0xc61949)}]@Uki Ukikie" next
+    "@(Doesn'T IT FEEL hot IN HERE?{pause(20)}  MY fur'S ALL sweaty!)" next
+    "@Ukie Kikukie" next
+    "@(MAYbe YOU DON'T usually KEEP A [1C 05 7F], BUT)" next
+    "@Ukke Ukiki Ukkikie?" next
+    "@(IF YOU HAVE ONE,{pause(15)} WILL YOU share IT WITH ME?)" next
+    call(data_33.l_0xc7dd4f) "[11]{clearline}[09 02 {e(l_0xc618ed)} {e(l_0xc618c2)}]" goto(l_0xc618c2)
+
+l_0xc618c2:
+    "@Ukie Ukie Ukikie" next
+    "@(ANYWAY,{pause(15)} IT IS humid IN HERE.)" end
+
+l_0xc618ed:
+    call(data_14.l_0xc5e456) "[1B 02 {e(l_0xc618c2)}]{store_registers}[19 19 00 00]{swap}{result_is(127)}[1B 02 {e(l_0xc618c2)}]{load_registers}[1D 0F 00 00]{sound(118)}{pause(10)}@Ukokkie?  Ukike?" next
+    "@(DO YOU HAVE ONE?{pause(20)}  THANK YOU!){wait}{window_closeall}[1F 1E 24 03 06][1F 17 26 03 2B 00 01]{set(flag 453)}" eob goto(l_0xc61949)
+
+l_0xc61949:
+    "@Ukri Ukrikie" next
+    "@(IT'S humid HERE.)" end
+
+l_0xc61966:
+    "[06 C6 01 {e(l_0xc61a71)}]@Ukkkin Uki Uki Ukkin" next
+    "@(Oooooooo...,{pause(15)} I'M Monkonna.{pause(20)}  I WANNA EAT A tasty [1C 05 5F].)" next
+    "@Ukkyou kikinkyou" next
+    "@(IF YOU HAVE SOME,{pause(15)} WILL YOU GIVE IT TO ME?)" next
+    call(data_33.l_0xc7dd4f) "[11]{clearline}[09 02 {e(l_0xc61a14)} {e(l_0xc619ef)}]" goto(l_0xc619ef)
+
+l_0xc619ef:
+    "@Uki Ukiekkiki!" next
+    "@(YOU useless MONKEY hater!)" end
+
+l_0xc61a14:
+    call(data_14.l_0xc5e456) "[1B 02 {e(l_0xc619ef)}]{store_registers}" call(l_0xc62395) "[1B 02 {e(l_0xc619ef)}]{load_registers}[1D 0F 00 00]{sound(118)}{pause(10)}@Ukkin Ukkikeen" next
+    "@(Hah,{pause(15)} Monkonna'S HAPPY.){wait}{window_closeall}[1F 1E 23 03 06][1F 17 25 03 2B 00 01]{set(flag 454)}" eob
+
+l_0xc61a71:
+    "@Ukkien" next
+    "@(Oooooooo...)" end
+
+l_0xc61a88:
+    "[06 C7 01 {e(l_0xc61b70)}]@Ukyakki KyaKye" next
+    "@(I'D LIKE TO HAVE A [1C 05 6C].)" next
+    "@Kya Kya?" next
+    "@(CAN YOU GIVE ME ONE?)" linebreak
+    call(data_33.l_0xc7dd4f) "[11]{clearline}[09 02 {e(l_0xc61b03)} {e(l_0xc61add)}]" goto(l_0xc61add)
+
+l_0xc61add:
+    "@KyaKya Kyokyokyo?" next
+    "@('CAUSE I'M STILL A KID?)" end
+
+l_0xc61b03:
+    call(data_14.l_0xc5e456) "[1B 02 {e(l_0xc61add)}]{store_registers}[19 19 00 00]{swap}{result_is(108)}[1B 02 {e(l_0xc61add)}]{load_registers}[1D 0F 00 00]{sound(118)}{pause(10)}@Gulp,{pause(15)} gulp...{pause(20)} Bliekki!" next
+    "@(Gulp,{pause(15)} gulp...{pause(20)} Bliekki!){wait}{window_closeall}[1F 1E 2E 03 06][1F 17 30 03 2B 00 01]{set(flag 455)}" eob goto(l_0xc61b70)
+
+l_0xc61b70:
+    "@Kya Kya" next
+    "@(Kya Kya)" end
+
+l_0xc61b85:
+    "[06 C8 01 {e(l_0xc61c76)}]@IF YOU HAVE A [1C 05 5F],{pause(15)} PLEASE GIVE ME ONE." next
+    "@...Ukiki Ukkike" next
+    "@(...Woops,{pause(20)} I spoke TO YOU IN THE human'S language.)" next
+    "@Ukiki Ukkike" next
+    "@(IF YOU HAVE A [1C 05 5F],{pause(15)} PLEASE GIVE ME ONE.)" next
+    call(data_33.l_0xc7dd4f) "[11]{clearline}[09 02 {e(l_0xc61c20)} {e(l_0xc61c0f)}]" goto(l_0xc61c0f)
+
+l_0xc61c0f:
+    "@Kye..." next
+    "@(Darn...)" end
+
+l_0xc61c20:
+    call(data_14.l_0xc5e456) "[1B 02 {e(l_0xc61c0f)}]{store_registers}" call(l_0xc62395) "[1B 02 {e(l_0xc61c0f)}]{load_registers}[1D 0F 00 00]{sound(118)}{pause(10)}@Ukki Ukikii!" next
+    "@(GREAT,{pause(15)} PIZZA TIME!){wait}{window_closeall}[1F 1E 2D 03 06][1F 17 2F 03 2B 00 01]{set(flag 456)}" eob
+
+l_0xc61c76:
+    "@THANK YOU." next
+    "@...Kie ukkya" next
+    "@(...crap,{pause(15)} I used THE human'S language AGAIN.)" end
+
+l_0xc61cac:
+    "[06 C9 01 {e(l_0xc61da4)}]@Unkikie!  Uukiuki!" next
+    "@(I love hamburgers!)" next
+    "@Ukie Unkikie..." next
+    "@(THE MONKEY next TO ME LOVES hamburgers TOO...)" next
+    "@Uuu.{pause(20)}  Unkikkie Uki?" next
+    "@(IF YOU HAVE A [1C 05 5A],{pause(15)} WILL YOU PLEASE GIVE IT TO ME?)" next
+    call(data_33.l_0xc7dd4f) "[11]{clearline}[09 02 {e(l_0xc61d5d)} {e(l_0xc61d50)}]" goto(l_0xc61d50)
+
+l_0xc61d50:
+    "@....." next
+    "@(.....)" end
+
+l_0xc61d5d:
+    call(data_14.l_0xc5e456) "[1B 02 {e(l_0xc61d50)}]{store_registers}" call(l_0xc62380) "[1B 02 {e(l_0xc61d50)}]{load_registers}[1D 0F 00 00]{sound(118)}{pause(10)}@Unkikie!" next
+    "@([1C 05 5A]!){wait}{window_closeall}[1F 1E 28 03 06][1F 17 2A 03 2B 00 01]{set(flag 457)}" eob
+
+l_0xc61da4:
+    "@Uki Unkinki Ukinkie" next
+    "@(Truth IS, THE MONKEY next TO ME IS MY twin brother.)" end
+
+l_0xc61ddb:
+    "[06 CA 01 {e(l_0xc61ed7)}]@Unkikkie Uuki Uki!" next
+    "@(I love hamburgers!)" next
+    "@Ukie Unkikie..." next
+    "@(THE MONKEY next TO ME LOVES hamburgers TOO...)" next
+    "@Uuu.{pause(20)}  Unkikkie Uki?" next
+    "@(IF YOU HAVE A [1C 05 5A],{pause(15)} WILL YOU PLEASE GIVE IT TO ME?)" next
+    call(data_33.l_0xc7dd4f) "[11]{clearline}[09 02 {e(l_0xc61e8e)} {e(l_0xc61e81)}]" goto(l_0xc61e81)
+
+l_0xc61e81:
+    "@....." next
+    "@(.....)" end
+
+l_0xc61e8e:
+    call(data_14.l_0xc5e456) "[1B 02 {e(l_0xc61e81)}]{store_registers}" call(l_0xc62380) "[1B 02 {e(l_0xc61e81)}]{load_registers}[1D 0F 00 00]{sound(118)}{pause(10)}@Unkikkie!" next
+    "@([1C 05 5A]!){wait}{window_closeall}[1F 1E 27 03 06][1F 17 29 03 2B 00 01]{set(flag 458)}" eob
+
+l_0xc61ed7:
+    "@Uki Ukkinki Ukinkie" next
+    "@(THE MONKEY next TO ME IS MY twin brother.)" end
+
+l_0xc61f07:
+    "[06 CB 01 {e(l_0xc62008)}]@Ukie Ukikikie" next
+    "@(I AM MAN K. MAN.)" next
+    "@Ukie Ukikikie" next
+    "@(TO ME THE MOST interesting THING IS THE [1C 05 A6].)" next
+    "@Ukie Ukikikie" next
+    "@(WHAT?{pause(20)}  ARE YOU giving ME A present?)" next
+    call(data_33.l_0xc7dd4f) "[11]{clearline}[09 02 {e(l_0xc61fab)} {e(l_0xc61f97)}]" goto(l_0xc61f97)
+
+l_0xc61f97:
+    "@Uki..." next
+    "@(Tight wad...)" end
+
+l_0xc61fab:
+    call(data_14.l_0xc5e456) "[1B 02 {e(l_0xc61f97)}]{store_registers}[19 19 00 00]{swap}{result_is(166)}[1B 02 {e(l_0xc61f97)}]{load_registers}[1D 0F 00 00]{sound(118)}{pause(10)}@Ukie!" next
+    "@(OH, I'VE died AND gone TO MONKEY heaven!){wait}{window_closeall}[1F 1E 37 03 06][1F 17 39 03 2B 00 01]{set(flag 459)}" eob goto(l_0xc62008)
+
+l_0xc62008:
+    "@Ukki Ukikie" next
+    "@(I AM MAN K. MAN.)" end
+
+l_0xc62026:
+    "[06 CC 01 {e(l_0xc620e3)}]@Uikkie Uiki Uki" next
+    "@(LET'S GET TO THE POINT.{pause(20)}  GIVE ME A [1C 05 5A].)" linebreak
+    call(data_33.l_0xc7dd4f) "[11]{clearline}[09 02 {e(l_0xc62089)} {e(l_0xc6206b)}]" goto(l_0xc6206b)
+
+l_0xc6206b:
+    "@Uiki Uikki" next
+    "@(Ok, shove OFF THEN.)" end
+
+l_0xc62089:
+    call(data_14.l_0xc5e456) "[1B 02 {e(l_0xc6206b)}]{store_registers}" call(l_0xc62380) "[1B 02 {e(l_0xc6206b)}]{load_registers}[1D 0F 00 00]{sound(118)}{pause(10)}@Uikki Uiki Uiki Uiki" next
+    "@(I'M VERY grateful TO YOU.){wait}{window_closeall}[1F 1E 36 03 06][1F 17 38 03 2B 00 01]{set(flag 460)}" eob
+
+l_0xc620e3:
+    "@Uiki" next
+    "@(PLEASE TAKE CARE.)" end
+
+l_0xc620f7:
+    "[06 CD 01 {e(l_0xc62236)}]@Meow Meow fss fss fssss?" next
+    "@(WHAT strange chattering FOR A MONKEY.)" next
+    "@Coo Coo pepepe." next
+    "@(IF I EAT A [1C 05 5C],{pause(15)} I RECOVER SOME health.)" next
+    "@Croak croak breeeeeep?" next
+    "@(IF YOU HAVE ONE, CAN I HAVE ONE?)" linebreak
+    call(data_33.l_0xc7dd4f) "[11]{clearline}[09 02 {e(l_0xc621d0)} {e(l_0xc6219a)}]" goto(l_0xc6219a)
+
+l_0xc6219a:
+    "@Bow wow ruff ruff bark!" next
+    "@(FINE,{pause(15)} BE JUST BE A weird MONKEY.)" end
+
+l_0xc621d0:
+    call(data_14.l_0xc5e456) "[1B 02 {e(l_0xc6219a)}]{store_registers}[19 19 00 00]{swap}{result_is(92)}[1B 02 {e(l_0xc6219a)}]{load_registers}[1D 0F 00 00]{sound(118)}{pause(10)}@Gulp,{pause(15)} gulp...{pause(20)} Ukiki!" next
+    "@(Gulp,{pause(15)} gulp...{pause(20)} SEE!){wait}{window_closeall}[1F 1E 32 03 06][1F 17 34 03 2B 00 01]{set(flag 461)}" eob goto(l_0xc62236)
+
+l_0xc62236:
+    "@Ukiki!" next
+    "@(MONKEY'S true chattering!)" end
+
+l_0xc62257:
+    "[06 CE 01 {e(l_0xc6235d)}]@Kiki kikkeki!" next
+    "@(OH, I WANNA measure SOMETHING!)" next
+    "@Kiki kiku eki!" next
+    "@(BUT I DON'T HAVE A [1C 05 8C]...)" next
+    "@Kuki keikuki?" next
+    "@(DO YOU HAVE ONE I MAY borrow?)" linebreak
+    call(data_33.l_0xc7dd4f) "[11]{clearline}[09 02 {e(l_0xc622fc)} {e(l_0xc622dc)}]" goto(l_0xc622dc)
+
+l_0xc622dc:
+    "@Kiki Kikurek ki!" next
+    "@(NO measuring!)" end
+
+l_0xc622fc:
+    call(data_14.l_0xc5e456) "[1B 02 {e(l_0xc622dc)}]{store_registers}[19 19 00 00]{swap}{result_is(140)}[1B 02 {e(l_0xc622dc)}]{load_registers}[1D 0F 00 00]{sound(118)}{pause(10)}@Kikki ekruiki!" next
+    "@(Finally, I CAN measure MY own tail!){wait}{window_closeall}[1F 1E 31 03 06][1F 17 33 03 2B 00 01]{set(flag 462)}" eob goto(l_0xc6235d)
+
+l_0xc6235d:
+    "@Kikoke Ukike!" next
+    "@(I CAN measure HIS tail TOO!)" end
+
+l_0xc62380:
+    "[19 19 00 00]{swap}{rtoarg}{result_is(90)}[1B 03 {e(l_0xc62394)}]{swap}{result_is(233)}" goto(l_0xc62394)
+
+l_0xc62394:
+    eob goto(l_0xc62395)
+
+l_0xc62395:
+    "[19 19 00 00]{swap}{rtoarg}{result_is(95)}[1B 03 {e(l_0xc623a9)}]{swap}{result_is(97)}" goto(l_0xc623a9)
+
+l_0xc623a9:
+    eob goto(l_0xc623aa)
+
+l_0xc623aa:
+    "[19 19 00 00]{swap}{rtoarg}{result_is(224)}[1B 03 {e(l_0xc623be)}]{swap}{result_is(225)}" goto(l_0xc623be)
+
+l_0xc623be:
+    eob goto(l_0xc623bf)
+
+l_0xc623bf:
+    "[06 CF 01 {e(l_0xc624f5)}]@Kyakyako Kyakie" next
+    "@(Somewhere amongst ALL THESE rooms...)" next
+    "@Ukkiki Kyako Kyakki" next
+    "@(YOU SHOULD BE ABLE TO obtain Dragonite.)" next
+    "@Ukyakki Kikiyakoke?" next
+    "@(DO YOU THINK Dragonite IS REALLLY made FROM dragons?)" next
+    "@KyokeKyoke Ukyokie" next
+    "@(BY THE WAY, BE GIVE YOU A [1C 05 5C].)" next
+    "@Ukyakyokyo Kiekyo" next
+    "@(IF YOU RUN OUT,{pause(15)} JUST COME BACK AND BE GIVE YOU AS MANY eggs AS YOU WANT.)[03][1D 03 FF][1B 02 {e(l_0xc624d6)}][1D 0E 00 5C]" call(data_33.l_0xc7dccf) "{set(flag 463)}" end
+
+l_0xc624d6:
+    next
+    "@Kyokyukyo kyakie" next
+    "@(YOU HAVE TOO MUCH STUFF!)" end
+
+l_0xc624f5:
+    "@Ukyako kyakki?" next
+    "@(DID YOU FIND A [1C 05 3A]?)" next
+    "@Ukyakki Kokekyakya?" next
+    "@(OH NO,{pause(15)} YOU DON'T HAVE TO answer.)" next
+    "@KyokeKyoke Ukyokie" next
+    "@(HERE'S ANOTHER [1C 05 5C]...)[03][1D 03 FF][1B 02 {e(l_0xc624d6)}][1D 0E 00 5C]" call(data_33.l_0xc7dccf) end
+
+l_0xc62578:
+    "[06 D0 01 {e(l_0xc6266c)}]@Kyuie" next
+    "@(ONE OF MY FRIENDS CAN USE THE teleport.)" next
+    "@Kyu?{pause(15)}  Kyikki?" next
+    "@(WHAT?{pause(20)}  YOU'VE NEVER heard OF IT?)" next
+    "@Kyukyu Kyui" next
+    "@(THEN,{pause(15)} BE GIVE YOU [1C 05 A6].)" next
+    "[1D 03 FF][1B 02 {e(l_0xc62641)}][1D 0E 00 A6]@Kyu Ukyukui?" next
+    "@(THAT didn'T MAKE SENSE, DID IT?{pause(20)}  BUT, ANYWAY, I'M attractive, DON'T YOU THINK?)[03]" call(data_33.l_0xc7dcb6) "{set(flag 464)}" end
+
+l_0xc62641:
+    "@Kiee Kiee" next
+    "@(YOU CAN'T CARRY ANY MORE ITEMS.{pause(20)}  YOU'VE GOT TOO MUCH STUFF.)" end
+
+l_0xc6266c:
+    "@Kyu Kyuii" next
+    "@(WE'RE born IN THE desert.)" next
+    "@Kyu?  Kyuikki?" next
+    "@(WHAT?  YOU didn'T ASK ME ABOUT THAT?)" next
+    "@Kyukyu Kyui kyukyu" next
+    "@(YOU GUYS MUST BE hard workers.)" next
+    "@Kyu ukyukyoi?" next
+    "@(I'M NOT making SENSE, AM I?{pause(20)}  BUT I AM attractive, DON'T YOU THINK?)" end
+
+l_0xc6271a:
+    "@Ukikki Rukikki" next
+    "@(I love Talah Rama THE MOST.)" next
+    "@Waakikki Hoikikki" next
+    "@(He'S A FRIEND OF THE monkeys.)" next
+    "@...Uki Ukiukiukya" next
+    "@(...HERE'S A song I made UP FOR Talah Rama!)" end
+

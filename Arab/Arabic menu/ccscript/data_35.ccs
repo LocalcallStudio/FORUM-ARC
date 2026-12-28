@@ -1,0 +1,441 @@
+/*
+ * EarthBound Text Dump
+ * TIME: 18:05:00 - 09/08/2026
+ * Generated using CCScriptWriter.
+ */
+
+command e(label) "{long label}"
+
+// Text Data
+l_0xc805ba:
+    "@[1C 02 02] IF YOU MUST TAKE A trip,{pause(15)} BE SURE TO bring THIS along." next
+    "@IT'S MY VERY own hand-made band-aid!{pause(20)}  Ooo!{pause(15)} THAT rhymes!" next
+    "@I KNOW, BE call IT A Hand-aid!" next
+    "[1D 03 FF][1B 02 {e(l_0xc8082a)}][1D 0E 00 BC]" call(data_33.l_0xc7dccf) "{wait}{set(flag 84)}" newline
+    "@DID YOU meet Dad?" next
+    "@He IS SORRY THAT he suspected MR. Everdred OF Burglin Park.{wait}   " eob
+
+l_0xc80673:
+    "@IS THAT YOU, [1C 02 02]?{pause(20)}  OH,{pause(15)} I thought she WOULD BE BACK,{pause(15)} BUT NOT yet..." next
+    "@OH NO, I'M NOT worried... BE BE OKAY." end
+
+l_0xc806bb:
+    "{counter(1)}" call(data_33.l_0xc7dc7f) "[1B 03 {e(l_0xc807ac)}]@I DON'T REALLLY understand IT," next
+    "@BUT I KNOW THAT [1C 02 02]'S miraculous power" next
+    "@AND YOUR GREAT courage WILL allow YOU TO stand UP TO ANY challenge." end
+
+l_0xc80718:
+    "@Yahoo!{pause(15)}  I knew IT!{pause(20)}  YOU GOT BACK HERE WITH NO problem." next
+    "@ISN'T [1C 02 01] WITH YOU?" next
+    "@...[1C 02 02],{pause(15)} YOUR mom IS trusting HIS courage AND YOUR miraculous power." next
+    "@I WON'T SAY I'M NOT worried." next
+    "@BUT BE let YOU GO along...  IT'S FOR A GOOD CAUSE..." goto(l_0xc807ac)
+
+l_0xc807ac:
+    "[06 54 00 {e(l_0xc807ba)}]" next
+    goto(l_0xc805ba)
+
+l_0xc807ba:
+    end
+
+l_0xc807bc:
+    "[06 54 00 {e(l_0xc8087a)}]@[1C 02 02],{pause(15)} IF YOU MUST GO,{pause(15)} BE SURE TO bring THIS along." next
+    "@IT'S MY VERY own hand-made band-aid!{pause(20)}  I love THE WAY THAT rhymes!" next
+    "[1D 03 FF][1B 02 {e(l_0xc8082a)}][1D 0E 00 BC]" call(data_33.l_0xc7dccf) "{wait}{set(flag 84)}" eob
+
+l_0xc8082a:
+    newline
+    "@WHAT'S THAT?{pause(15)}  YOU'RE BEING A LITTLE impatient..." next
+    "@YOU NEED TO SELL,{pause(15)} USE OR drop SOMETHING.{pause(20)}  AFTER THAT,{pause(15)} I CAN GIVE THIS TO YOU." end
+
+l_0xc8087a:
+    "[19 10 01]{rtoarg}@WELL, HERE YOU ARE,{pause(15)} [1C 02 01]." next
+    "@BE MAKE YOU SOME [1C 01 04],{pause(20)} EVEN THOUGH I'M NOT A VERY GOOD cook.[03]" call(data_44.l_0xc915d6) call(data_44.l_0xc91582) eob goto(l_0xc808bd)
+
+l_0xc808bd:
+    "@YOU'VE lost SOME weight SINCE I saw YOU last, [1C 02 01]." next
+    "@[1C 02 02] MUST HAVE HAD QUITE AN adventure!{pause(20)}  I'M GLAD YOU live SO close TO US." next
+    "@WHY DON'T YOU drop BY MORE often?{pause(20)}  I'M working AT making BETTER [1C 01 04]." end
+
+l_0xc80939:
+    "[06 0C 00 {e(l_0xc8097b)}][06 0D 00 {e(l_0xc8097b)}]@[1C 02 02] ISN'T HERE!" next
+    "@She suddenly left,{pause(15)} AND I DON'T KNOW where she went." end
+
+l_0xc8097b:
+    "{counter(2)}" call(data_33.l_0xc7dc7f) "[1B 03 {e(l_0xc80997)}]@(He'S smiling)." end
+
+l_0xc80997:
+    "@OH, [1C 02 02]!{pause(20)}  UH... SORRY,{pause(15)} I thought YOU WERE [1C 02 02]." end
+
+l_0xc809ba:
+    "[19 10 01]{result_is(2)}[1B 03 {e(l_0xc80a47)}][06 0C 00 {e(l_0xc809fc)}][06 0D 00 {e(l_0xc809fc)}]@WELL,{pause(15)} I wanted TO PLAY WITH [1C 02 02],{pause(15)} BUT she'S gone somewhere..." end goto(l_0xc809fc)
+
+l_0xc809fc:
+    "[06 08 03 {e(l_0xc80a2c)}]{counter(2)}" call(data_33.l_0xc7dc7f) "[1B 03 {e(l_0xc80a2c)}]@THANK YOU FOR saving [1C 02 02].{pause(20)}  YOU ARE MY hero." end
+
+l_0xc80a2c:
+    "@HELP [1C 02 02]!{pause(20)}  HURRY, HURRY!" end
+
+l_0xc80a47:
+    "@[1C 02 02],{pause(15)} I WAS worried ABOUT YOU." next
+    "@I'M NOT GOING TO ASK THE two OF YOU where YOU WERE wandering..." end
+
+l_0xc80a7e:
+    "[19 10 01]{result_is(2)}[1B 03 {e(l_0xc80b4b)}]{counter(2)}" call(data_33.l_0xc7dc7f) "[1B 03 {e(l_0xc80b02)}]@[1C 02 02] IS LIKE A mother TO ME." next
+    "@YOU MAY NOT BE ABLE TO comprehend MY emotions." next
+    "@I MIGHT HAVE A baby face,{pause(15)} BUT I possess THE MIND OF AN adult." next
+    "@I beg YOUR PARDON." end goto(l_0xc80b02)
+
+l_0xc80b02:
+    "@[1C 02 02]?" next
+    "@YOU KNOW,{pause(15)} I thought I saw HER" next
+    "@FOR A SECOND OUT OF THE corner OF MY eye... MAYbe I WAS JUST dreaming..." end
+
+l_0xc80b4b:
+    "@[1C 02 02],{pause(15)} YOU LOOK NICE AND healthy.{pause(20)}  WHAT GREAT timing having YOU sHOW UP NOW!" end
+
+l_0xc80b7f:
+    "[19 10 01]{result_is(2)}[1B 03 {e(l_0xc80bc6)}]{counter(2)}" call(data_33.l_0xc7dc7f) "[1B 03 {e(l_0xc80be4)}]@WHEN I GROW UP,{pause(15)} I WANNA BE" linebreak
+    "  ju{pause(5)}u{pause(5)}u{pause(5)}u{pause(5)}st LIKE [1C 02 02]." end goto(l_0xc80bc6)
+
+l_0xc80bc6:
+    "[06 D3 00 {e(l_0xc80bf2)}]@YOU skinned YOUR knee,{pause(10)} HUH." end
+
+l_0xc80be4:
+    "@WHAT happened TO [1C 02 02]?" end
+
+l_0xc80bf2:
+    "@WHEN I GET BIG,{pause(15)} I'M GONNA BE grown-UP [1C 02 02]." next
+    "@THEN,{pause(20)} LATER BE BE old lady [1C 02 02]." end
+
+l_0xc80c31:
+    "[06 49 00 {e(l_0xc81087)}][06 55 00 {e(l_0xc80e61)}][06 0C 00 {e(data_31.l_0xc798bf)}][06 0D 00 {e(data_30.l_0xc7970b)}][06 76 00 {e(l_0xc80e03)}][06 42 01 {e(l_0xc80dd8)}]@SO,{pause(15)} YOU WANNA SEE [1C 02 02]?" next
+    "@MANY COME HERE TO SEE HER miraculous powers,{pause(15)} BUT they'RE JUST leeches." next
+    "@SO... ARE YOU FROM A TV station, OR WHAT?" linebreak
+    "[19 02]Yes[02] [19 02]NO[02][1C 07 02][11]{clearline}[09 02 {e(l_0xc80dab)} {e(l_0xc80cd4)}]" goto(l_0xc80cd4)
+
+l_0xc80cd4:
+    "@TO meet YOU OR NOT TO meet YOU CAN only BE DECIDED BY [1C 02 02]." next
+    "@[1C 02 02] HAS SAID THAT she WOULD only meet WITH A boy named [1C 02 01]." next
+    "@SO YOU'RE [1C 02 01]!" next
+    "@YOU'RE THE ONE THAT WAS IN" linebreak
+    "  [1C 02 02]'S DREAM." next
+    "@YOU WILL save THE WORLD!" next
+    "@Let ME GO call [1C 02 02].[03]" call(data_30.l_0xc7903b) "@She doesn'T SEEM TO BE HERE." next
+    "@I wonder where she went?{pause(20)}  I'M SORRY,{pause(20)} COULD YOU COME BACK LATER?{wait}{set(flag 322)}{set(flag 635)}" eob
+
+l_0xc80dab:
+    "@PLEASE LEAVE." next
+    "@MY daughter doesn'T WANT TO TALK TO media monkeys LIKE YOU." end
+
+l_0xc80dd8:
+    "@NOW where DID she GO?" next
+    "@I'M SORRY,{pause(15)} COULD YOU COME BACK AFTER A WHILE?" end
+
+l_0xc80e03:
+    "{counter(1)}[19 11 02]{rtoarg}@[1C 03 00]{pause(5)} [1C 03 00]{pause(5)} [1C 02 02]'S NOT home yet." next
+    "@Everdred IN Burglin Park MIGHT KNOW SOMETHING." next
+    "@OH, boy!{pause(20)}  NOW I'M REALLLY worried.{wait}{set(flag 321)}" eob goto(l_0xc80e61)
+
+l_0xc80e61:
+    "[06 08 03 {e(l_0xc80f1c)}]{counter(1)}" call(data_33.l_0xc7dc7f) "[1B 03 {e(l_0xc80f94)}]{counter(2)}" call(data_33.l_0xc7dc7f) "[1B 03 {e(l_0xc80f1c)}]@YOU'RE both FINE... I'M SO relieved!" next
+    "@WHY DON'T YOU GET SOME rest HERE?" linebreak
+    "[19 02]Yes[02] [19 02]NO[02][1C 07 02][11]{clearline}[09 02 {e(l_0xc80ef3)} {e(l_0xc80ec3)}]" goto(l_0xc80ec3)
+
+l_0xc80ec3:
+    "@COME ON,{pause(15)} WHY DON'T YOU PUT YOUR dogs UP" linebreak
+    "  AND re{pause(5)}e{pause(5)}e{pause(5)}e{pause(5)}lax." end
+
+l_0xc80ef3:
+    "@[1C 02 01], YOU'LL sleep ON THE couch IN THE den...[03]" call(data_45.l_0xc91693) "[1F 21 22]{unset(flag 383)}" newline
+    eob
+
+l_0xc80f1c:
+    "{counter(1)}" call(data_33.l_0xc7dc7f) "[1B 03 {e(l_0xc81027)}]@HEY!  COME ON IN!" next
+    "@NO, I DON'T NEED TO HEAR ABOUT WHAT happened...{pause(20)}  [1C 02 02] WILL BE OKAY." next
+    "@WHY DON'T YOU JUST rest FOR NOW." next
+    "@YOU KNOW where THE couch IN THE den IS...[03]" call(data_45.l_0xc91693) "[1F 21 22]{unset(flag 383)}" eob
+
+l_0xc80f94:
+    "{counter(2)}" call(data_33.l_0xc7dc7f) "[1B 03 {e(l_0xc81027)}]@OH [1C 02 02]!" next
+    "@SO EVEN A tomboy LIKE YOU thinks OF HER father occasionally!" next
+    "@YOU SHOULD rest,{pause(15)} seeing HOW THIS IS YOUR own home." next
+    "@HOW ABOUT WE share A PIECE OF pie LIKE WE used TO?  Ha ha ha![03]" call(data_45.l_0xc91693) "[1F 21 22]{unset(flag 383)}" eob
+
+l_0xc81027:
+    "@Hmm... I understand." next
+    "@SO YOU'RE A FRIEND OF [1C 02 02]'S?" next
+    "@LOOK ME IN THE eye...{pause(20)}  Yes, YOU'RE telling THE truth." next
+    "@WOULD YOU LIKE TO GET SOME shut eye?[03]" call(data_45.l_0xc91693) "[1F 21 22]{unset(flag 383)}" eob
+
+l_0xc81087:
+    "@YOU'RE A VERY STRONG, young MAN.{pause(20)}  MY opinion OF YOU HAS CHANGED." next
+    "@PERHAPS YOU SHOULD continue dating [1C 02 02]." next
+    "@JUST treat HER RIGHT..." next
+    "@COME BY AND visit anytime." next
+    "@YOU CAN EVEN sleep ON THE living room couch INSTEAD OF THE ONE IN THE den..." end
+
+l_0xc81122:
+    "[06 49 00 {e(l_0xc8159f)}][06 75 00 {e(l_0xc81318)}][06 55 01 {e(l_0xc814b9)}]@Greetings.{pause(20)}  I'M Orange KID, THE inventor." next
+    "@HAVE YOU heard OF ME?{pause(20)}  I'M A BIT embarrassed ABOUT MY reputation." next
+    "@I HAVE A lot OF inventions IN development, BUT I'M running short OF cash." next
+    "@I'M basically A HAPPY-GO-lucky person,{pause(15)} SO I'M NOT worried." next
+    "@YOU KNOW,{pause(15)} I'M working ON THIS machine" next
+    "@THAT WOULD REALLLY HELP YOU IN Peaceful Rest Valley." next
+    "@I hope IT'S ready soon... WHAT?" next
+    "@YOU'RE actually WILLING TO HELP finance THE project?" linebreak
+    "[19 02]Yes[02] [19 02]NO[02][1C 07 02][11]{clearline}[09 02 {e(l_0xc81286)} {e(l_0xc8125d)}]" goto(l_0xc8125d)
+
+l_0xc8125d:
+    "@I GUESS I WAS JUST TOO hopeful.{pause(20)}  OH WELL, NEVER MIND." end
+
+l_0xc81286:
+    "@OH goody!{pause(20)}  WOULD IT BE OKAY TO GET $200 TO BUY materials?" linebreak
+    "[19 02]Yes[02] [19 02]NO[02]{open_wallet}[1C 07 02][11]{clearline}[09 02 {e(l_0xc812d1)} {e(l_0xc8125d)}]" goto(l_0xc8125d)
+
+l_0xc812d1:
+    "[1D 14 C8 00 00 00][1B 03 {e(l_0xc813d4)}]{sound(118)}[1D 09 C8 00]{open_wallet}" goto(l_0xc812e6)
+
+l_0xc812e6:
+    "@THANK YOU VERY MUCH!" next
+    "@YOUR support SHOULD HAVE A tremendous impact ON ALL mankind." next
+    "{set(flag 117)}" goto(l_0xc81318)
+
+l_0xc81318:
+    "[06 26 02 {e(l_0xc81418)}]@Let ME GIVE YOU MY new <SUPER Orange Machine.>" next
+    "@I call IT <[1C 05 CC]> FOR short." next
+    "[1D 03 FF][1B 02 {e(l_0xc81392)}][1D 0E 00 CC]" call(data_33.l_0xc7dccf) "{set(flag 550)}" next
+    "@PLEASE USE IT FOR spreading peace AND goodwill ON Earth." end
+
+l_0xc81392:
+    "@Ah ha!{pause(20)}  YOU HAVE TOO MANY ITEMS." next
+    "@I hope YOU'LL ACCEPT THE [1C 05 CC],{pause(15)} EVEN IF YOU HAVE TO toss SOME OF YOUR FOOD..." end
+
+l_0xc813d4:
+    "@WHAT?!{pause(15)}  YOU DON'T HAVE THAT MUCH MONEY?" next
+    "@WELL, PERHAPS YOU SHOULDN'T BE yappin' ABOUT having cash THEN,{pause(15)} BUDDY." end
+
+l_0xc81418:
+    "{isset(flag 550)}[1B 02 {e(l_0xc81318)}][06 74 00 {e(l_0xc81475)}]@I'M hard AT WORK... DON'T worry,{pause(15)} MY brilliant invention WILL BE ready soon." next
+    "@OKAY, OKAY...{pause(20)}  BE GET BACK TO WORK!{wait}{set(flag 116)}" eob
+
+l_0xc81475:
+    "@I'M having MORE trouble than I EXPECTED." next
+    "@I found A problem IN ONE OF Einstein'S theories...{wait}{unset(flag 116)}" eob
+
+l_0xc814b9:
+    "@YOU didn'T invest ANY MONEY IN MY venture," next
+    "@BUT SOMEONE ELSE donated A few MILLION bucks,{pause(15)} SO EVERYTHING IS GREAT." next
+    "@SO WOULD YOU LIKE TO invest,{pause(10)} SAY,{pause(15)} 50 bucks?" linebreak
+    "[19 02]Yes[02] [19 02]NO[02][1C 07 02][11]{clearline}[09 02 {e(l_0xc81585)} {e(l_0xc8153d)}]" goto(l_0xc8153d)
+
+l_0xc8153d:
+    "@OH,{pause(15)} I'M SORRY TO HEAR THAT." next
+    "@...AND YOU NEVER heard HOW MUCH MONEY I GOT, TOO.{pause(15)}  RIGHT? *wink* *wink*..." end
+
+l_0xc81585:
+    "[1D 14 32 00 00 00][1B 03 {e(l_0xc813d4)}]{sound(118)}[1D 09 32 00]{open_wallet}" goto(l_0xc812e6)
+
+l_0xc8159f:
+    "[06 75 00 {e(l_0xc815f9)}]@WELL, YOU NEVER invested IN MY genius,{pause(15)} DID YOU?" next
+    "@YOU HAD NO idea OF WHAT I COULD DO..." next
+    "@*chortle*" next
+    "@YOU SORRY LOSER." end
+
+l_0xc815f9:
+    "@DID YOU COME HERE TO GET YOUR investment MONEY BACK?" next
+    "@NO?{pause(15)}  CAN YOU wait A LITTLE longer?" next
+    "@I promise BE finish MY brilliant invention." next
+    "@I rely ON YOUR support,{pause(15)} EVEN THOUGH I AM A SUPER genius." end
+
+l_0xc81676:
+    "[06 52 00 {e(l_0xc818f1)}][06 70 00 {e(l_0xc818b9)}][06 27 02 {e(l_0xc81915)}]@WELL,{pause(15)} I HAVE sort OF neglected DOING MY housework..." next
+    "@I KNOW IT'S A BIT OF A pig sty,{pause(15)} BUT ANYWAY..." next
+    "@I'M Apple KID." next
+    "@I HAVEN'T taken A bath IN QUITE A WHILE,{pause(15)} SO I MAY BE KIND OF stinky." next
+    "{pause(60)}@BY THE WAY,{pause(15)} I'M starving.{pause(20)}  DO YOU HAVE SOMETHING TO EAT?" next
+    "@IF YOU DO,{pause(15)} CAN I HAVE SOME?" linebreak
+    call(data_33.l_0xc7dd4f) "[11]{clearline}[09 02 {e(l_0xc81789)} {e(l_0xc81751)}]" goto(l_0xc81751)
+
+l_0xc81751:
+    "@WELL, GO ahead AND MAKE YOURSELF comfortable ANYWAY.{pause(15)}  YOU CAN flop DOWN ANYWHERE." goto(l_0xc81913)
+
+l_0xc81789:
+    "@WHAT CAN YOU GIVE ME?[03]{open_hp}" call(data_14.l_0xc5e456) newline
+    "[1B 02 {e(l_0xc81751)}]{store_registers}[19 19 00 00][1D 02 03][1B 03 {e(l_0xc817dc)}]@PLEASE choose SOMETHING edible... I'M NOT A garbage CAN, YOU KNOW." goto(l_0xc81913)
+
+l_0xc817dc:
+    "{load_registers}[1D 0F 00 00]{sound(118)}{pause(1)}@THANKS.{pause(20)}  YOU SEEM VERY NICE.{pause(20)}  UH,{pause(15)} I wonder IF..." next
+    "{set(flag 551)}" goto(l_0xc8180c)
+
+l_0xc8180c:
+    "@MAYbe YOU WOULD LIKE TO invest SOME MONEY IN MY inventions?" next
+    call(data_33.l_0xc7dd4f) "[11]{clearline}[09 02 {e(l_0xc81848)} {e(l_0xc81751)}]" goto(l_0xc81751)
+
+l_0xc81848:
+    "@Yes!{pause(15)}  Yes!{pause(15)}  Yes!  OH.{pause(20)}  EXCUSE ME.  I mean THANK YOU!" next
+    "@BY THE WAY, I COULD REALLLY USE $200." next
+    call(data_33.l_0xc7dd4d) "[11]{clearline}[09 02 {e(l_0xc818a2)} {e(l_0xc81751)}]" goto(l_0xc81751)
+
+l_0xc818a2:
+    "[1D 14 C8 00 00 00][1B 03 {e(l_0xc818dd)}][1D 09 C8 00]{open_wallet}{sound(118)}{pause(1)}" goto(l_0xc818b9)
+
+l_0xc818b9:
+    "@THANK YOU.{pause(20)}  I WON'T let YOU DOWN.{wait}{window_closeall}{set(flag 112)}{set(flag 294)}[1F 41 05]" goto(data_30.l_0xc79028)
+
+l_0xc818dc:
+    eob
+
+l_0xc818dd:
+    "@OH, YOU DON'T HAVE ANY MONEY, DO YOU?" next
+    goto(l_0xc81751)
+
+l_0xc818f1:
+    "@MAYbe YOU SHOULDN'T spend TOO MUCH TIME wandering AROUND Twoson." goto(l_0xc81913)
+
+l_0xc81913:
+    end
+
+l_0xc81915:
+    "@IT seems LIKE YOU ARE expecting SOMETHING FROM ME." next
+    goto(l_0xc8180c)
+
+l_0xc81934:
+    "{unset(flag 294)}[06 52 00 {e(l_0xc81945)}][06 70 00 {e(l_0xc81970)}]" goto(l_0xc81945)
+
+l_0xc81945:
+    "@I AM A mouse.{pause(20)}  NO ONE HAS GIVEN ME A name yet.[06 04 00 {e(l_0xc819f1)}]" end
+
+l_0xc81970:
+    "[1F 41 06]@I AM A mouse.{pause(20)}  NO ONE HAS GIVEN ME A name yet." next
+    "@YOU took CARE OF MY master." next
+    "@IN return,{pause(15)} I WANT TO GIVE YOU THIS.{pause(20)}  PLEASE TAKE IT AND SAY NOTHING.[03][1D 03 FF][1B 02 {e(l_0xc81a26)}][1D 0E 00 B5]" call(data_33.l_0xc7dcb6) "{set(flag 82)}[06 04 00 {e(l_0xc819f1)}]" end
+
+l_0xc819f1:
+    next
+    "@OH! {pause(20)} I MUST BE IN YOUR WAY!{pause(10)} *zziipp!*[03]{window_closeall}" call(l_0xc81a5d) call(data_30.l_0xc79034) "{unset(flag 294)}{unset(flag 4)}" eob
+
+l_0xc81a26:
+    "{pause(60)}" linebreak
+    "@Unfortunately,{pause(15)} YOU HAVE TOO MANY ITEMS.{pause(20)}  THEREfore, I CAN'T GIVE THIS TO YOU.[06 04 00 {e(l_0xc819f1)}]" end
+
+l_0xc81a5d:
+    "[19 22 FF 02 DE 00]{swap}{store_registers}{result_is(1)}[1B 03 {e(l_0xc81a84)}]{load_registers}{result_is(2)}[1B 03 {e(l_0xc81a84)}]{load_registers}{result_is(8)}[1B 03 {e(l_0xc81a84)}]" eob goto(l_0xc81a84)
+
+l_0xc81a84:
+    "{set(flag 522)}" eob
+
+l_0xc81a88:
+    "[06 D3 00 {e(l_0xc81ac4)}][06 02 00 {e(l_0xc81b04)}][06 77 00 {e(l_0xc81ade)}][19 22 FF 02 E2 00]" call(data_33.l_0xc7dc9b) "[1B 02 {e(l_0xc81ade)}]@HELLO,{pause(15)} PLEASE present YOUR ticket." end goto(l_0xc81ac4)
+
+l_0xc81ac4:
+    "@SORRY,{pause(15)} THE sHOW IS ON HOLD FOR A WHILE." end
+
+l_0xc81ade:
+    "@OH, PARDON ME.[03]{window_closeall}[06 77 00 {e(l_0xc81afb)}]" call(data_30.l_0xc7921a) "{set(flag 2)}" eob
+
+l_0xc81afb:
+    call(data_30.l_0xc79211) "{set(flag 2)}" eob
+
+l_0xc81b04:
+    "@SEE YOU." end
+
+l_0xc81b0c:
+    "{store_registers}[06 02 00 {e(l_0xc81baf)}][06 77 00 {e(l_0xc81b9b)}]{load_registers}[19 19 00 00]{swap}{store_registers}{result_is(125)}[1B 03 {e(l_0xc81b50)}][19 22 FF 02 E2 00]" call(data_33.l_0xc7dc9b) "[1B 02 {e(l_0xc81ade)}]@PLEASE sHOW ME YOUR ticket." end goto(l_0xc81b50)
+
+l_0xc81b50:
+    "[19 22 FF 02 E2 00]" call(data_33.l_0xc7dc9b) "[1B 02 {e(l_0xc81ade)}]{sound(118)}@HERE YOU GO.{pause(15)}  HURRY!{pause(20)}  YOU'RE JUST IN TIME TO SEE THE Runaway FIVE sHOW![03]" call(data_30.l_0xc79211) "{set(flag 549)}{set(flag 2)}" eob goto(l_0xc81b9b)
+
+l_0xc81b9b:
+    "@THE sHOW IS ON HOLD FOR A WHILE." end
+
+l_0xc81baf:
+    "@HOW DO YOU DO?" end
+
+l_0xc81bb8:
+    "@OH, HERE YOU ARE!{pause(20)}  HURRY UP, YOU'RE JUST IN TIME TO SEE THE Runaway FIVE sHOW.[03]" eob
+
+l_0xc81be2:
+    "[06 77 00 {e(l_0xc81c2f)}]@I GUESS I lost MY ticket,{pause(15)} SO NOW I CAN'T GET IN." next
+    "@THE ticket counter AT THE department STORE WAS EVEN sold OUT." end
+
+l_0xc81c2f:
+    "@*Sniff*{pause(15)} I SUPPOSE BE NEVER SEE THE Runaway FIVE'S sHOW AGAIN." end
+
+l_0xc81c56:
+    "@Didn'T I SEE YOU AT THE Topolla Theater IN Fourside?" next
+    "@SO YOU'RE A Runaway FIVE groupie, TOO!" end
+
+l_0xc81c91:
+    "@I AM A mouse." next
+    "@MY master, Apple KID, HAS BEEN waiting FOR YOU." next
+    "@WE started TO nod OFF WHILE waiting..." end
+
+l_0xc81cd6:
+    "[06 77 00 {e(l_0xc81dc3)}][06 73 00 {e(l_0xc81db5)}]@Lucky OF THE Runaway FIVE told ME I COULD GO backstage,{pause(15)} BUT I DON'T HAVE A pass." next
+    "@I'M SURE security WILL stop ME.{pause(20)}  HEY!{pause(20)}  REALLLY?{pause(30)}  YOU HAVE A pass?" next
+    "@I CAN'T believe IT!{pause(20)}  CAN YOU TAKE ME WITH YOU, PLEASE{pause(5)} PLEASE{pause(10)} PLEASE?" next
+    "@I COULD pose AS YOUR sister.{pause(15)}  Yes?  THIS ROCKS.{pause(15)}  LET'S GO." next
+    "@Ooo.{pause(15)} MY heart IS pounding.[03]{window_closeall}" call(data_31.l_0xc79997) "{unset(flag 43)}{set(flag 115)}" eob
+
+l_0xc81db5:
+    "@THANK YOU FOR YOUR kindness!" end
+
+l_0xc81dc3:
+    "@I'M GONNA miss THE Runaway FIVE WHEN they finally LEAVE.{pause(20)}  BUT THAT'S life!" end
+
+l_0xc81df1:
+    "@THE Runaway FIVE ARE GOING TO BE A WORLD-FAMOUS band someday." end
+
+l_0xc81e0f:
+    "@DO YOU LIKE BASEBALL?" linebreak
+    "[19 02]Yes[02] [19 02]NO[02][1C 07 02][11]{clearline}[09 02 {e(l_0xc81e7a)} {e(l_0xc81e38)}]" goto(l_0xc81e38)
+
+l_0xc81e38:
+    "@Ah... I SEE." next
+    "@WELL, YOU DON'T LOOK LIKE YOU COULD figure OUT" next
+    "@A sophisticated GAME LIKE BASEBALL ANYWAY." end
+
+l_0xc81e7a:
+    "{counter(1)}" call(data_33.l_0xc7dc7f) "[1B 03 {e(l_0xc81ea3)}]@I knew IT!{pause(20)}  YOUR cap GAVE IT away." end
+
+l_0xc81ea3:
+    "@YOU HAVE THE graceful movement OF A BASEBALL PLAYER." next
+    "@I'M ON A BASEBALL TEAM,{pause(15)} SO I CAN recognize THESE THINGS." end
+
+l_0xc81eee:
+    "@HEY, HEY, HEY!{pause(15)}  DON'T GET TOO close TO ME." next
+    "@I JUST farted,{pause(15)} heh, heh... SORRY." end
+
+l_0xc81f2a:
+    "@YOU kids ARE bouncing AROUND,{pause(15)} talking TO EVERYONE.{pause(20)}  IT'S getting annoying." end
+
+l_0xc81f56:
+    "[06 53 00 {e(l_0xc8207c)}]@I'M feeling REALLLY OUT OF IT because I'VE BEEN working ALL night," next
+    "@BUT finally THE [1C 05 B8] IS ready." next
+    "@THIS machine WILL eradicate ALL pencil-SHAPED figures IN JUST ONE SECOND." next
+    "@IT'S incredibly POWERFUL.{pause(20)}  JUST DON'T USE IT near A SHOP THAT sells pencils." next
+    "@HERE, IT'S yours NOW." next
+    "[1D 03 FF][1B 02 {e(l_0xc82049)}][1D 0E 00 B8]" call(data_33.l_0xc7dcb6) next
+    "@IF I invent SOME OTHER brilliant ITEM,{pause(15)} BE call YOU.{wait}{window_closeall}{unset(flag 42)}{set(flag 175)}{set(flag 83)}" eob
+
+l_0xc82049:
+    "@OH, IT WON'T fit IN YOUR backpack." next
+    "@COME BACK AFTER YOU HAVE gotten rid OF SOME STUFF." end
+
+l_0xc8207c:
+    "@THIS machine WILL eradicate ALL pencil-SHAPED figures IN JUST ONE SECOND." next
+    "@IT'S incredibly POWERFUL.{pause(20)}  JUST DON'T USE IT near A SHOP THAT sells pencils." next
+    "@BE call YOU IF I invent ANOTHER brilliant ITEM." end
+
+l_0xc82105:
+    "[06 00 03 {e(data_36.l_0xc82285)}]@THE Dinosaur Museum doesn'T HAVE ANY REAL dinosaurs...{pause(20)}  They'RE ALL replicas." next
+    "@I'M SURE EVERYONE knows THAT." next
+    "@IF YOU STILL WANT TO GO SEE THE dinosaurs," next
+    "@PAY 5 dollars apiece FOR THE entrance fee.{pause(20)}  IS THAT OKAY?" linebreak
+    "{open_wallet}[19 02]Yes[02][19 02]NO[02][1C 07 02][11]{clearline}[09 02 {e(data_36.l_0xc821fe)} {e(l_0xc821b2)}]" goto(l_0xc821b2)
+
+l_0xc821b2:
+    "[1D 15 05 00]{swap}@MAYbe YOU THINK [1C 0A 00 00 00 00] dollars IS TOO MUCH." next
+    "@OR ARE YOU JUST NOT INTERESTED IN dinosaurs.{pause(20)}  YOU'RE strange, KID!" end
+

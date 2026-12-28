@@ -1,0 +1,554 @@
+/*
+ * EarthBound Text Dump
+ * TIME: 18:05:00 - 09/08/2026
+ * Generated using CCScriptWriter.
+ */
+
+command e(label) "{long label}"
+
+// Text Data
+l_0xc68862:
+    "{unset(flag 488)}[1F D2 0A]{set(flag 707)}" eob
+
+l_0xc6886c:
+    "{unset(flag 489)}[1F D2 0B]{set(flag 708)}" eob
+
+l_0xc68876:
+    "{unset(flag 490)}[1F D2 0C]{set(flag 709)}" eob
+
+l_0xc68880:
+    "[1F D2 0D]{set(flag 710)}" eob
+
+l_0xc68887:
+    "{unset(flag 492)}[1F D2 0E]{set(flag 711)}" eob
+
+l_0xc68891:
+    "{unset(flag 493)}[1F D2 0F]{set(flag 712)}" eob
+
+l_0xc6889b:
+    "{unset(flag 494)}[1F D2 10]{set(flag 713)}" eob
+
+l_0xc688a5:
+    "{unset(flag 495)}[1F D2 11]{set(flag 714)}" eob
+
+l_0xc688af:
+    "{unset(flag 496)}[1F D2 12]{set(flag 715)}" eob
+
+l_0xc688b9:
+    "{unset(flag 497)}[1F D2 13]{set(flag 716)}" eob
+
+l_0xc688c3:
+    "{unset(flag 498)}[1F D2 14]{set(flag 717)}" eob
+
+l_0xc688cd:
+    "{unset(flag 499)}[1F D2 15]{set(flag 718)}" eob
+
+l_0xc688d7:
+    "{unset(flag 500)}[1F D2 16]{set(flag 719)}" eob
+
+l_0xc688e1:
+    "{unset(flag 501)}[1F D2 17]{set(flag 720)}" eob
+
+l_0xc688eb:
+    "{unset(flag 502)}[1F D2 18]{set(flag 721)}" eob
+
+l_0xc688f5:
+    "{unset(flag 503)}[1F D2 19]{set(flag 722)}" eob
+
+l_0xc688ff:
+    "{unset(flag 504)}[1F D2 1A]{set(flag 723)}" eob
+
+l_0xc68909:
+    "{unset(flag 505)}[1F D2 1B]{set(flag 724)}" eob
+
+l_0xc68913:
+    "{unset(flag 506)}[1F D2 1C]{set(flag 725)}" eob
+
+l_0xc6891d:
+    "{unset(flag 507)}[1F D2 1D]{set(flag 726)}" eob
+
+l_0xc68927:
+    "{unset(flag 508)}[1F D2 1E]{set(flag 727)}" eob
+
+l_0xc68931:
+    "[1F D2 1F]{set(flag 728)}{unset(flag 509)}" eob
+
+l_0xc6893b:
+    "[1F D2 20]{unset(flag 510)}{set(flag 729)}" eob
+
+l_0xc68945:
+    "{music(115)}{pause(60)}{wait}[1F 01 00]{sound(11)}{window_open(1)}@HELLO, [1C 02 03]?" next
+    "@OH, HAPPY DAY!" next
+    "@I finally GOT A HOLD OF YOU..." next
+    "{counter(3)}" call(data_33.l_0xc7dc7f) "[1B 03 {e(l_0xc6899a)}]@OH, [1C 01 34]!" next
+    goto(l_0xc689fb)
+
+l_0xc6899a:
+    "@HEY..." next
+    "@OH, NO!" next
+    "@YOU'RE NOT [1C 02 03]!" next
+    "@I'VE GOT TO contact [1C 02 03]!" next
+    "@I KNOW... JUST PUT THE receiver close TO HIS ear, AND he'LL HEAR ME..." next
+    "@I KNOW he WILL." next
+    goto(l_0xc689fb)
+
+l_0xc689fb:
+    "@HI, IT'S ME--Tony." next
+    "@I'M collecting PLAYER'S names FOR A school project." next
+    "@YOU KNOW, players JUST LIKE YOU!" next
+    "@THAT'S RIGHT, YOU--THE ONE holding THE controller." next
+    "@WOULD YOU register YOUR name, PLEASE?" next
+    "@DON'T spell YOUR name wrong![03]{window_closeall}[1F 07 02]{pause(30)}{music(2)}[1F 41 03]{window_open(1)}@THANKS, GAME PLAYER!" next
+    "@THANK YOU VERY MUCH!" next
+    "@IS THIS correct?[03]{window_closeall}[1F 41 03][1F 07 02]{pause(30)}{window_open(1)}@I apologize FOR ANY trouble THIS MAY HAVE caused YOU." next
+    "@DON'T PUT MY FRIEND [1C 02 03] IN ANY dangerous situations, OKAY?" next
+    "@I worry ABOUT him." next
+    "@I REALLLY DO..." next
+    "@WELL, TALK TO YOU LATER..." next
+    "@...[1C 02 03]..." next
+    "{counter(3)}" call(data_33.l_0xc7dc7f) "[1B 02 {e(l_0xc68b7d)}]@IT seems LIKE YOU'RE NOT feeling WELL..." next
+    "@GET BETTER soon..." next
+    goto(l_0xc68b7d)
+
+l_0xc68b7d:
+    "@I hope THAT I CAN SEE YOU AGAIN WHEN YOU ARE feeling UP TO IT..." next
+    "@FROM{pause(15)} T-{pause(10)}O-{pause(10)}N-{pause(10)}Y..." next
+    "@YOU GOT THAT?" next
+    "@WELL I'VE BEEN ON THE phone TOO long..." next
+    "@Gotta GO..." next
+    "@GOOD LUCK..." next
+    "@TAKE CARE..." next
+    "@SO long..." next
+    "@THIS TIME, I'M REALLLY GONNA hang UP." next
+    "@Goodbye." next
+    "@*Beeeeep*{wait}{window_closeall}{sound(11)}{set(flag 539)}{music_resume}[1F 41 06]" eob
+
+l_0xc68c3f:
+    "{window_open(1)}@....." next
+    "@[1C 02 01]?" next
+    "@..." next
+    "@[1C 02 01]" next
+    "{pause(60)}" linebreak
+    "{pause(60)}" linebreak
+    "@...[1C 02 01]..." next
+    "@I'M A FRIEND WHO YOU HAVE NEVER met before..." next
+    "@MY name IS [1C 02 02]." next
+    next
+    "{pause(60)}" linebreak
+    "@CAN YOU HEAR ME calling YOU?" next
+    "@I AM [1C 02 02]..." next
+    "@..." next
+    "{pause(60)}" linebreak
+    "{pause(60)}" linebreak
+    "@.....{wait}{window_closeall}{pause(1)}{unset(flag 634)}" goto(data_44.l_0xc90f90)
+
+l_0xc68cc2:
+    eob
+
+l_0xc68cc3:
+    "{window_open(1)}@....." next
+    "@[1C 02 01]!" next
+    "@I...[1C 02 02]..." next
+    "@I AM [1C 02 02]..." next
+    "@CAN YOU HEAR ME calling YOU?" next
+    "@HELP!" next
+    "@COME AND HELP ME!" next
+    "@Um, I DON'T KNOW where I AM..." next
+    "@I CAN HEAR WATER running IN THE distance..." next
+    "{pause(20)}" linebreak
+    "{pause(60)}" linebreak
+    "@[1C 02 01], PLEASE HELP ME!{wait}{window_closeall}{pause(1)}{unset(flag 635)}" goto(data_44.l_0xc90f90)
+
+l_0xc68d59:
+    eob
+
+l_0xc68d5a:
+    "{window_open(1)}@YOU ARE A FRIEND WHO I HAVE NEVER met before..." next
+    "@[1C 02 03]..." next
+    "@Head south..." next
+    "@I AM [1C 01 1E]..." next
+    "@IF YOU HEAR THIS message, GO TO THE south...{wait}{window_closeall}{unset(flag 636)}" goto(data_44.l_0xc90f90)
+
+l_0xc68db4:
+    eob
+
+l_0xc68db5:
+    "{window_open(1)}@Ahhhhh.[03]{window_closeall}" eob
+
+l_0xc68dc4:
+    "{window_open(1)}@Hummmmmm.[03]{window_closeall}" eob
+
+l_0xc68dd5:
+    "{window_open(1)}@He he heh.[03]{window_closeall}" eob
+
+l_0xc68de4:
+    "@(THIS dungeon HAS NO entrance fee." next
+    "@COME ON IN!)" end
+
+l_0xc68e0c:
+    "@(IT LOOKS LIKE A doorway...)" end
+
+l_0xc68e1c:
+    "{sound(11)}{pause(20)}" call(data_52.l_0xc9b176) "@HELLO!" next
+    "@IS THIS MR. Fork OF THE SCARABA Cultural Museum?..." next
+    "@IT doesn'T sound LIKE YOU..." next
+    "@WELL, BE quickly TELL YOU MY STORY, 'CAUSE I'M busy, busy, busy!" next
+    "@I found SOMETHING SO extraordinary THAT mere words COULD NOT DO IT justice." next
+    "@WHAT DO YOU mean" linebreak
+    "  <WHO AM I>?" next
+    "@DON'T YOU recognize MY voice?" next
+    "@IT'S ME, MR. Spoon FROM THE Fourside Museum OF Natural History!" next
+    "@LOOK MR. Fork, I'M NOT exaggerating THIS FIND!" next
+    "@I'M telling YOU..." next
+    "@IT'S FANTASTIC!....." next
+    "@IT'S outrageous!..." next
+    "@*Click*  Beeeeep{wait}{sound(11)}{unset(flag 687)}" eob
+
+l_0xc68f74:
+    "[19 19 00 00]{swap}{store_registers}{result_is(210)}[1B 03 {e(l_0xc68fa6)}]{load_registers}{result_is(184)}[1B 02 {e(data_32.l_0xc7c6b6)}]@DO YOU REALLLY THINK THIS LOOKS LIKE A pencil?" end goto(l_0xc68fa6)
+
+l_0xc68fa6:
+    "@IT LOOKS sort OF LIKE SOME primitive human statue" next
+    "@IF YOU LOOK AT IT FROM THE RIGHT angle..." next
+    "@BUT IT definitely doesn'T LOOK LIKE AN eraser... DOES IT?" end
+
+l_0xc69007:
+    "[19 19 00 00]{swap}{result_is(253)}[1B 02 {e(data_32.l_0xc7c6b6)}]@Cows AND carrots?..." next
+    "@THAT'S A nutty combination!" end goto(l_0xc69038)
+
+l_0xc69038:
+    "[19 19 00 00]{swap}{result_is(167)}[1B 02 {e(data_32.l_0xc7c6b6)}][19 23 DE 02 01 01 00][1F 16 DE 02 00]@Ah, [1C 02 01]... YOU'VE read IT ALREADY." next
+    "@...THAT Tony HAS A heart OF gold..." end goto(l_0xc69082)
+
+l_0xc69082:
+    "{unset(flag 180)}{unset(flag 181)}{unset(flag 645)}{unset(flag 446)}{unset(flag 646)}{unset(flag 647)}{unset(flag 648)}{unset(flag 694)}{unset(flag 695)}" call(data_18.l_0xc64650) "{unset(flag 754)}" eob
+
+l_0xc690a6:
+    "@Only [1C 02 01] CAN absorb THE power OF THIS PLACE." end
+
+l_0xc690c5:
+    "@HEY, HEY!!" next
+    "@Stop putting YOUR grimy fingerprints ALL over MY car, YOU LITTLE punk!" end
+
+l_0xc690ff:
+    "@WELCOME TO THE VERY end OF THE WORLD'S longest traffic jam!" end
+
+l_0xc69121:
+    "[06 E2 02 {e(l_0xc692ea)}][06 E1 02 {e(l_0xc691e9)}][06 09 00 {e(l_0xc691c2)}][06 08 00 {e(l_0xc691b5)}][06 07 00 {e(l_0xc691a7)}][06 06 00 {e(l_0xc6919d)}][06 05 00 {e(l_0xc69191)}][06 04 00 {e(l_0xc69185)}][06 03 00 {e(l_0xc6917b)}][06 02 00 {e(l_0xc6916f)}]@WHAT?{wait}{set(flag 2)}" eob
+
+l_0xc6916f:
+    "@SO... WHAT?{wait}{set(flag 3)}" eob
+
+l_0xc6917b:
+    "@HUH?{wait}{set(flag 4)}" eob
+
+l_0xc69185:
+    "@PARDON?{wait}{set(flag 5)}" eob
+
+l_0xc69191:
+    "@Geez...{wait}{set(flag 6)}" eob
+
+l_0xc6919d:
+    "@Mmm?{wait}{set(flag 7)}" eob
+
+l_0xc691a7:
+    "@YOU'RE annoying!{wait}{set(flag 8)}" eob
+
+l_0xc691b5:
+    "@Dang ME!{wait}{set(flag 9)}" eob
+
+l_0xc691c2:
+    "@Yeah, yeah!{wait}{set(flag 737)}{unset(flag 2)}{unset(flag 3)}{unset(flag 4)}{unset(flag 5)}{unset(flag 6)}{unset(flag 7)}{unset(flag 8)}{unset(flag 9)}" eob
+
+l_0xc691e9:
+    "[06 08 00 {e(l_0xc692a0)}][06 07 00 {e(l_0xc6928a)}][06 06 00 {e(l_0xc69278)}][06 05 00 {e(l_0xc69258)}][06 04 00 {e(l_0xc69243)}][06 03 00 {e(l_0xc69230)}][06 02 00 {e(l_0xc69226)}]@Ah, ha ha!{wait}{set(flag 2)}" eob
+
+l_0xc69226:
+    "@HEY, YOU!{wait}{set(flag 3)}" eob
+
+l_0xc69230:
+    "@LATER days, pal!{wait}{set(flag 4)}" eob
+
+l_0xc69243:
+    "@Ah!  Hah Hahhhh...{wait}{set(flag 5)}" eob
+
+l_0xc69258:
+    "@IT'S SO{pause(5)}o{pause(5)}o hot TODAY." next
+    "@IT ROCKS!{wait}{set(flag 6)}" eob
+
+l_0xc69278:
+    "@IS IT cold TODAY?{wait}{set(flag 7)}" eob
+
+l_0xc6928a:
+    "@OH ho ho!" next
+    "@SEE YA!{wait}{set(flag 8)}" eob
+
+l_0xc692a0:
+    "@HERE, GET YOURSELF A juice OR SOMETHING..." next
+    "@*Ka-ching*" next
+    "[1D 08 32 00]{sound(116)}{open_wallet}{pause(60)}[19 10 01]{rtoarg}@([1C 02 01] GOT 50 dollars.){wait}{set(flag 738)}" eob goto(l_0xc692ea)
+
+l_0xc692ea:
+    "@GOOD LUCK, ok?" end
+
+l_0xc692f7:
+    "{music(115)}{pause(60)}{wait}[1F 01 00]{sound(11)}{window_open(1)}@SORRY TO bother YOU, BIG bro..." next
+    "@THIS IS Escargo Express." next
+    "@I HAD A phone call FROM A FRIEND OF yours recently." next
+    "[06 B3 02 {e(l_0xc69394)}]@She asked ME TO HOLD onto THE Pencil Eraser machine." next
+    "@DO YOU KNOW ANYTHING ABOUT THIS?" next
+    "{set(flag 692)}" goto(l_0xc693be)
+
+l_0xc69394:
+    "@He asked ME TO HOLD onto THE [1C 05 AF] FOR YOU." next
+    "@DO YOU KNOW ANYTHING ABOUT THIS?" next
+    "{set(flag 693)}" goto(l_0xc693be)
+
+l_0xc693be:
+    "@WELL, SINCE YOU KNOW ABOUT THE ITEM, BE HOLD onto IT FOR YOU." next
+    "@IF YOU NEED IT, BE deliver IT TO YOU anytime YOU WANT." next
+    "@OH yeah, BIG bro..." next
+    "@I'M GLAD THAT I COULD HELP OUT YOU AND YOUR FRIENDS." next
+    "@*Click*{wait}{window_closeall}{sound(11)}{music_resume}{unset(flag 690)}{unset(flag 691)}" eob
+
+l_0xc6943a:
+    "{window_open(1)}@Escargo Express!" next
+    "@<WE treat YOUR package LIKE IT WAS OUR only child>..." next
+    "@I'M HERE WITH YOUR Pencil Eraser." next
+    "[1D 03 FF][1B 02 {e(l_0xc694b9)}][1D 0E 00 B8]{sound(118)}@HERE YOU ARE." next
+    "@THANK YOU VERY MUCH!{wait}{unset(flag 694)}{unset(flag 692)}{window_closeall}" call(data_33.l_0xc7dde8) call(data_33.l_0xc7de72) eob
+
+l_0xc694b9:
+    "@YOU'VE REALLLY GOT TOO MUCH STUFF ALREADY." next
+    "@I hope I CAN deliver THIS TO YOU soon![03]{window_closeall}{unset(flag 694)}" call(data_33.l_0xc7dde8) call(data_33.l_0xc7de72) eob
+
+l_0xc694f4:
+    "{window_open(1)}@Escargo Express." next
+    "@<WE treat YOUR package LIKE IT WAS OUR only child>..." next
+    "@I'M HERE TO deliver" linebreak
+    "  THE [1C 05 AF]." next
+    "[1D 03 FF][1B 02 {e(l_0xc69571)}][1D 0E 00 AF]{sound(118)}@HERE YOU ARE." next
+    "@THANK YOU VERY MUCH!{wait}{window_closeall}{unset(flag 695)}{unset(flag 693)}" call(data_33.l_0xc7dde8) call(data_33.l_0xc7de72) eob
+
+l_0xc69571:
+    "@YOU'VE REALLLY GOT TOO MUCH STUFF ALREADY." next
+    "@I hope I CAN deliver THIS TO YOU soon![03]{window_closeall}{unset(flag 695)}" call(data_33.l_0xc7dde8) call(data_33.l_0xc7de72) eob
+
+l_0xc695ac:
+    "{unset(flag 694)}{unset(flag 754)}" eob
+
+l_0xc695b3:
+    "{unset(flag 695)}{unset(flag 754)}" eob
+
+l_0xc695ba:
+    "[19 10 01]{rtoarg}{result_is(1)}[1B 02 {e(data_50.l_0xc9992f)}][1D 0D 01 06 02][1B 02 {e(data_50.l_0xc9992f)}]" call(data_32.l_0xc7ce73) eob goto(l_0xc695d8)
+
+l_0xc695d8:
+    "@Yum yum... mmm... I'M eating A skip sandwich." next
+    "@IT MAKES YOU WANT TO start skipping!" next
+    "@I saw IT ON A TV ad, AND I JUST HAD TO TRY ONE." next
+    "@BE bet I CAN REALLLY move AFTER eating THIS..." end
+
+l_0xc69651:
+    "@IT seems LIKE every bakery HAS BEEN making lucky sandwiches THESE days." next
+    "@They'RE KIND OF LIKE fortune cookies, except YOU CAN win STUFF." next
+    "@OH yeah, AND IT'S A sandwich." next
+    "@OKAY, SO MAYbe IT'S NOT LIKE A fortune cookie." next
+    "@ANYWAY, THE best THING THAT CAN happen IS <RECOVER PP.>" next
+    "@I JUST wish I knew WHAT <PP> WAS..." end
+
+l_0xc6971e:
+    "@DON'T YOU THINK YOU GET MORE FOOD value OUT OF 14 bucks WORTH OF burgers" next
+    "@than 8 bucks WORTH OF french fries?" next
+    "@YOU'LL FEEL BETTER AND MORE energetic IF YOU EAT BETTER foods." next
+    "@YOU KNOW--YOU'LL RECOVER MORE health IF YOU EAT MORE EXPENSIVE FOOD." end
+
+l_0xc697ba:
+    "@THE information ON THE BACK OF THE <refreshing herb> reads AS follows:" next
+    "@IF YOU CATCH A cold, IF YOU'RE ill, OR IF YOU CAN'T SEEM TO heal," next
+    "@IF YOU'RE poisoned, IF YOU'RE depressed, A refreshing herb IS THE REAL deal." next
+    "@I KNOW, IT seems PRETTY iffy, BUT YOU SHOULD GIVE IT A TRY!" end
+
+l_0xc69861:
+    "{font_saturn}@SO BOING!" linebreak
+    "  YOU HAVE" linebreak
+    "  380 dollars," next
+    "@WE trade" linebreak
+    "  [52]Secret" linebreak
+    "  herb.[52]" next
+    "@SO BOING!" next
+    "@YOU HAVE" linebreak
+    "  1780 dollars," next
+    "@WE trade" linebreak
+    "  [52][1C 05 82].[52]{wait}{font_normal}" eob
+
+l_0xc698ca:
+    "@THAT teddy BEAR they SELL over THERE...I heard IT HELPS IN battle." next
+    "@I DON'T KNOW WHAT they'RE talking ABOUT." next
+    "@IT LOOKS LIKE A plain ol' teddy BEAR TO ME..." end
+
+l_0xc69928:
+    "[06 49 00 {e(l_0xc69ac6)}]@Woof! Woof!" next
+    "@(I'M Ruffini THE dog." next
+    "@I'M BEING possessed BY THE spirit OF THE GAME designer... (RUFF!)" next
+    "@DO YOU SEE THE window SHOWING HP AND PP AT THE bottom OF THE screen?" next
+    "@WHEN YOU GO TO A STORE THAT HAS equippable ITEMS," next
+    "@THIS window WILL EITHER FLASH, LOOK normal OR become black." next
+    "@IF YOU ARE allowed TO EQUIP AN ITEM, AND IT IS stronger than YOUR current ITEM," next
+    "@THE window WILL FLASH." next
+    "@IF THE ITEM'S power IS equal TO, OR less than YOUR current EQUIPPED ITEM," next
+    "@THE window LOOKS normal." next
+    "@IF YOU CAN'T EQUIP AN ITEM, THE window IS black." next
+    "@*Ruff*  I thought YOU'D LIKE TO KNOW." next
+    "@NOW IT'S TIME TO become A regular dog AGAIN...)" end
+
+l_0xc69ac6:
+    "@Woof! Woof!" next
+    "@I'M Ruffini THE dog." next
+    "@HERE comes THE spirit OF THE GAME designer AGAIN..." next
+    "@Ruff!" next
+    "@(YOU'RE finally almost TO THE end OF THE GAME." next
+    "@IF YOU WANT TO TELL ME YOUR coments ON THIS GAME," next
+    "@YOU MAY write TO ME using Nintendo'S address ON THE box." next
+    "@Send YOUR comments attention EarthBound, Ruffini THE dog." next
+    "@NOW, GET ready FOR THE ending!" next
+    "@IT'S ALL THAT'S left... enjoy IT!" next
+    "@Bow woow wow!" next
+    "@WELL, I told YOU SOME strange info AGAIN..." next
+    "@BE GO BACK TO BEING A normal dog NOW...)" next
+    "@Woof!" end
+
+l_0xc69c03:
+    "@I'M cramming FOR THE BIG test tomorrow." next
+    "@IT'S ABOUT games." next
+    "@<Hotel Rule> ...IF YOU stay AT A hotel, YOU'LL wake UP WITH FULL HP AND PP." next
+    "@<Life Recovery Rule>" next
+    "@...recovering YOUR life WILL GIVE YOU FULL HP, BUT zero PP." next
+    "@...Hmmm... I bet THIS STUFF WILL BE ON THE test..." end
+
+l_0xc69cb5:
+    "@I recently read A book titled <OUR Convenient Society.>" next
+    "@IT SAID THAT OUR modern society demands" next
+    "@THAT THERE ALWAYS BE AN ATM IN hotels AND drugstores." next
+    "@JUST KNOWING THAT IS convenient!" next
+    "@I'M GLAD I read THE book..." next
+    "@I CAN'T believe I didn'T KNOW THIS STUFF." next
+    "@BE check whether OR NOT WE HAVE AN ATM IN OUR drugstore..." end
+
+l_0xc69d8e:
+    "@I read THE book called <OUR Society IS Convenient.>" next
+    "@IT SAID THAT THESE days, THERE ARE ALWAYS telephones IN hotels AND drugstores." next
+    "@I ALSO learned THAT TO USE A green PAY phone costs A dollar," next
+    "@WHILE THE black phones ARE free." next
+    "@IF YOU weren'T aware OF THIS," next
+    "@ALL YOUR MONEY COULD GET EATEN UP BY YOUR phone calls." next
+    "@I'M GLAD I read THAT book..." end
+
+l_0xc69e74:
+    "@I CAN'T believe I saw IT WITH MY own eyes." next
+    "@I WAS staring OUT THE window AND THERE IT WAS, JUST fluttering THERE..." next
+    "@I'D only seen IT IN THE encyclopedia before." next
+    "@WHAT WAS IT?" next
+    "@A Magic butterfly!" next
+    "@IF YOU GET close TO A Magic butterfly, ALL YOUR cares fly away," next
+    "@JUST LIKE A fluttering butterfly." next
+    "@Yep, yep!" next
+    "@THAT'S THE effect OF THE legendary Magic butterfly." next
+    "@I love talking ABOUT IT!" next
+    "@Ooops!" next
+    "@SORRY ABOUT THE outburst..." next
+    "@I GOT carried away WITH ALL THE TALK ABOUT lovely butterflies..." end
+
+l_0xc69fa9:
+    "@(I AM NOT YOUR enemy." next
+    "@I AM SIMPLY YOUR average RUN-OF-THE-mill mole." next
+    "@WOULD YOU LIKE SOME hints ON fighting enemies?)" linebreak
+    "[19 02]Yes[02][19 02]NO[02][1C 07 02][11]{clearline}[09 02 {e(l_0xc6a048)} {e(l_0xc6a012)}]" goto(l_0xc6a012)
+
+l_0xc6a012:
+    "@(Ah, I SEE..." next
+    "@YOU'VE ALREADY GOT A GOOD grasp OF HOW TO fight effectively.)" end
+
+l_0xc6a048:
+    "@(Listen carefully." next
+    "@MY hint involves WHICH WAY YOU ARE facing WHEN A battle WITH AN enemy occurs." next
+    "@IF YOU allow enemies TO approach YOU FROM YOUR BACK OR side," next
+    "@they MAY GET A SURPRISE opening ATTACK." next
+    "@WHEN they approach YOU THIS WAY, YOUR TV screen, NO... NO..." next
+    "@I mean THE WORLD IN front OF YOU WILL sHOW A red swirl FOR A SECOND." next
+    "@ON THE OTHER hand, IF YOU approach AN enemy FROM THE BACK OR side," next
+    "@YOU MAY GET A SURPRISE opening ATTACK." next
+    "@IN THAT case, YOUR TV...  Oops AGAIN!" next
+    "@...THE WORLD IN front OF YOU sHOWs A green swirl." next
+    "@THE POINT IS, TRY TO fight SO THAT YOU ALWAYS HAVE THE advantage.)" end
+
+l_0xc6a1bc:
+    "@(I AM NOT YOUR enemy." next
+    "@I AM JUST A plain ol' mole." next
+    "@YOU ARE certainly stronger than YOU WERE WHILE wandering AROUND ONETT." next
+    "@HAVE YOU EVER suddenly gotten THE <YOU Won> message" next
+    "@WHEN YOU met A weak enemy?" next
+    "@THAT'S SURE-FIRE proof THAT YOU'VE become stronger." next
+    "@YOU DON'T WANT TO waste YOUR TIME fighting wimpy enemies, DO YOU?)" end
+
+l_0xc6a286:
+    "@HELLO... AND YOU ARE...?" next
+    "@SAY, HAVE YOU EVER suffered FROM SOME type OF sickness OR condition" next
+    "@THAT YOU couldn'T GET cured AT A hospital?" next
+    "@FOR example, BEING <Diamondized,>" next
+    "@where YOUR head gets AS hard AS A diamond..." next
+    "@OR... <Mushroomized,> where YOU HAVE A mushroom ON YOUR head..." next
+    "@IF YOU'RE EVER stuck WITH THESE types OF embarrassing conditions," next
+    "@WE OF THE magic healing shrine ARE HERE TO ease YOUR pain." next
+    "@WE'RE ready AND waiting..." next
+    "@IN THE lobby OF hospitals ALL over THE WORLD." next
+    "@THE person next TO ME IS THE GREAT teacher OF magic healing." end
+
+l_0xc6a3de:
+    "@I wish I COULD RECOVER MY PP JUST BY drinking WATER..." next
+    "@EVEN THOUGH I HAVE NEVER seen him before, I heard THAT THE prince CAN DO THAT." next
+    "@I GUESS I NEED MORE training..." next
+    "@BY THE WAY, JUST WHAT IS PP ANYWAY?..." end
+
+l_0xc6a458:
+    "@I came TO BUY condiments..." next
+    "@I wonder WHAT WOULD BE GOOD..." next
+    "@THE RIGHT condiment MAKES A DISH taste BETTER," next
+    "@WHILE THE wrong ONE MAKES IT taste worse." next
+    "@IF THE condiment matches THE FOOD," next
+    "@YOU WILL GET MORE power than IF YOU ate THE FOOD ITEM plain." end
+
+l_0xc6a4f2:
+    "@I live rent-free IN THE mouse'S house." next
+    "@THE mice ARE known AS <Exit mice.>" next
+    "@They ARE VERY KIND, AND boy ARE they fast!" next
+    "@I REALLLY love THESE GUYS!" end
+
+l_0xc6a551:
+    "@I ALWAYS FEEL MUCH BETTER AFTER hearing MY mom'S voice over THE phone." next
+    "@I WAS REALLLY homesick recently, AND MY mom cheered ME RIGHT UP." next
+    "@YOU SHOULD call YOUR mom sometime." next
+    "@Believe ME, THOSE melancholy FEELINGS WILL BE gone before YOU KNOW IT." end
+
+l_0xc6a5e0:
+    "@I HAVE A lot OF old, BROKEN JUNK, BUT I HATE TO throw ANYTHING away." next
+    "@IF YOU HAVE A FRIEND WHO IS knowledgeable ABOUT mechanics," next
+    "@THAT person MIGHT BE ABLE TO fix SOMETHING FOR YOU overnight..." next
+    "@MAN, A FRIEND LIKE THAT WOULD BE SO handy..." end
+
+l_0xc6a666:
+    "{window_open(1)}@WHEN YOU BUY AN ITEM THAT SHOULD BE EQUIPPED," next
+    "@DO YOU bother TO actually EQUIP IT?" next
+    "@Heh EH, I GAVE A hint TO MY own enemy..." next
+    "@I'M such A rockin' DUDE!" next
+    "@I obviously HAVE total confidence IN MY own abilities." next
+    "@SO... ARE YOU ready TO GET IT ON, Spanky?[03]{window_closeall}" call(data_21.l_0xc683df) "[1B 03 {e(data_21.l_0xc683de)}][1F 1E 07 00 06]{set(flag 697)}{window_closeall}" eob
+
+l_0xc6a725:
+    "[1F 15 B0 01 22 00 01][1F 61]{window_open(1)}" newline
+    "@THE Magic butterfly made " call(data_33.l_0xc7e6d7) " relax.{wait}{window_closeall}[1F F2 B0 01 21 00]" eob
+
+l_0xc6a755:
+    "@<Hotel ONETT>" next
+    "@35 dollars per night FOR A single room." end
+

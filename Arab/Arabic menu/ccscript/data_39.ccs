@@ -1,0 +1,433 @@
+/*
+ * EarthBound Text Dump
+ * TIME: 18:05:00 - 09/08/2026
+ * Generated using CCScriptWriter.
+ */
+
+command e(label) "{long label}"
+
+// Text Data
+l_0xc86ab3:
+    "@THIS IS NOT A hotel." linebreak
+    "  Staying FOR THE night IS NOT permitted." end
+
+l_0xc86ad7:
+    "@(AREN'T YOU stuck?{pause(20)}  IF YOU WANT A hint, COME AND GET IT!" next
+    "@Eagleland Hint Union)" end
+
+l_0xc86b10:
+    "@(<Tombstone Blow-OUT Sale>" linebreak
+    "  WE HAVE A SPECIAL discount" next
+    "@FOR THOSE WHO HAVE passed ON IN THIS hospital." next
+    "@WHAT WOULD YOU LIKE written ON YOUR tombstone?" next
+    "@ONETT Hospital Surgery TEAM)" end
+
+l_0xc86b8f:
+    "@(<Members needed>" linebreak
+    "  Popular Music Club." next
+    "@THOSE WHO HAVE A guitar, bass OR drums, apply NOW." next
+    "@Caracas Cathedral," linebreak
+    "  Napalm wound," linebreak
+    "  Minky Cadillac," next
+    "@Sun Bunnies," linebreak
+    "  THE Creeps," next
+    "@RUN AROUND TownKinky Kids," linebreak
+    "  Bjork," next
+    "@Takashi Hosokawa" linebreak
+    "  OR Horenso." next
+    "@WE WELCOME ANYONE WHO likes TO listen TO THESE bands." next
+    "@Only serious, mature fans NEED apply." next
+    "@PLEASE contact Lou." end
+
+l_0xc86cb4:
+    "@(Relax, TAKE IT easy!" linebreak
+    "  IT'S ALL IN YOUR head..." next
+    "@A healthy MIND IS A healthy BODY.)" end
+
+l_0xc86cf4:
+    "@(THERE IS A WELL-known theory THAT IF YOU ARE bitten BY zombies," next
+    "@bite BACK AND YOU CAN RECOVER." next
+    "@OF COURSE, THERE IS NO scientific evidence TO support THIS theory.)" end
+
+l_0xc86d59:
+    "@(TO RECOVER OR NOT depends ON LUCK." next
+    "@Believe IN YOUR LUCK.  Believe YOUR doctor ALSO." next
+    "@THE Doctor believes IN HIS LUCK.)" end
+
+l_0xc86da8:
+    "@(Dinosaur bones believed TO BE FROM southern SCARABA." next
+    "@DON'T ASK FOR ANY details." linebreak
+    "  OUR research IS continuing.)" end
+
+l_0xc86dfb:
+    "[06 4B 00 {e(l_0xc86e2f)}][06 91 00 {e(l_0xc86e14)}]@NO problem HERE." end
+
+l_0xc86e14:
+    call(data_22.l_0xc69082) "[19 10 01]{swap}@?{pause(30)}?{pause(30)}?{wait}{wait}[1F 21 99][19 26 00]" eob goto(l_0xc86e2f)
+
+l_0xc86e2f:
+    "@NO problem HERE.{wait}[19 26 05]" eob goto(l_0xc86e3d)
+
+l_0xc86e3d:
+    "{counter(4)}" call(data_33.l_0xc7dc7f) "[1B 03 {e(l_0xc8709d)}][06 49 00 {e(l_0xc870a4)}][06 11 00 {e(l_0xc8709d)}]" goto(l_0xc86e58)
+
+l_0xc86e58:
+    "@([1C 01 4A] read THE Hieroglyphs!)" next
+    "@<TO fight against THE invaders, WE built THIS pyramid fortress." next
+    "@HOWEVER, OUR efforts WERE futile, AND WE lost." next
+    "@Nonetheless, OUR pyramid WAS protected BY THE gods OF SCARABA." next
+    "@THE invaders WILL BE reborn every millennium AND WILL ATTACK AGAIN." next
+    "@EVEN NOW, THE invaders hide beyond space AND TIME AND build THEIR evil stronghold." next
+    "@A PLACE OUT OF TIME IS beyond THE Dark, AND IS EVEN farther beyond THE Lost Underworld." next
+    "@THE Deep Darkness IS shrouded, IT IS without LIGHT." next
+    "@Only ONE WITH THE [1C 05 AF] CAN pierce THE dark." next
+    "@THE Sphinx NOW watches over EVERYTHING," next
+    "@waiting FOR THE coming OF A truly brave hero." next
+    "@   #" linebreak
+    "  4   3" linebreak
+    "   2 5" next
+    "@Dance IN front OF THE Sphinx!>[06 94 00 {e(l_0xc87099)}][03]{window_closeall}{pause(120)}[1F 1C 04 04]{pause(10)}[19 22 01 01 04 00][1F 13 01 00][19 22 02 01 04 00][1F 13 02 00][19 22 03 01 04 00][1F 13 03 00]{pause(50)}[1F 1D 04]{pause(30)}{window_open(1)}[19 10 01]{rtoarg}@[1C 02 00]!  LET'S GO TO SCARABA.{pause(15)}  THE pyramid IS THE key!{wait}{set(flag 148)}[1F 66 01 31 6F AC C8 00]" eob goto(l_0xc87099)
+
+l_0xc87099:
+    end
+
+l_0xc8709b:
+    end
+
+l_0xc8709d:
+    "[06 14 01 {e(l_0xc86e58)}]" goto(l_0xc870a4)
+
+l_0xc870a4:
+    "@(THIS SET OF hieroglyphs IS believed TO HAVE BEEN made AROUND 4000 B.C." next
+    "@NO ONE HAS EVER understood THE contents" next
+    "@because IT'S written IN AN unusual style WITH unusual characters." next
+    "@WON'T YOU COME closer AND TRY TO solve THE puzzle OF THE ancient stone tablets?)" end
+
+l_0xc87155:
+    "@(Ram Raisin THE fifth'S training pot.)" end
+
+l_0xc87176:
+    "@(Ram Raisin THE fourth'S casket.)" end
+
+l_0xc87194:
+    "@(Ram Raisin THE THIRD'S casket.)" end
+
+l_0xc871b2:
+    "@(Toten Karmen'S lunch box.)" end
+
+l_0xc871cd:
+    "@(Toten Karmen'S pencil box.)" end
+
+l_0xc871e9:
+    "@(Toten Karmen'S casket.)" end
+
+l_0xc87202:
+    "[06 5C 01 {e(data_50.l_0xc9992f)}][06 56 01 {e(l_0xc87280)}][06 94 00 {e(l_0xc87220)}]{window_open(1)}@.....{wait}{window_closeall}" eob
+
+l_0xc87220:
+    "{window_open(1)}@ARE YOU A thief, A warrior, OR ONE WHO HAS COME TO SEE MY majesty?" next
+    "@YOU MUST DECIDE WHAT YOU REALLLY ARE.  THEREfore, WHAT WILL YOU DO?{wait}{window_closeall}{set(flag 7)}{set(flag 152)}" eob
+
+l_0xc87280:
+    "{window_open(1)}@Warriors, enter NOW.{pause(20)}" linebreak
+    "  Search FOR THE [1C 05 AF].[03]{window_closeall}" eob
+
+l_0xc872a6:
+    "@BROKEN DOWN, old submarine.  THE yellow color IS purely coincidental." next
+    "@                      ...Brick Road" end
+
+l_0xc872e6:
+    "@Rusty Bicycle." linebreak
+    "  Rust IS THE perfect brake." next
+    "@                      ...Brick Road" end
+
+l_0xc87313:
+    "@Taxi WITH NO engine." linebreak
+    "  BEAUTIFUL, EVEN THOUGH THE THING doesn'T RUN." next
+    "@                      ...Brick Road" end
+
+l_0xc8734b:
+    "@Old Vehicle Collection." linebreak
+    "  THIS IS MY secret hobby." next
+    "@                      ...Brick Road" end
+
+l_0xc8737f:
+    "@I built A bulletin board without A message." next
+    "@                      ...Brick Road" end
+
+l_0xc873ab:
+    "@THE grass IS ALWAYS greener ON THE OTHER rope...  I wonder WHY THAT IS..." next
+    "@                      ...Brick Road" end
+
+l_0xc873dd:
+    "@I PUT OUT A bulletin board, BUT IT'S probably unnecessary." next
+    "@                      ...Brick Road" end
+
+l_0xc87411:
+    "@THERE IS A useful ITEM AT THE dead-end AFTER YOU MAKE QUITE A long walk." next
+    "@                      ...Brick Road" end
+
+l_0xc87444:
+    "@WHILE YOU explore THE dungeon, WHY DON'T YOU MAKE A pit stop?" next
+    "@                      ...Brick Road" end
+
+l_0xc87474:
+    "@DON'T BE A slacker...  IF YOU WORK hard, YOU'LL GET GOOD STUFF." next
+    "@                      ...Brick Road" end
+
+l_0xc874a2:
+    "@I couldn'T agree MORE WITH THE opinion ON THE left bill board." next
+    "@                      ...Brick Road" end
+
+l_0xc874d4:
+    "@I SET UP A telephone line IN THE dungeon.  I wonder IF THAT'S controversial." next
+    "@                      ...Brick Road" end
+
+l_0xc87511:
+    "@YOU HAVE A long WAY TO GO.  Getting SOME rest AND relaxation MAY save YOU." next
+    "@                      ...Brick Road" end
+
+l_0xc87546:
+    "@ONCE A dungeon IS built, monsters ALWAYS start moving IN." next
+    "@                      ...Brick Road" end
+
+l_0xc8757d:
+    "@PLACE AN ITEM AT THE dead end.  YOU ARE free TO TAKE IT whenever YOU WANT." next
+    "@                      ...Brick Road" end
+
+l_0xc875b0:
+    "@ITEMS THAT ARE easy TO GET TO ARE usually disappointing." next
+    "@                      ...Brick Road" end
+
+l_0xc875db:
+    "@IT IS A dungeon owner'S obligation TO hire A doctor AND A nurse." next
+    "@                      ...Brick Road" end
+
+l_0xc87617:
+    "@KEEP THIS board IN MIND." next
+    "@                      ...Brick Road" end
+
+l_0xc87632:
+    "@MY statistics sHOW ABOUT 70% OF THE people GO TO THE RIGHT first." next
+    "@                      ...Brick Road" end
+
+l_0xc87664:
+    "@YOUR first goal IS TO reach THE four ropes." next
+    "@                      ...Brick Road" end
+
+l_0xc8768c:
+    "@EVEN THOUGH YOU CAN'T GET UP THERE NOW, YOU MIGHT BE ABLE TO LATER." next
+    "@                      ...Brick Road" end
+
+l_0xc876b6:
+    "@WELCOME." linebreak
+    "  YOU ARE inside OF MY BODY." next
+    "@                      ...Brick Road" end
+
+l_0xc876d6:
+    "@IF YOU WORK hard, YOU DON'T HAVE TIME TO GET burned." next
+    "@                      ...Brick Road" end
+
+l_0xc876f9:
+    "@Learn FROM YOUR mistakes." next
+    "@Follow THIS, AND YOU'RE bound TO BE successful IN EarthBound." next
+    "@                      ...Brick Road" end
+
+l_0xc8773b:
+    "@YOU HAVE A STRONG-LOOKING BODY.  WOULDN'T YOU LIKE TO BE A dungeon worker?" next
+    "@                      ...Brick Road" end
+
+l_0xc8776e:
+    "@THERE ARE lots OF monsters UP THERE, BUT DON'T stress OUT." next
+    "@                      ...Brick Road" end
+
+l_0xc87798:
+    "@Dungeon exploration IS TOUGH, BUT IT'S ALSO fun." next
+    "@                      ...Brick Road" end
+
+l_0xc877c4:
+    "@THAT'S A hole DOWN below.  YOU DON'T HAVE TO worry ABOUT THIS FOR NOW." next
+    "@                      ...Brick Road" end
+
+l_0xc877f1:
+    "@THIS IS THE SECOND floor OF MY BODY." next
+    "@                      ...Brick Road" end
+
+l_0xc87811:
+    "@WHAT'S A dungeon?  THAT IS MY eternal question." next
+    "@                      ...Brick Road" end
+
+l_0xc8783f:
+    "@THERE IS AN ITEM AT THE dead end," next
+    "@BUT I HAVE BEEN known TO BE wrong occasionally.  SORRY." next
+    "@                      ...Brick Road" end
+
+l_0xc87881:
+    "@IT SMELLS LIKE flowers HERE.  IF YOU CAN'T smell IT, YOUR nose MUST BE stuffy." next
+    "@                      ...Brick Road" end
+
+l_0xc878b9:
+    "@THIS music IS ONE OF MY greatest accomplishments." next
+    "@                      ...Brick Road" end
+
+l_0xc878e2:
+    "@Inside THE dungeon, FLASH photography IS prohibited." next
+    "@                      ...Brick Road" end
+
+l_0xc8791a:
+    "@YOU ARE standing RIGHT AROUND MY belly button." next
+    "@                      ...Brick Road" end
+
+l_0xc87941:
+    "@THIS IS THE THIRD floor OF MY BODY." next
+    "@                      ...Brick Road" end
+
+l_0xc87961:
+    "@<Mad Duck>" linebreak
+    "  They CAN BE A NICE pet IF they stay far away." next
+    "@                      ...Brick Road" end
+
+l_0xc87995:
+    "@<Gruff Goat>" linebreak
+    "  They ARE A REALLLY gruff KIND OF goat." next
+    "@                      ...Brick Road" end
+
+l_0xc879c5:
+    "@<GOOD job, YOU finally made IT!>" next
+    "@THERE IS A board upstairs THAT says THAT." next
+    "@                      ...Brick Road" end
+
+l_0xc879fe:
+    "@WHY DON'T YOU TAKE A NICE, LITTLE rest HERE?" next
+    "@                      ...Brick Road" end
+
+l_0xc87a1d:
+    "@<Slimy LITTLE Pile>" linebreak
+    "  He HAS A BAD habit OF burping." next
+    "@                      ...Brick Road" end
+
+l_0xc87a50:
+    "@GOOD job," linebreak
+    "  YOU finally made IT." next
+    "@                      ...Brick Road" end
+
+l_0xc87a6f:
+    "@<Return Hole>" linebreak
+    "  Jump IN WITH ALL YOUR courage." next
+    "@                      ...Brick Road" end
+
+l_0xc87a9a:
+    "@WELCOME TO MY modest dungeon!" next
+    "@                      ...Brick Road" end
+
+l_0xc87aba:
+    "@WATCH FOR falling materials!" next
+    "@                      ...Brick Road" linebreak
+    "{wait}{window_closeall}[06 C1 02 {e(data_50.l_0xc9992f)}]{pause(60)}" call(data_21.l_0xc68851) eob
+
+l_0xc87aeb:
+    "@WAY TO GO." linebreak
+    "  PLEASE COME BACK AGAIN." next
+    "@                      ...Brick Road" end
+
+l_0xc87b0b:
+    "@(<Safety First>" linebreak
+    "  DON'T GET injured!  Burp!)" end
+
+l_0xc87b33:
+    "@(ITEM SHOP HERE.)" end
+
+l_0xc87b40:
+    "@(Hot Springs.  GOOD ALL over)" end
+
+l_0xc87b56:
+    "@(Hotel HERE.)" end
+
+l_0xc87b60:
+    "@(Weird JUNK.)" end
+
+l_0xc87b70:
+    "@(WELCOME TO BEAUTIFUL ONETT, THE wild flower OF Eagleland.)" end
+
+l_0xc87b9e:
+    "@(Clean, quiet AND BEAUTIFUL ONETT-- RUN BY MAYor Pirkle...)" end
+
+l_0xc87bcf:
+    "@(IF YOU HAVE ANY trouble, consult YOUR KIND-hearted MAYor!)" end
+
+l_0xc87bf5:
+    "@(GOOD AND STRONG, THE kids OF ONETT..." linebreak
+    "  B.H. Pirkle)" end
+
+l_0xc87c1d:
+    "@(THE people OF ONETT ARE proud OF B.H. Pirkle!" next
+    "@THE MAYor IS proud OF THE people OF ONETT.)" end
+
+l_0xc87c57:
+    "@(HELP Wanted - Policemen TO close roads." linebreak
+    "  ONETT Police Dept.)" end
+
+l_0xc87c8c:
+    "@(Twoson IS different FROM ONETT.  WE HAVE Burglin Park.)" end
+
+l_0xc87cb8:
+    "@(Tonight, THE boogie IS BACK!" linebreak
+    "  IT'S THE Runaway FIVE'S night!)" end
+
+l_0xc87cd9:
+    "@(DO YOU PLAY SOME SPORTS?  ...IF YOU DO, THAT'S FINE BY US." next
+    "@<Twoson Athletic Committee>`)" end
+
+l_0xc87d1f:
+    "@(I WON'T SAY ANYTHING TO YOU adults," next
+    "@BUT I WOULD stress TO YOU young kids, DON'T PLAY FOR MORE than two hours." next
+    "@ANYTHING excessive IS NO GOOD." next
+    "@Parents Opposing Obsession Plan)" end
+
+l_0xc87d94:
+    "@THERE'S graffiti HERE." next
+    "@(...JUST PLAY IT!)" end
+
+l_0xc87db4:
+    "@THERE'S graffiti HERE." next
+    "@(Software Development House where YOU CAN SEE Mt. Fuji - HAL Laboratory)" end
+
+l_0xc87dff:
+    "[06 59 00 {e(data_32.l_0xc7c59e)}][06 7E 00 {e(l_0xc87e13)}]" call(data_32.l_0xc7c59e) eob
+
+l_0xc87e13:
+    "@(THERE ARE books OTHER than <Overcoming shyness.>`)" end
+
+l_0xc87e37:
+    "[06 59 00 {e(data_32.l_0xc7c59e)}][06 7E 00 {e(l_0xc87e4c)}]" call(data_32.l_0xc7c59e) end
+
+l_0xc87e4c:
+    "@(YOU found THE book" linebreak
+    "  <Overcoming Shyness>!)" next
+    "[1D 03 FF][1B 02 {e(l_0xc87e8e)}][1D 0E 00 A4][1B 05]" call(data_33.l_0xc7dcb6) "{wait}{set(flag 89)}{unset(flag 766)}{unset(flag 51)}" eob
+
+l_0xc87e8e:
+    "@(BUT LOOK, AT THIS glorious moment YOU HAVE NO MORE room.)" next
+    eob
+
+l_0xc87eb2:
+    "@NO problem HERE." eob
+
+l_0xc87ebc:
+    "@THIS IS A gift FROM Dr. Andonuts.  BE careful HOW YOU USE IT." next
+    "@                      ...Brick Road" end
+
+l_0xc87eee:
+    "@IF YOU check INTO THIS bench, IT'S JUST LIKE checking INTO A hotel." next
+    "@                      ...Brick Road" end
+
+l_0xc88000:
+    "{isset(flag 22)}[1B 02 {e(l_0xc8807d)}]@(THE bubble MONKEY took A PIECE OF bubble gum," next
+    "@chewed IT AND started blowing.)[03]{window_closeall}[06 52 01 {e(data_40.l_0xc8824a)}][1F EB 09 06][1F 15 31 00 FD 00 01][1F 61]{sound(14)}[1F 1F 31 00 06][1F 15 32 00 FE 00 01][1F 15 58 01 FF 00 01][1F 61][1F 1F 32 00 06][1F 1F 58 01 06][1F EC 09 01]" eob
+
+l_0xc8807d:
+    "[19 10 01]{rtoarg}@[1C 02 00] chewed A PIECE OF bubble gum,{pause(15)} BUT IT wasn'T AS satisfying AS FOOD." end goto(l_0xc880b9)
+
+l_0xc880b9:
+    "[1F 11 09][1F EB 09 06][1F 1E 61 02 06][1F 15 31 00 FC 00 01][1F 61]{sound(14)}[1F 1F 31 00 06][1F 15 32 00 FE 00 01][1F 15 58 01 FF 00 01][1F 61][1F 1F 58 01 06][1F 1F 32 00 06][1F 15 2E 00 31 00 01][1F 61][1F 1F 2E 00 06][1F EC 09 01]" eob
+

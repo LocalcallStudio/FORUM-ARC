@@ -1,0 +1,461 @@
+/*
+ * EarthBound Text Dump
+ * TIME: 18:05:00 - 09/08/2026
+ * Generated using CCScriptWriter.
+ */
+
+command e(label) "{long label}"
+
+// Text Data
+l_0xef58c7:
+    "[06 DF 00 {e(data_21.l_0xc685cb)}][19 10 01]{rtoarg}@[1C 02 00] checked THE BROKEN Phase Distorter." next
+    "@THERE WAS A [1C 05 82]." next
+    "[1D 03 FF][1B 02 {e(data_21.l_0xc685bb)}][1D 0E 00 82]" call(data_33.l_0xc7dccf) "{set(flag 223)}{wait}[02]{sound(99)}[1F 15 A9 00 6C 02 01][1F 61][1F 1F A9 00 06][1F 15 62 00 08 00 01][1F E4 62 00 07][1F E4 62 00 01][1F E4 62 00 03][1F E4 62 00 05][1F E4 62 00 07]{pause(1)}[1F E4 62 00 01]{pause(2)}[1F E4 62 00 03]{pause(3)}[1F E4 62 00 05]{pause(4)}[1F E4 62 00 07]{pause(5)}[1F E4 62 00 01]{pause(6)}[1F E4 62 00 03]{pause(7)}[1F E4 62 00 05]{pause(8)}[1F E4 62 00 07]{window_open(1)}@Greetings!{pause(20)}  SO, YOU ARE finally HERE![03]{window_closeall}" call(data_44.l_0xc915f4) "{sound(37)}{pause(90)}{window_open(1)}@EXCELLENT!{pause(20)}  YOU ARE truly EXCELLENT!" next
+    "@THERE IS only A LITTLE TIME left!{pause(15)}  BE GIVE YOU THE last power." next
+    "@I MUST GO NOW...[03]{window_closeall}[1F 71 04 03][1F 1F 62 00 06]{sound(99)}[1F 15 A9 00 6D 02 01][1F 61][1F 71 04 03]{window_open(1)}@([1C 01 4A] became conscious OF PSI Starstorm _!){sound(103)}{wait}{window_closeall}" eob
+
+l_0xef5a3e:
+    "[06 A7 01 {e(l_0xef5a81)}]@EVEN THOUGH I listened TO THE talkative Mystery Rock'S STORY," next
+    "@I DON'T understand WHAT he'S talking ABOUT." end
+
+l_0xef5a81:
+    "@THE rock suddenly stopped talking." next
+    "@IN OTHER words..." next
+    "@IT'S NOT saying ANYTHING." end
+
+l_0xef5ab5:
+    "@...YOU HAVE A NICE ITEM." next
+    "@SINCE I came TO THE Lost Underworld, I HAVEN'T seen OR smelled [1C 05 D3]." end
+
+l_0xef5aed:
+    "[06 A7 01 {e(l_0xef5bc8)}][06 68 02 {e(l_0xef5b97)}]@WHAT ARE YOU DOING IN THE dinosaur'S cage?" next
+    "@BE open THE door FOR YOU, AND YOU GET OUT OF THE cage quick." next
+    "@THAT'S AN order FROM THE boss.{pause(15)}  ...BY THE WAY,{pause(15)} THANKS FOR THE [1C 05 D3]." next
+    "[19 10 01]{rtoarg}@([1C 02 00]'S [1C 05 D3] WAS taken.)" next
+    "@(THAT NASTY smell left YOU AT THE same TIME!){wait}{set(flag 616)}" eob goto(l_0xef5b97)
+
+l_0xef5b97:
+    "@WHY DON'T YOU SEE THE talkative mystery rock." next
+    "@THAT rock REALLLY jabbers away!!" end
+
+l_0xef5bc8:
+    "@A rock THAT doesn'T TALK IS NO fun AT ALL." end
+
+l_0xef5be6:
+    "[06 49 00 {e(l_0xef5c46)}]@WE ARE THE same Tenda AS THOSE above ground." next
+    "@...WE SEEM different?" next
+    "@Yeah,{pause(15)} YOU KNOW, THE Tenda UP THERE ARE shy AND DON'T LIKE TO TALK." end
+
+l_0xef5c46:
+    "@IT MAY BE MY imagination,{pause(15)} BUT I THINK I HEAR THE sound OF OTHER Tenda talking UP above." next
+    "@I wonder... HAVE they overcome THEIR shyness?" end
+
+l_0xef5c98:
+    "[06 49 00 {e(l_0xef5ce4)}]@Didn'T YOU THINK THAT THE Tenda UP above HAVE SOME particularly BEAUTIFUL women?" next
+    "@They'RE STILL shy, THOUGH." end
+
+l_0xef5ce4:
+    "@Tenda women UP above ground ARE PRETTY, BUT THE men SEEM KIND OF RUN DOWN." end
+
+l_0xef5d16:
+    "[06 FF 02 {e(l_0xef5df8)}]{set(flag 767)}@YOU'RE strange, BUT YOU smell GOOD.{pause(20)}  SO BE TELL YOU A secret." next
+    "@DID YOU FEEL THE earthquake A LITTLE WHILE ago?" next
+    "@...YOU KNOW, WE HAVE earthquakes ALL THE TIME HERE." next
+    "@AFTER AN earthquake, THE hot springs WILL erupt." next
+    "@THE blue springs ARE GREAT FOR recovering health." next
+    "@THE Red springs ARE perfect FOR healing PARALYSIS OR drawing OUT poison." end
+
+l_0xef5df8:
+    "@HEY! Strange fellow." next
+    "@AFTER AN earthquake, THE hot springs erupt OUT OF THE ground." next
+    "@HAVE YOU EVER noticed THAT?" next
+    "@THE blue springs ARE GREAT FOR recovering health." next
+    "@THE red springs ARE perfect FOR healing PARALYSIS OR drawing OUT poison." end
+
+l_0xef5e94:
+    "[06 49 00 {e(l_0xef5f31)}]@Tenda WHO LIKE TO TALK came TO THE Lost Underworld" next
+    "@because WE couldn'T stand THE quiet UP above." next
+    "@SO, WE established A separate tribe." next
+    "@I hope WE CAN BE friendly AGAIN SOME DAY." next
+    "@...Yeah,{pause(20)} IT WAS A lot easier TO live UP above." end
+
+l_0xef5f31:
+    "@YOU GUYS HELPed THE upper tribe AND THE lower tribe gain unity AGAIN." next
+    "@Soon, WE'LL BE ONE village AGAIN!{pause(20)}  THANK YOU." end
+
+l_0xef5f7d:
+    "@WE made A cage FOR dinosaurs AND locked them UP..." next
+    "@THAT'S WHAT MY brother tells ME." next
+    "@BUT I DON'T believe IT...{pause(20)}  He'S JUST spewing OUT OF HIS CAKE hole." end
+
+l_0xef5fdf:
+    "[06 49 00 {e(l_0xef6038)}]@A chubby, obnoxious KID FROM SOME foreign country SAID SOMETHING heartrending..." next
+    "@SO, I'M healing MY wounds IN THE hot springs." end
+
+l_0xef6038:
+    "@Hot springs rock!" end
+
+l_0xef6049:
+    call(data_19.l_0xc655b1) eob
+
+l_0xef604f:
+    "@THE bird RIGHT THERE says strange words LIKE <HELLO?> AND <click beep beep beep.>" end
+
+l_0xef6084:
+    "[06 49 00 {e(l_0xef60c5)}]@HERE, THE dinosaurs DON'T COME AND ATTACK ME.  SO, I CAN relax." next
+    "@...Except NOW I CAN'T GET OUT." end
+
+l_0xef60c5:
+    "@Without dinosaurs, THIS PLACE seems LIKE IT IS missing SOMETHING BIG." end
+
+l_0xef60f2:
+    "@Ring, ring, rrriiing!!" next
+    call(data_17.l_0xc63029) eob
+
+l_0xef610c:
+    eob
+
+l_0xef610d:
+    "@(DON'T FEED THE dinosaurs IN THE cage!" linebreak
+    "{pause(20)}  THE Boss)" end
+
+l_0xef6132:
+    "@(DON'T TALK TO THE rock IF YOU HAVE NOTHING TO SAY.{pause(20)}  THE Boss)" end
+
+l_0xef6157:
+    "@(IN case OF danger, evacuate HERE!{pause(20)}  THE Boss)" end
+
+l_0xef617b:
+    "[06 6E 01 {e(data_32.l_0xc7c588)}]{window_open(1)}@DID YOU bring SOME <Fly Honey>?" next
+    "@IT'S Master BELCH'S FAVORITE." linebreak
+    "[19 02]Yes[02] [19 02]NO[02][1C 07 02][11]{clearline}[09 02 {e(l_0xef61f3)} {e(l_0xef61cb)}]" goto(l_0xef61cb)
+
+l_0xef61cb:
+    "@THEN, WHY ARE YOU HERE?![03]{window_closeall}" call(data_21.l_0xc6853f) "[1B 03 {e(data_21.l_0xc683de)}]{pause(1)}[1F F1 B0 02 7B 02]{set(flag 366)}" eob
+
+l_0xef61f3:
+    "[1D 05 FF 69][1B 03 {e(l_0xef6247)}]@YOU didn'T bring IT?{pause(20)}  YOU SEEM KIND OF suspicious TO ME..." next
+    "@YOU CANNOT pass THROUGH HERE![03]{window_closeall}" call(data_21.l_0xc6853f) "[1B 03 {e(data_21.l_0xc683de)}]{pause(1)}[1F F1 B0 02 7B 02]{set(flag 366)}" eob
+
+l_0xef6247:
+    "@Ok, YOU MAY pass THROUGH." next
+    "@HEY, BE careful!{pause(20)}  BE SURE YOU DON'T drop IT![03]{window_closeall}" eob
+
+l_0xef6276:
+    "@Urp!" next
+    "@...IT'S hard TO MAKE THE gross sounds THAT Master BELCH DOES." next
+    "@I KNOW I CAN'T DO IT." end
+
+l_0xef62b1:
+    "@Master BELCH IS THE slimiest!" next
+    "@HOWEVER, I heard he'S ALSO serving SOME Giygas GUY.{pause(15)}  THAT I CANNOT believe." end
+
+l_0xef62f5:
+    "[06 6F 01 {e(data_32.l_0xc7c588)}]{window_open(1)}@AREN'T YOU THE Fly Honey delivery boy?{pause(15)}  WHAT'S THE password!" next
+    "@IT doesn'T mean I DON'T trust YOU.{pause(15)}  JUST SAY IT!" next
+    "@SAY IT NOW!" next
+    "@SOMEONE SO quiet IS EITHER extremely shy OR extremely dangerous..." next
+    "@WHAT A suspicious fellow![03]{window_closeall}" call(data_21.l_0xc68546) "[1B 03 {e(data_21.l_0xc683de)}]{pause(1)}[1F F1 B3 02 7B 02]{set(flag 367)}" eob
+
+l_0xef63b5:
+    "[06 70 01 {e(data_32.l_0xc7c588)}]{window_open(1)}@SO, YOU'RE THE ONES WHO destroyed THE zombies THAT I assigned TO Threed!![03]{window_closeall}" call(data_21.l_0xc6854d) "[1B 03 {e(data_21.l_0xc683de)}]{pause(1)}[1F F1 B4 02 7B 02]{set(flag 368)}" eob
+
+l_0xef6400:
+    "{font_saturn}@Tired." next
+    "@BUT SO GOOD.  DING!{wait}{font_normal}" eob
+
+l_0xef6419:
+    "{font_saturn}@Ah!  SO{pause(5)}o{pause(5)}o{pause(5)}o...  Honest!" next
+    "@Smile.  BOING!{wait}{font_normal}" eob
+
+l_0xef6446:
+    "[06 47 00 {e(data_32.l_0xc7c588)}]{music(134)}{sound(78)}@Buuurp!" next
+    "@SO YOU ARE [1C 02 01]?" next
+    "{counter(1)}" call(data_33.l_0xc7dc7f) "[1B 03 {e(l_0xef66ca)}]@...I SEE...  Gyork!{pause(15)}  Gyork!{pause(15)}  Gyork!" next
+    "@THERE'S A prophecy THAT A boy WILL destroy Master Giygas." next
+    "@Heeg!  Heeg!  Heeg!" linebreak
+    "  YOU MAKE ME laugh SO hard..." next
+    "@IF Master Giygas IS scared OF SOMEONE..." next
+    "{sound(78)}@he WOULD HAVE TO BE worse than THE greatest evil..." next
+    "@Garg!  Ga!  Garg!  Ga!  Ga!  Ga!" next
+    "@BE TAKE YOU DOWN BIG TIME, SO GET ready FOR THE worst fight OF YOUR life!" next
+    "{sound(78)}{pause(40)}" linebreak
+    goto(l_0xef6569)
+
+l_0xef6569:
+    "@Gha Gha Gha!" linebreak
+    "  GET ready TO FEEL THE pain OF true nausea!" next
+    "{sound(78)}{pause(40)}@Ghe Ghe!" linebreak
+    "  COME ON, LET'S GO![03]" call(data_21.l_0xc68554) "[1B 03 {e(data_21.l_0xc683de)}]{window_open(1)}{music(134)}@{sound(78)}{pause(40)}LOOKS LIKE IT WAS AN EVEN fight...{pause(20)}  Buurp!" next
+    "@BUT, Master Giygas HAS managed TO GET THE Mani Mani statue INTO Fourside.{pause(20)}{sound(78)}{pause(40)}" next
+    "@THE city WILL soon BE IN worse condition than living IN YOUR own puke!" next
+    "@Suffer, spanky!{pause(20)}{sound(78)}" linebreak
+    "  {pause(40)}Gha, Gha, Gha, Gha, Gha!" next
+    "@Bu{pause(5)}u{pause(5)}u{pause(5)}urp!{sound(78)}{pause(40)}" next
+    "{window_closeall}{pause(1)}[1F F1 B9 02 7B 02]{set(flag 71)}{set(flag 366)}{set(flag 367)}{set(flag 368)}{set(flag 590)}{set(flag 623)}{set(flag 629)}{set(flag 489)}{set(flag 490)}{unset(flag 125)}{unset(flag 773)}{unset(flag 761)}[19 26 04]{music_resume}" eob goto(l_0xef66ca)
+
+l_0xef66ca:
+    "@...NO?..." linebreak
+    "  Gyork, Gyork, Gyork!" next
+    "@I heard THERE'S A prophecy THAT he WOULD defeat Master Giygas..." next
+    "@Heeg Heeg Heeg" linebreak
+    "  YOU MAKE ME laugh SO hard!" next
+    "@IF Master Giygas IS scared OF SOMEONE...{sound(78)}" next
+    "@he WOULD HAVE TO BE worse than THE greatest evil..." next
+    "@BE TAKE YOU DOWN BIG TIME,{pause(15)} SO GET ready FOR THE worst fight OF YOUR life!" next
+    goto(l_0xef6569)
+
+l_0xef679a:
+    "[06 C1 00 {e(data_32.l_0xc7c588)}]{counter(1)}" call(data_33.l_0xc7dc7f) "[1B 03 {e(data_22.l_0xc690a6)}]{music(155)}@YOU finally GOT HERE." next
+    "@THIS IS THE THIRD <YOUR Sanctuary> location.{pause(20)}  BUT IT'S mine NOW." next
+    "@TAKE IT FROM ME,{pause(30)} IF YOU dare...[03]" call(data_21.l_0xc6841e) "[1B 03 {e(data_21.l_0xc683de)}][1F 1E C1 02 08]{pause(120)}{set(flag 193)}" eob
+
+l_0xef6814:
+    call(data_12.l_0xc5d36b) eob
+
+l_0xef681a:
+    "[1D 05 FF 69][1B 03 {e(l_0xef6874)}]@Gyork Gyork!" next
+    "@HEY YOU, commoner!{pause(20)}  YOU THERE wandering AROUND without ANY <Fly Honey>..." next
+    "@I AM THE mortal enemy OF YOUR KIND.[03]" eob
+
+l_0xef6874:
+    "@Gyork!  Gyork!" next
+    "@SINCE YOU HAD <Fly Honey,> I considered YOU A FRIEND." next
+    "@BUT actually, YOU'RE JUST A commoner!{pause(20)}  I AM THE mortal enemy OF YOUR KIND.[03]" eob
+
+l_0xef68d7:
+    "{window_open(1)}[1D 05 FF 69][1B 03 {e(l_0xef6954)}]@YOU HAVE defeated ME..." next
+    "@Allow ME TO EAT SOME Fly Honey FOR THE last TIME..." next
+    "@Master BELCH hates people LIKE YOU." next
+    "@...YOU SEE, THOSE WHO DON'T HAVE <Fly Honey> ARE OUR mortal enemies...[03]{window_closeall}" eob
+
+l_0xef6954:
+    "@I wanted TO GET YOUR Fly Honey AND gulp IT DOWN." next
+    "@Master BELCH AND I love Fly Honey.{pause(20)}" linebreak
+    "  Gyorg Gyorg!...[03]{window_closeall}" eob
+
+l_0xef69a1:
+    newline
+    "@{target}'S HP ARE" linebreak
+    "  maxed OUT!{sound(36)}[03]" eob
+
+l_0xef69ba:
+    newline
+    "@{target} recovered" linebreak
+    "  {delta} HP!{sound(36)}[03]" eob
+
+l_0xef69d2:
+    newline
+    "@{target} recovered" linebreak
+    "  {delta} PP!{sound(36)}[03]" eob
+
+l_0xef69ea:
+    newline
+    "@{target}'S" linebreak
+    "  OFFENSE IS {delta}![03]" eob
+
+l_0xef69ff:
+    newline
+    "@DEFENSE IS {delta}![03]" eob
+
+l_0xef6a0d:
+    newline
+    "@Vulnerable TO PSI FIRE![03]" eob
+
+l_0xef6a24:
+    newline
+    "@Vulnerable TO PSI FREEZE![03]" eob
+
+l_0xef6a3c:
+    newline
+    "@Vulnerable TO PSI FLASH![03]" eob
+
+l_0xef6a54:
+    newline
+    "@Vulnerable TO PARALYSIS![03]" eob
+
+l_0xef6a6c:
+    newline
+    "@Open TO Hypnosis![03]" eob
+
+l_0xef6a7f:
+    newline
+    "@Susceptible TO Brain Shock.[03]" eob
+
+l_0xef6a99:
+    newline
+    "@Yikes! {user} turned INTO" linebreak
+    "  {target}![03]" eob
+
+l_0xef6ab3:
+    newline
+    "@{user} COULD NOT turn" linebreak
+    "  INTO {target}![03]" eob
+
+l_0xef6ac7:
+    newline
+    "@{target} WAS" linebreak
+    "  diamondized!{sound(83)}[03]" eob
+
+l_0xef6ae0:
+    newline
+    "@{target}'S BODY" linebreak
+    "  became numb!{sound(83)}[03]" eob
+
+l_0xef6afb:
+    newline
+    "@{target} felt" linebreak
+    "  somewhat nauseous...{sound(83)}[03]" eob
+
+l_0xef6b18:
+    newline
+    "@{target} GOT" linebreak
+    "  poisoned!{sound(83)}[03]" eob
+
+l_0xef6b2f:
+    newline
+    "@{target} caught A cold!{sound(83)}[03]" eob
+
+l_0xef6b43:
+    "[1C 15 01][09 03 {e(l_0xef6b54)} {e(l_0xef6b59)} {e(l_0xef6b5f)}]" goto(l_0xef6b54)
+
+l_0xef6b54:
+    "(he)" eob
+
+l_0xef6b59:
+    "(she)" eob
+
+l_0xef6b5f:
+    "(IT)" eob
+
+l_0xef6b64:
+    "[1C 15 02][09 03 {e(l_0xef6b75)} {e(l_0xef6b79)} {e(l_0xef6b7d)}]" goto(l_0xef6b75)
+
+l_0xef6b75:
+    "(1)" eob
+
+l_0xef6b79:
+    "(2)" eob
+
+l_0xef6b7d:
+    "(3)" eob
+
+l_0xef6b81:
+    newline
+    "@{target} began TO" linebreak
+    "  FEEL strange!{sound(83)}[03]" eob
+
+l_0xef6b98:
+    newline
+    "@{target} WAS" linebreak
+    "  possessed BY A mini-ghost!{sound(83)}[03]" eob
+
+l_0xef6bbb:
+    newline
+    "@{target} COULD NOT" linebreak
+    "  stop crying!{sound(83)}[03]" eob
+
+l_0xef6bd3:
+    newline
+    "@{target} suddenly" linebreak
+    "  COULD NOT move!{sound(83)}[03]" eob
+
+l_0xef6bef:
+    newline
+    "@{target}'S BODY" linebreak
+    "  solidified!{sound(83)}[03]" eob
+
+l_0xef6c0b:
+    newline
+    "@{target} WAS" linebreak
+    "  NOT ABLE TO concentrate!{sound(83)}" next
+    "@{target} WAS" linebreak
+    "  NOT ABLE TO USE PSI![03]" eob
+
+l_0xef6c3a:
+    newline
+    "@{target} felt" linebreak
+    "  A LITTLE strange...{sound(83)}[03]" eob
+
+l_0xef6c55:
+    newline
+    "@{target} fell" linebreak
+    "  asleep!{sound(83)}[03]" eob
+
+l_0xef6c6b:
+    newline
+    "@{target} GOT HURT AND collapsed...{sound(32)}[03]" eob
+
+l_0xef6c84:
+    newline
+    "@{target} GOT HURT" linebreak
+    "  AND collapsed...{sound(32)}{unset(flag 587)}" next
+    "[06 CF 00 {e(l_0xef6ce2)}][06 CE 00 {e(l_0xef6cd9)}][06 CD 00 {e(l_0xef6cd0)}][06 CC 00 {e(l_0xef6cc7)}]{set(flag 204)}" call(l_0xef6ceb) eob
+
+l_0xef6cc7:
+    "{set(flag 205)}" call(l_0xef6ceb) eob
+
+l_0xef6cd0:
+    "{set(flag 206)}" call(l_0xef6ceb) eob
+
+l_0xef6cd9:
+    "{set(flag 207)}" call(l_0xef6ceb) eob
+
+l_0xef6ce2:
+    "{set(flag 208)}" call(l_0xef6ceb) eob
+
+l_0xef6ceb:
+    "[19 10 02]{store_registers}{result_is(11)}[1B 02 {e(l_0xef6cfc)}][1F 12 0B]" eob goto(l_0xef6cfc)
+
+l_0xef6cfc:
+    "{load_registers}{result_is(12)}[1B 02 {e(l_0xef6d0a)}][1F 12 0C]" eob
+
+l_0xef6d0a:
+    "{load_registers}{result_is(13)}[1B 02 {e(l_0xef6d18)}][1F 12 0D]" eob
+
+l_0xef6d18:
+    "{load_registers}{result_is(14)}[1B 02 {e(l_0xef6d26)}][1F 12 0E]" eob
+
+l_0xef6d26:
+    "[1F 12 0F]" eob
+
+l_0xef6d2a:
+    newline
+    "@{target} became" linebreak
+    "  A pile OF fluff...{sound(32)}" next
+    "[1D 01 FF 02]" eob
+
+l_0xef6d4c:
+    newline
+    "@{target} became" linebreak
+    "  A BIG pile OF fluff...{sound(32)}" next
+    "[1D 01 FF 03]" eob
+
+l_0xef6d71:
+    newline
+    "@{target} WAS defeated!{sound(33)}" eob
+
+l_0xef6d83:
+    newline
+    "@{target} stopped moving!{sound(33)}" eob
+
+l_0xef6d96:
+    newline
+    "@{target} became tame!{sound(33)}" eob
+
+l_0xef6da7:
+    newline
+    "@{target} disappeared!{sound(33)}" eob
+
+l_0xef6db8:
+    newline
+    "@THE figure OF {target} melted INTO thin AIR!{sound(33)}" eob
+
+l_0xef6dd8:
+    newline
+    "@{target} WAS BROKEN INTO pieces!{sound(33)}" eob
+
+l_0xef6df0:
+    newline
+    "@{target} WAS destroyed!{sound(33)}" eob
+

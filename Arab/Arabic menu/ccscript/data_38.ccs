@@ -1,0 +1,408 @@
+/*
+ * EarthBound Text Dump
+ * TIME: 18:05:00 - 09/08/2026
+ * Generated using CCScriptWriter.
+ */
+
+command e(label) "{long label}"
+
+// Text Data
+l_0xc85291:
+    call(data_37.l_0xc850d8) call(data_37.l_0xc850e6) "@<Tessie exists, eyewitnesses report!" next
+    "@BUT Tessie Watching Society member forgets TO PUT film IN HIS camera!>" end
+
+l_0xc852f0:
+    call(data_37.l_0xc850d8) call(data_37.l_0xc850e6) "@<Department STORE panic!" next
+    "@Blackout hits popular department STORE IN broad daylight>" end
+
+l_0xc8533a:
+    call(data_37.l_0xc850d8) call(data_37.l_0xc850e6) "@<SOMEONE working TO fix machine left IN hole AT THE Threed graveyard>" end
+
+l_0xc85370:
+    call(data_37.l_0xc850d8) call(data_37.l_0xc850e6) "@<[1C 02 01] AND company save Threed" next
+    "@confirms chief OF Zombie Relief Corps>" end
+
+l_0xc853b0:
+    call(data_37.l_0xc850d8) "@THIS morning'S Threed Journal headlines read LIKE THIS..." next
+    "@Uhh, I made A mistake AND brought THE ThreedStar BY accident..." next
+    "@WELL, let ME read IT TO YOU ANYWAY..." next
+    "@<Zombie GIVES birth TO hawk child>" next
+    "@Heh, heh, heh... yeah, RIGHT..." end
+
+l_0xc8544c:
+    call(data_37.l_0xc850d8) call(data_37.l_0xc850e6) "@<Supernatural powers DO NOT exist" next
+    "@Human beings CANNOT USE teleportation states university professor>" end
+
+l_0xc8549d:
+    call(data_37.l_0xc850d8) call(data_37.l_0xc850e6) "@<Prince [1C 02 04] OF Dalaam secretly VISITING Threed?>" end
+
+l_0xc854cc:
+    call(data_37.l_0xc850d8) call(data_37.l_0xc850e6) "@<Zombie prison warden states inmates believe OUR Nest IS Best>" end
+
+l_0xc85507:
+    call(data_37.l_0xc850d8) call(data_37.l_0xc850e6) "@<Pyramid mysteriously opens IN distant SCARABA." linebreak
+    "@IS THIS A GOOD portent?>" end
+
+l_0xc85548:
+    call(data_37.l_0xc850d8) "@HERE'S AN interesting advertisement IN TODAY'S Threed Journal..." next
+    "@<Morning newspapers brought TO YOUR room BY A handsome, friendly bellboy." next
+    "@Threed Sunset Hotel>" next
+    "@...Uhhh ...HEY! ...THIS IS OUR ad!" end
+
+l_0xc855d4:
+    call(data_37.l_0xc850d8) "@HERE'S TODAY'S Threed Journal!..." next
+    "@UH... whoops... THERE IS NO edition TODAY..." end
+
+l_0xc85610:
+    call(data_37.l_0xc850d8) call(data_37.l_0xc850e6) "@<THE Twoson Tribune, THE neighboring town'S newspaper, ALSO woth reading>" end
+
+l_0xc85651:
+    call(data_37.l_0xc850d8) call(data_37.l_0xc850e6) "@<[1C 02 01] AND FRIENDS made honorary citizens!>" end
+
+l_0xc8567b:
+    call(data_37.l_0xc841de) "{ctoarg}{swap}[1F C0 1D {e(l_0xc85767)} {e(l_0xc85767)} {e(l_0xc85767)} {e(l_0xc85767)} {e(l_0xc85767)} {e(l_0xc85767)} {e(l_0xc85767)} {e(l_0xc85767)} {e(l_0xc85767)} {e(l_0xc85767)} {e(l_0xc85767)} {e(l_0xc85767)} {e(l_0xc85767)} {e(l_0xc85767)} {e(l_0xc85767)} {e(l_0xc85767)} {e(l_0xc85767)} {e(l_0xc85791)} {e(l_0xc857bb)} {e(l_0xc8581b)} {e(l_0xc858ba)} {e(l_0xc858f0)} {e(l_0xc85985)} {e(l_0xc859b5)} {e(l_0xc85a11)} {e(l_0xc85a6c)} {e(l_0xc85ad8)} {e(l_0xc85b55)} {e(l_0xc85bab)}]" eob
+
+l_0xc856fc:
+    "@GOOD morning!" next
+    "@THIS IS A unique service, exclusive TO OUR hotel only!" next
+    "@I'M HERE TO read YOU TODAY'S headline." next
+    eob
+
+l_0xc8574a:
+    "@ON THE front page OF THE Fourside Post..." next
+    eob
+
+l_0xc85767:
+    call(l_0xc856fc) call(l_0xc8574a) "@<Over 70% OF Fourside citizens support Monotoli>" end
+
+l_0xc85791:
+    call(l_0xc856fc) call(l_0xc8574a) "@<Over 80% OF Fourside citizens support Monotoli>" end
+
+l_0xc857bb:
+    call(l_0xc856fc) call(l_0xc8574a) "@<Over 90% OF Fourside citizens support Monotoli>" next
+    "@THEN ON page 17, " next
+    "@<Mysterious department STORE blackout caused BY mouse>" end
+
+l_0xc8581b:
+    call(l_0xc856fc) call(l_0xc8574a) "@<Over 50% OF Fourside citizens NOW support Anti-Monotoli campaign>" next
+    "@AND ON page 23 OF THE Fourside Post." next
+    "@<Lonely demise IN THE city.  long-haired MAN WITH beard," next
+    "@sunglasses AND aloha shirt found IN street>" end
+
+l_0xc858ba:
+    call(l_0xc856fc) call(l_0xc8574a) "@<Famed MR. Monotoli leaves Fourside.  States he IS GOING ON A trip>" end
+
+l_0xc858f0:
+    call(l_0xc856fc) "  THE Fourside Post says..." next
+    "@Yoicks!  I made A mistake AND brought A newspaper called FoursideStar." next
+    "@Let ME read THIS ANYWAY..." next
+    "@<Lucky OF THE Runaway FIVE found TO HAVE BEEN IN state House OF Representatives>" next
+    "@...THAT'S GOT TO BE A lie..." end
+
+l_0xc85985:
+    call(l_0xc856fc) call(l_0xc8574a) "@<Prince [1C 02 04] OF Dalaam VISITING Fourside IN secret?>" end
+
+l_0xc859b5:
+    call(l_0xc856fc) "  ON page 25 OF THE Fourside Post..." next
+    "@<Venus becomes toast OF Fourside Autograph hunters creating problems FOR famed singer>" end
+
+l_0xc85a11:
+    call(l_0xc856fc) "  ON page 3 OF THE Fourside Post..." next
+    "@<Criminal activity IN SCARABA?" next
+    "@Sacred TREASURE OF pyramid, THE [1C 05 AF] stolen>" end
+
+l_0xc85a6c:
+    call(l_0xc856fc) "  HERE'S AN advertisement IN TODAY'S Fourside Post." next
+    "@<Higher than everywhere ELSE!" linebreak
+    " (THAT'S height, NOT PRICE)" linebreak
+    " Monotoli Grand Hotel>" next
+    "@HEY!  THAT'S OUR hotel!" end
+
+l_0xc85ad8:
+    call(l_0xc856fc) "  ON page 13 OF THE Fourside Post..." next
+    "@<Newspaper reading BY bellboys IS NOT exclusive TO Fourside only" next
+    "@DO NOT BE taken IN BY bellboys JUST LOOKING FOR A tip>" next
+    "@...I'M SO ashamed..." end
+
+l_0xc85b55:
+    call(l_0xc856fc) call(l_0xc8574a) "@<THE best newspaper OF ALL THE OTHERS" next
+    "@EVERYONE reads THE Fourside Post each morning>" next
+    "@...IS THIS THE page ONE headline?" end
+
+l_0xc85bab:
+    call(l_0xc856fc) call(l_0xc8574a) "@<Megalopolis Fourside TO HAVE ANOTHER busy DAY>" end
+
+l_0xc85bd4:
+    call(data_37.l_0xc841de) "{ctoarg}{swap}[1F C0 1D {e(l_0xc85c99)} {e(l_0xc85c99)} {e(l_0xc85c99)} {e(l_0xc85c99)} {e(l_0xc85c99)} {e(l_0xc85c99)} {e(l_0xc85c99)} {e(l_0xc85c99)} {e(l_0xc85c99)} {e(l_0xc85c99)} {e(l_0xc85c99)} {e(l_0xc85c99)} {e(l_0xc85c99)} {e(l_0xc85c99)} {e(l_0xc85c99)} {e(l_0xc85c99)} {e(l_0xc85c99)} {e(l_0xc85c99)} {e(l_0xc85c99)} {e(l_0xc85c99)} {e(l_0xc85c99)} {e(l_0xc85cd3)} {e(l_0xc85d13)} {e(l_0xc85d45)} {e(l_0xc85de3)} {e(l_0xc85e27)} {e(l_0xc85e65)} {e(l_0xc85eb1)} {e(l_0xc85f32)}]" eob
+
+l_0xc85c55:
+    "@Ah, sir..." linebreak
+    " ARE YOU ALREADY ON YOUR WAY TO THE beach?" next
+    eob
+
+l_0xc85c76:
+    "@HERE IS THIS morning'S headlines FROM THE Daily SUMMERS..." next
+    eob
+
+l_0xc85c99:
+    call(l_0xc85c55) call(l_0xc85c76) "@<People reported missing ONE AFTER ANOTHER IN OUR sister city Winters>" end
+
+l_0xc85cd3:
+    call(l_0xc85c55) call(l_0xc85c76) "@<Yesterday THE same AS THE DAY before yesterday" next
+    "@TODAY TO BE THE same AS yesterday>" end
+
+l_0xc85d13:
+    call(l_0xc85c55) call(l_0xc85c76) "@<Prince [1C 02 04] OF Dalaam VISITING SUMMERS secretly?>" end
+
+l_0xc85d45:
+    call(l_0xc85c55) "@TODAY'S Daily SUMMERS says..." next
+    "@Ooo la la,{pause(10)} I brought THE wrong PAPER BY mistake.  IT IS THE SUMMER Inquirerer" next
+    "@Listen TO THIS headline..." next
+    "@<Huge rat found living IN sewer system>" next
+    "@...I REALLLY DO NOT THINK SO..." end
+
+l_0xc85de3:
+    call(l_0xc85c55) call(l_0xc85c76) "@<Intruders IN SCARABA Pyramid!{pause(10)} SUMMERS remains A peaceful paradise>" end
+
+l_0xc85e27:
+    call(l_0xc85c55) call(l_0xc85c76) "@<Breeze blew THROUGH THE palm TREES last night>" next
+    "@...{pause(10)} THIS IS BIG news HERE." end
+
+l_0xc85e65:
+    call(l_0xc85c55) call(l_0xc85c76) "@<Kraken Fin MAKES A BEAUTIFUL soup!" next
+    "@New gourmet DISH MAKES BIG waves AT THE beach>" end
+
+l_0xc85eb1:
+    call(l_0xc85c55) "@THERE'S A GREAT advertisement IN THIS morning'S Daily SUMMERS" next
+    "@<Stop DOING ANYTHING complicated." next
+    "@FORGET ABOUT solving mysteries AND completing stages!" next
+    "@WELCOME TO THE easy life IN SUMMERS!>" end
+
+l_0xc85f32:
+    call(l_0xc85c55) call(l_0xc85c76) "@<Yesterday WAS THE same AS THE DAY before yesterday" next
+    "@TODAY WILL BE THE same AS yesterday>" end
+
+l_0xc85f76:
+    call(data_37.l_0xc841de) "{ctoarg}{swap}[1F C0 1D {e(l_0xc86059)} {e(l_0xc86059)} {e(l_0xc86059)} {e(l_0xc86059)} {e(l_0xc86059)} {e(l_0xc86059)} {e(l_0xc86059)} {e(l_0xc86059)} {e(l_0xc86059)} {e(l_0xc86059)} {e(l_0xc86059)} {e(l_0xc86059)} {e(l_0xc86059)} {e(l_0xc86059)} {e(l_0xc86059)} {e(l_0xc86059)} {e(l_0xc86059)} {e(l_0xc86059)} {e(l_0xc86059)} {e(l_0xc86059)} {e(l_0xc86059)} {e(l_0xc86059)} {e(l_0xc86059)} {e(l_0xc86088)} {e(l_0xc860b9)} {e(l_0xc860e4)} {e(l_0xc86112)} {e(l_0xc86147)} {e(l_0xc86186)}]" eob
+
+l_0xc85ff7:
+    "@GOOD morning, GOOD sir!" next
+    "@PLEASE allow ME TO read TO YOU FROM THE local newspaper," next
+    "@THE SCARABA Papyrus..." next
+    eob
+
+l_0xc8603c:
+    "@...{pause(10)}WELL ...THERE IS SOME news HERE ABOUT..." end
+
+l_0xc86059:
+    call(l_0xc85ff7) "@<Kraken, THE evil sea monster, NOW gone forever!>" next
+    call(l_0xc8603c) eob
+
+l_0xc86088:
+    call(l_0xc85ff7) "@<Activity AT pyramid THE first IN 300 years>" next
+    call(l_0xc8603c) eob
+
+l_0xc860b9:
+    call(l_0xc85ff7) "@<[1C 05 AF] stolen FROM THE pyramid IN THE desert!>" next
+    call(l_0xc8603c) eob
+
+l_0xc860e4:
+    call(l_0xc85ff7) "@<Mysterious moving tower sighted IN desert!>" next
+    call(l_0xc8603c) eob
+
+l_0xc86112:
+    call(l_0xc85ff7) "@<Miraculous foreign children overwhelm Kraken!>" next
+    call(l_0xc8603c) eob
+
+l_0xc86147:
+    call(l_0xc85ff7) "@<Children WHO dash THEN disappear sighted, BUT only FOR AN instant>" next
+    call(l_0xc8603c) eob
+
+l_0xc86186:
+    call(l_0xc85ff7) "@<Terrible sound recently heard" next
+    "@Possibly THE sound OF evil BEING destroyed beyond OUR TIME AND space>" next
+    call(l_0xc8603c) eob
+
+l_0xc861dd:
+    "@GOOD morn...{pause(10)}  Uhhh... NOT morning.{pause(10)}" next
+    "@HERE{pause(5)} IN Moonside, IT'S ALWAYS THE middle OF THE night." next
+    "@THIS IS A headline FROM tonight'S Moonside Press..." next
+    "@<Mani Mani IS {pause(10)} ALWAYS Mani Mani {pause(10)} AT Mani Mani WITH ALL {pause(10)} Mani Mani {pause(10)} Mani>" end
+
+l_0xc86279:
+    "[06 4F 00 {e(l_0xc86320)}][06 84 00 {e(l_0xc862b8)}]@(Caution!{pause(30)}  THERE ARE STILL lots OF fires burning HERE AND THERE.{pause(20)}  IT'S HOT!)" end
+
+l_0xc862b8:
+    "@THERE IS SOMETHING shiny THAT YOU CAN reach." next
+    "@DO YOU WANT TO TRY AND GET IT?" linebreak
+    "[19 02]Yes[02][19 02]NO[02][1C 07 02][11]{clearline}[09 02 {e(l_0xc862f8)} {e(l_0xc862f7)}]" goto(l_0xc862f7)
+
+l_0xc862f7:
+    eob
+
+l_0xc862f8:
+    "[1D 03 FF][1B 02 {e(l_0xc86311)}][1D 0E 00 C1][1B 05]" call(data_33.l_0xc7dcb6) "{set(flag 79)}" end
+
+l_0xc86311:
+    "@YOU DON'T HAVE ANY MORE space." end
+
+l_0xc86320:
+    "@(Seems LIKE A BIG meteorite landed HERE NOT TOO long ago.)" end
+
+l_0xc8634c:
+    "@EVEN IF YOU'RE POOR, COME AND SEE HOW easy IT IS TO own A luxurious SECOND home!" next
+    "@<Beak POINT REAL Estate>" end
+
+l_0xc86399:
+    "@<Bush Hospital>" next
+    "@THE best hospital CARE IN ONETT!{pause(15)}  WE PUT OUR life INTO operating ON YOU!" end
+
+l_0xc863da:
+    "@(THE flowers IN THE garden ARE representative OF THOSE IN YOUR heart." next
+    "@Treat them both NICE.)" end
+
+l_0xc86419:
+    "@Traveling entertainer'S shack." end
+
+l_0xc86431:
+    "@<Giant Step>" next
+    "@North, AT THE top OF THE mountain" linebreak
+    "  Danger!  DO NOT Enter!" end
+
+l_0xc86467:
+    "@ONETT City Hall" end
+
+l_0xc86477:
+    "@Road TO Twoson." end
+
+l_0xc86483:
+    "@Mom'S REALLLY cooking NOW.  <DOWN Home Burgers>" end
+
+l_0xc864a7:
+    "@BREAK THE COURSE OF violence.  DON'T BREAK THE wind OF change." next
+    "@<FRESH Breeze Movement>" end
+
+l_0xc864e6:
+    "@<ONETT Public Library>{pause(20)}" linebreak
+    "  USE THE library MORE!" end
+
+l_0xc86511:
+    "@South TO THE" linebreak
+    "  suburbs OF ONETT." end
+
+l_0xc8652a:
+    "@DON'T wander THIS far away FROM town." linebreak
+    "  <FRESH Breeze Movement>" end
+
+l_0xc86554:
+    "@WELCOME TO HAPPY HAPPY Village!" end
+
+l_0xc86568:
+    "@<Meager Livin' Farm>" linebreak
+    "  (Lodgings available)" end
+
+l_0xc86591:
+    "@<Entrance TO Burglin Park>" next
+    "@NO admittance TO GOOD kids OR police officers." end
+
+l_0xc865cb:
+    "@Twoson--" linebreak
+    "  WE GOT THIS name because WE weren'T first." end
+
+l_0xc865f3:
+    "@IF YOU SEE A suspicious fellow,{pause(15)} JUST pretend NOT TO SEE him." end
+
+l_0xc8661b:
+    "@IF YOU HAVE TIME TO read THIS, GO TO THE Chaos Theater immediately." end
+
+l_0xc86646:
+    "@<Secret Entrance TO Burglin Park>" end
+
+l_0xc86663:
+    "@ARE YOU HAPPY NOW?{pause(20)}" linebreak
+    "  <HAPPY HAPPY Religious Group>" end
+
+l_0xc86689:
+    "@<Two-Three Tunnel>{pause(20)}" linebreak
+    "  TO THE town OF Threed." end
+
+l_0xc866ab:
+    "@(Home OF Orange KID, inventor)" end
+
+l_0xc866c4:
+    "@(Home OF Apple KID, inventor)" end
+
+l_0xc866dd:
+    "  <Hint SHOP Realization>" end
+
+l_0xc866f3:
+    "@(THIS Bulletin Board" linebreak
+    "  greets YOU THIS evening." linebreak
+    "  ALL IS WELL, GOOD Night.)" end
+
+l_0xc8672b:
+    end
+
+l_0xc8672d:
+    "@(WANT TO escape TO THE Beach?{pause(15)}  IF THIS IS YOUR BIG DREAM..." next
+    "@COME TO Carrillon Beach IN SUMMERS!{pause(20)}" linebreak
+    "  SUMMERS Tourism Bureau.)" end
+
+l_0xc86787:
+    "@IF YOU miss A NICE, cozy bed, walk TO THE west...  WE'RE RIGHT THERE!" next
+    "@<Threed Sunset Hotel>" end
+
+l_0xc867c5:
+    "@(<Horses SAY <neigh,> BUT THE Hint SHOP says <yea> TO giving YOU A hint.>" next
+    "@Eagleland Hint Union)" end
+
+l_0xc86813:
+    "@NO pitching OF tents IN THIS area without permission." end
+
+l_0xc8683d:
+    "[19 10 01]{swap}@[1C 02 00] checked THE drawers." next
+    "[06 F3 02 {e(l_0xc8688e)}][19 10 01]{swap}@THERE WAS A [1C 05 CE] IN THE drawer." next
+    "[1D 03 FF][1B 02 {e(l_0xc8689c)}][1D 0E 00 CE]" call(data_33.l_0xc7dccf) "{set(flag 755)}" end goto(l_0xc8688e)
+
+l_0xc8688e:
+    "@BUT THERE WAS NOTHING." end
+
+l_0xc8689c:
+    "@BUT YOU DON'T HAVE ANY MORE space." end
+
+l_0xc868ad:
+    "@(THERE IS lots OF JUNK LIKE THIS bulletin board AT THE JUNK SHOP <BUSTED UP,>" next
+    "@located IN THE BACK alley OF THE department STORE.)" end
+
+l_0xc86900:
+    "@(PLANNING Meeting FOR EarthBound 2." next
+    "@Only THOSE WHO ARE related TO THIS project ARE allowed TO enter." next
+    "@APE Software Development TEAM)" end
+
+l_0xc86961:
+    "@First Floor <Fourside Bakery>" next
+    "@SECOND Floor <2F OF THE Bakery>" end
+
+l_0xc86995:
+    "@(I CAN SENSE..." linebreak
+    "  THAT... YOU HAVE A controller... IN YOUR... HANDS...)" end
+
+l_0xc869be:
+    "@HEY!  IT'S Magicant!" end
+
+l_0xc869cb:
+    "@COME ON IN TO Magicant!" end
+
+l_0xc869dd:
+    "@SCARABA Cultural Museum" next
+    "@(Hieroglyph exhibition currently under re-CONSTRUCTION.)" end
+
+l_0xc86a25:
+    "@(Recently, A strange fellow HAS BEEN wandering AROUND THIS hospital saying" next
+    "@he CAN cure YOU OF THE afflictions THAT WE CAN'T treat." next
+    "@PLEASE BE informed THAT he HAS NO connection TO THE hospital." next
+    "@Fourside Hospital Management)" end
+
+l_0xc86ab2:
+    eob
+

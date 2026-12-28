@@ -1,0 +1,435 @@
+/*
+ * EarthBound Text Dump
+ * TIME: 18:05:00 - 09/08/2026
+ * Generated using CCScriptWriter.
+ */
+
+command e(label) "{long label}"
+
+// Text Data
+l_0xc5223c:
+    "@[1C 05 00]?" linebreak
+    "  BE PAY {swap}$[1C 0A 00 00 00 00] FOR IT." next
+    "@IS THAT OKAY?" linebreak
+    eob
+
+l_0xc52261:
+    "@Hummm.  IS THAT SO?" next
+    eob
+
+l_0xc52272:
+    "@OH, SO YOU DON'T REALLLY HAVE ANYTHING TO SELL?" next
+    eob
+
+l_0xc52288:
+    "@I'M SORRY, BUT I CAN'T BUY THAT." next
+    eob
+
+l_0xc52299:
+    "@THANK YOU VERY MUCH." next
+    eob
+
+l_0xc522a3:
+    "@THANK YOU." next
+    eob
+
+l_0xc522aa:
+    "@IS THERE ANYTHING I CAN DO FOR YOU?" linebreak
+    eob
+
+l_0xc522ba:
+    "@WHAT CAN I DO FOR YOU NOW?" linebreak
+    eob
+
+l_0xc522ca:
+    "@[1C 02 00] CAN'T CARRY ANY MORE." next
+    "@WILL ANOTHER ONE OF YOU TAKE IT?" linebreak
+    eob
+
+l_0xc522ef:
+    "@HI!  WELCOME TO MY STORE." next
+    "@WHAT DO YOU NEED?" linebreak
+    eob
+
+l_0xc5230c:
+    "@THANK YOU!" end
+
+l_0xc52312:
+    "@THIS PLACE ISN'T FOR LOOKY LOOS.  IF YOU'RE NOT BUYING, GET OUT!" end
+
+l_0xc52339:
+    "@SO, YOU'RE GOING TO BUY SOMETHING, EH?[03]" eob
+
+l_0xc5234d:
+    "@[1C 05 00]?" next
+    eob
+
+l_0xc52355:
+    "@WHO'S GOING TO CARRY IT?[03]" eob
+
+l_0xc52361:
+    "@ARE YOU GOING TO EQUIP IT HERE?" linebreak
+    eob
+
+l_0xc52371:
+    "@BE BUY YOUR" linebreak
+    "  [1C 05 00]" linebreak
+    "  FOR {swap}$[1C 0A 00 00 00 00]." next
+    eob
+
+l_0xc5238f:
+    "@EVEN THOUGH [1C 02 00] CAN'T PUT THIS ON, YOU STILL WANT TO BUY IT?" next
+    "@WELL, IT'S YOUR MONEY..." linebreak
+    eob
+
+l_0xc523be:
+    "@HURRY BACK NOW." next
+    eob
+
+l_0xc523cb:
+    "@HEY!  WHAT ARE YOU TRYING TO PULL?!  YOU HAVEN'T GOT ENOUGH MONEY!!" next
+    eob
+
+l_0xc523ef:
+    "@HEY!  YOU'VE ALREADY HAVE GOT ENOUGH JUNK!" next
+    "@DO YOU WANT TO SELL ME SOME OF THE JUNK YOU DON'T NEED?" linebreak
+    eob
+
+l_0xc5241d:
+    "@WHAT CAN YOU SELL ME?[03]" eob
+
+l_0xc5242b:
+    "@[1C 05 00]?" linebreak
+    "  BE GIVE YOU {swap}$[1C 0A 00 00 00 00]." next
+    "@HOW WOULD THAT BE?" linebreak
+    eob
+
+l_0xc5244f:
+    "@Hurrm.  CHANGED YOUR MIND, EH?" next
+    eob
+
+l_0xc52469:
+    "@C'MON!" linebreak
+    "  YOU DON'T HAVE ANYTHING TO SELL, DO YOU?!" next
+    eob
+
+l_0xc52485:
+    "@SORRY, BUT I HAVE NO USE FOR THAT." next
+    eob
+
+l_0xc5249a:
+    "@HEY, IT WAS NICE DOING BUSINESS WITH YOU." next
+    eob
+
+l_0xc524b2:
+    "@THANKS." next
+    eob
+
+l_0xc524b8:
+    "@WILL THERE BE ANYTHING ELSE?" linebreak
+    eob
+
+l_0xc524c5:
+    "@WHAT ELSE DO YOU WANT?" linebreak
+    eob
+
+l_0xc524d2:
+    "@[1C 02 00] CAN'T CARRY ANYMORE STUFF." next
+    "@CAN ONE OF YOU OTHERS CARRY IT?" linebreak
+    eob
+
+l_0xc524f7:
+    "@IF YE BE HEADIN' TO SCARABA, YE OUGHT TO SHOP HERE." next
+    "@THINGS'RE EXPENSIVE DOWN THERE..." next
+    "@SO, WHAT'RE YE LOOKIN' FER?" linebreak
+    eob
+
+l_0xc52546:
+    "@THANKS MUCH." next
+    "@IF'N YER GOING TO SCARABA, TAKE CARE OF YERSELF." end
+
+l_0xc5256c:
+    "@PLEASE COME AGAIN!" end
+
+l_0xc52574:
+    "@WHAT WOULD YE LIKE, THEN?[03]" eob
+
+l_0xc52583:
+    "@[1C 05 00]?" next
+    eob
+
+l_0xc5258b:
+    "@WHICH OF YE IS GOIN' TO CARRY THIS?[03]" eob
+
+l_0xc525a4:
+    "@WOULD YE LIKE TO EQUIP IT HERE, THEN?" linebreak
+    eob
+
+l_0xc525bb:
+    "@WOULD YE LIKE IT IF I BOUGHT YER" linebreak
+    "  [1C 05 00]" linebreak
+    "  FOR {swap}$[1C 0A 00 00 00 00]?" linebreak
+    eob
+
+l_0xc525e6:
+    "@[1C 02 00] CANNOT EQUIP THIS." next
+    "@DO YE STILL WANT TO BUY IT?" linebreak
+    eob
+
+l_0xc52603:
+    "@YER NOT GOIN' TO BUY THIS THING?  ALL RIGHTY THEN." next
+    eob
+
+l_0xc52622:
+    "@BEGGIN' YER PARDON, BUT IT APPEARS YE DON'T HAVE ENOUGH MONEY..." next
+    eob
+
+l_0xc5264b:
+    "@YOU'VE GOT ENTIRELY TOO MANY GOODIES." next
+    "@WOULD YE LIKE ME TO TAKE SOME OF THOSE THINGS OFF YER HANDS?" next
+    "@I CAN BUY THE ONES YE DON'T NEED, IF YE WANT." linebreak
+    eob
+
+l_0xc526a2:
+    "@WHAT WOULD YE LIKE TO SELL ME, THEN?[03]" eob
+
+l_0xc526b8:
+    "@[1C 05 00]?" linebreak
+    "  I WOULD PAY {swap}$[1C 0A 00 00 00 00]." next
+    "@ARE YE HAPPY WITH MY OFFER?" linebreak
+    eob
+
+l_0xc526e5:
+    "@OH, IT'S NOT QUITE WHAT YE EXPECTED?  WELL, ALL RIGHTY THEN." next
+    eob
+
+l_0xc5270f:
+    "@OH?  WELL, IT APPEARS TO ME THAT YE DON'T HAVE ANYTHING TO SELL." next
+    eob
+
+l_0xc52732:
+    "@BEGGIN' YER PARDON, BUT I CAN'T BUY THAT." next
+    eob
+
+l_0xc52750:
+    "@HERE YE GO.  THANK YE." next
+    eob
+
+l_0xc52764:
+    "@THANK YE KINDLY." next
+    eob
+
+l_0xc52776:
+    "@WILL YE BE NEEDIN' ANYTHING ELSE?" linebreak
+    eob
+
+l_0xc52788:
+    "@WHAT DO YE NEED NOW?" linebreak
+    eob
+
+l_0xc52796:
+    "@IT APPEARS [1C 02 00] HAS A FULL LOAD." next
+    "@WILL SOMEONE ELSE TAKE THIS INSTEAD?" linebreak
+    eob
+
+l_0xc527c7:
+    "@WELCOME, WELCOME!  Ach, THE HEAT!  IS YOUR BODY OKAY?" next
+    "@CAN I INTERESTYOU IN SOME OF MY MERCHANDISE?" linebreak
+    eob
+
+l_0xc52809:
+    "@OHH, THANK YOU VERY MUCH.  MAY YOU NEVER FIND ROCKS IN YOUR SANDALS." end
+
+l_0xc52836:
+    "@WHY DON'T YOU BUY SOMETHING?  I'VE GOT A FAMILY TO FEED!" end
+
+l_0xc52855:
+    "@WHAT WOULD YOU LIKE?[03]" eob
+
+l_0xc52860:
+    "@[1C 05 00]?" next
+    eob
+
+l_0xc52868:
+    "@SO, WHICH OF YOU WILL TAKE THIS WONDERFUL ITEM?[03]" eob
+
+l_0xc52885:
+    "@WILL YOU EQUIP IT HERE?" linebreak
+    eob
+
+l_0xc52893:
+    "@WOULD YOU BE INTERESTED IN SELLING YOUR [1C 05 00]" next
+    "@FOR {swap}$[1C 0A 00 00 00 00]?" linebreak
+    eob
+
+l_0xc528bf:
+    "@[1C 02 00] WILL HAVE NO USE FOR THIS." next
+    "@DO YOU STILL WANT TO BUY THIS MARVELOUS THING?" linebreak
+    eob
+
+l_0xc528eb:
+    "@VERY WELL THEN." next
+    eob
+
+l_0xc528f9:
+    "@A THOUSAND PARDONS, BUT YOU DO NOT SEEM TO HAVE THE MONEY" next
+    "@REQUIRED TO MAKE THIS PURCHASE." next
+    eob
+
+l_0xc52938:
+    "@Ahh, I CAN SEE THAT YOUR CARAVAN IS OVERLOADED." next
+    "@WOULD YOU LIKE TO SELL SOME OF YOUR extra ITEMS TO ME?" linebreak
+    eob
+
+l_0xc52972:
+    "@VERY WELL THEN, WHAT WOULD YOU LIKE TO SELL?[03]" eob
+
+l_0xc52989:
+    "@[1C 05 00]?" linebreak
+    "  Ahhh, I WOULD PAY YOU..." linebreak
+    "  {swap}$[1C 0A 00 00 00 00] FOR THAT." next
+    "@A TRIFLE, I REALIZE, BUT DO YOU ACCEPT?" linebreak
+    eob
+
+l_0xc529d2:
+    "@VERY WELL THEN." next
+    eob
+
+l_0xc529e0:
+    "@FROM MY HUMBLE VANTAGE POINT, IT APPEARS YOU HAVE NOTHING TO SELL." next
+    eob
+
+l_0xc52a09:
+    "@A THOUSAND PARDONS.  WE DO NOT CARRY THAT ITEM HERE." next
+    eob
+
+l_0xc52a2a:
+    "@Ahh, YOU ARE MOST GRACIOUS AND KIND." next
+    eob
+
+l_0xc52a45:
+    "@THANK YOU FOR VISITING MY POOR SHOP." next
+    eob
+
+l_0xc52a5c:
+    "@IF THERE IS ANYTHING ELSE I CAN DO FOR YOU, PLEASE, DO NOT HESITATE TO ASK." next
+    eob
+
+l_0xc52a82:
+    "@SO, WHAT MORE CAN I DO FOR YOU?" linebreak
+    eob
+
+l_0xc52a92:
+    "@[1C 02 00] SIMPLY CANNOT CARRY ANY MORE GOODS." next
+    "@PERHAPS ANOTHER OF YOUR PARTY COULD BEAR THIS LOAD?" linebreak
+    eob
+
+l_0xc52acc:
+    "@IF YOU'VE ALREADY GOT WHAT YOU NEED, GREAT!" next
+    "@BUT IF YOU DON'T, WELL, THAT WOULD BE A REAL SHAME." next
+    "@TAKE A GOOD LOOK AT MY MENU AND DECIDE." next
+    "@IS THERE ANYTHING LISTED THAT YOU MIGHT WANT?" linebreak
+    eob
+
+l_0xc52b37:
+    "@IF YOU DO DECIDE THAT YOU NEED ANY OF MY GOODIES, YOU JUST HURRY ON BACK NOW, Y'HEAR?" end
+
+l_0xc52b67:
+    "@COME BACK ANY TIME, IF DO NEED ANY OF MY GOODS." end
+
+l_0xc52b82:
+    "@WHAT'LL IT BE?[03]" eob
+
+l_0xc52b8d:
+    "@THE [1C 05 00], YOU SAY?" next
+    eob
+
+l_0xc52b9b:
+    "@WHO'S GOING TO CARRY THIS?[03]" eob
+
+l_0xc52baa:
+    "@WILL YOU BE EQUIPPING THAT HERE?" linebreak
+    eob
+
+l_0xc52bbd:
+    "@I CAN BUY YOUR" linebreak
+    "  [1C 05 00]" linebreak
+    "  FOR {swap}$[1C 0A 00 00 00 00]." next
+    eob
+
+l_0xc52bdd:
+    "@[1C 02 00] WON'T BE ABLE TO EQUIP THIS." next
+    "@ARE YOU SURE YOU REALLLY NEED IT?" linebreak
+    eob
+
+l_0xc52c00:
+    "@OH?  DECIDED YOU DON'T WANT TO BUY IT, HUH?" next
+    eob
+
+l_0xc52c1c:
+    "@Hmmm...  HATE TO BREAK THIS TO YOU, BUT YOU DON'T HAVE ENOUGH MONEY." next
+    eob
+
+l_0xc52c3d:
+    "@OH... UH... IT LOOKS LIKE YOU'VE GOT TOO MANY GOODS TO CARRY." next
+    "@WOULD YOU BE WILLING TO SELL ME SOME OF THE GOODS YOU DON'T NEED?" next
+    eob
+
+l_0xc52c81:
+    "@FANTASTIC!  WHAT DO YOU WANNA SELL?[03]" eob
+
+l_0xc52c9b:
+    "@[1C 05 00]?" linebreak
+    "  I'D SAY IT'S WORTH" linebreak
+    "  ABOUT... {swap}$[1C 0A 00 00 00 00]." next
+    "@WHADDYA SAY, PARTNER?" linebreak
+    eob
+
+l_0xc52cd4:
+    "@OK, I SEE.  Y'ALL COME BACK NOW, HEAR?" next
+    eob
+
+l_0xc52ced:
+    "@WHAT GIVES?  YOU DON'T HAVE ANYTHING TO SELL.[03]" eob
+
+l_0xc52d03:
+    "@LOOK, I'M REALLLY SORRY, BUT WE CAN'T BUY THAT." next
+    eob
+
+l_0xc52d1e:
+    "@THANKS A MILLION!" next
+    eob
+
+l_0xc52d2c:
+    "@THANKS A BUNCH!" next
+    eob
+
+l_0xc52d38:
+    "@IS THERE ANYTHING ELSE" linebreak
+    "  I CAN GET FOR YOU" linebreak
+    "  WHILE YOU'RE HERE?" next
+    eob
+
+l_0xc52d54:
+    "@WHAT'LL IT BE?" linebreak
+    eob
+
+l_0xc52d5f:
+    "@SAKES ALIVE! [1C 02 00] CAN'T CARRY ANOTHER THING." next
+    "@MAYbe SOMEONE ELSE CAN CARRY IT." linebreak
+    eob
+
+l_0xc52d8c:
+    "@PLEASE COME AGAIN." end
+
+l_0xc52d94:
+    "@SSSSHHH!" linebreak
+    "  DON'T TALK TOO loud!" next
+    "@WHAT DO YOU WANT?" linebreak
+    eob
+
+l_0xc52db6:
+    "@...YOU AGAIN?!" linebreak
+    "  WHAT DO YOU WANT NOW?" linebreak
+    eob
+

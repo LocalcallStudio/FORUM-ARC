@@ -1,0 +1,486 @@
+/*
+ * EarthBound Text Dump
+ * TIME: 18:05:00 - 09/08/2026
+ * Generated using CCScriptWriter.
+ */
+
+command e(label) "{long label}"
+
+// Text Data
+l_0xc8f450:
+    "@I came FROM Fourside BY bus." next
+    "@Buffalo?{pause(15)}  OH yeah, I saw lots.{pause(20)}  IT'S awesome." end
+
+l_0xc8f48a:
+    "[06 92 00 {e(l_0xc8f4d8)}]@A girl IN Fourside called ME." next
+    "@THERE IS A REALLLY popular band THERE NOW." next
+    "@I THINK they'RE called THE <Runway FIRE.>" end
+
+l_0xc8f4d8:
+    "@I told YOU THE wrong band name before.  I SAID <Runway FIRE.>" next
+    "@THE REAL name IS <Runaway FIVE.>" next
+    "@MY girlfriend corrected ME..." end
+
+l_0xc8f535:
+    "[06 49 00 {e(l_0xc8f590)}]@I heard THERE IS A GUY WHO IS digging FOR BURIED TREASURE IN Dusty Dunes desert." next
+    "@A share OF THAT TREASURE <share> WOULD BE NICE." end
+
+l_0xc8f590:
+    "@HEY!  I heard YOU GOT A share OF THE TREASURE found IN THE desert." next
+    "@IT didn'T SEEM TO change YOU AT ALL, THOUGH." end
+
+l_0xc8f5d0:
+    "@I'M A DETECTIVE FROM Twoson." next
+    "@THE statue called Mani Mani OR SOMETHING OR OTHER" next
+    "@WAS stolen FROM THE HAPPY-Happyism headquarters." next
+    "@DO YOU HAVE ANY clues FOR ME?" linebreak
+    "[19 02]Yes[02] [19 02]NO[02][1C 07 02][11]{clearline}[09 02 {e(l_0xc8f656)} {e(l_0xc8f64d)}]" goto(l_0xc8f64d)
+
+l_0xc8f64d:
+    "@OH, I SEE..." end
+
+l_0xc8f656:
+    "@DON'T TRY TO FEED ME YOUR lies!" end
+
+l_0xc8f66a:
+    "@IF I TRY TO GET away, MY BODY WILL JUST fall apart." next
+    "@IT'S because I'M A zombie..." end
+
+l_0xc8f69d:
+    "@BE blame YOU FOR THE rest OF MY <life.>" end
+
+l_0xc8f6b5:
+    "@BE blame YOU AFTER MY <death.>" end
+
+l_0xc8f6ca:
+    "@YOU'RE THE enemy OF ALL zombies!" next
+    "@YOU monster!" end
+
+l_0xc8f6e2:
+    "@COULD... YOU... HELP ME?{pause(20)}  ...MAYbe NOT." end
+
+l_0xc8f701:
+    "@YOU humans ARE such cowards!" end
+
+l_0xc8f715:
+    "@*Gasp* *Gasp*" end
+
+l_0xc8f725:
+    "@I DON'T CARE IF I pass away..." next
+    "@Ha!  I'M dead ALREADY!" end
+
+l_0xc8f748:
+    "Message OF THE BROKEN SkyWalker." goto(l_0xc8f75e)
+
+l_0xc8f75e:
+    "@(IT'S impossible TO fix... FOR THE TIME BEING.)" end
+
+l_0xc8f77d:
+    newline
+    "@{target}'S OFFENSE" linebreak
+    "  went UP BY {delta}!{sound(40)}[03]" eob
+
+l_0xc8f79a:
+    newline
+    "@{target}'S DEFENSE" linebreak
+    "  went UP BY {delta}!{sound(40)}[03]" eob
+
+l_0xc8f7b8:
+    newline
+    "@{target}'S IQ" linebreak
+    "  went UP BY {delta}!{sound(40)}[03]" eob
+
+l_0xc8f7d2:
+    newline
+    "@{target}'S GUTS" linebreak
+    "  went UP BY {delta}!{sound(40)}[03]" eob
+
+l_0xc8f7ee:
+    newline
+    "@{target}'S GUTS" linebreak
+    "  went DOWN BY {delta}!{sound(41)}[03]" eob
+
+l_0xc8f80a:
+    newline
+    "@Amazingly ENOUGH," linebreak
+    "  {target}'S GUTS became {delta}!{sound(40)}[03]" eob
+
+l_0xc8f82f:
+    newline
+    "@{target}'S SPEED" linebreak
+    "  went UP BY {delta}!{sound(40)}[03]" eob
+
+l_0xc8f84c:
+    newline
+    "@{target}'S VITALITY" linebreak
+    "  went UP BY {delta}!{sound(40)}[03]" eob
+
+l_0xc8f86b:
+    newline
+    "@{target}'S LUCK" linebreak
+    "  went UP BY {delta}!{sound(40)}[03]" eob
+
+l_0xc8f885:
+    newline
+    "@{target}'S OFFENSE" linebreak
+    "  went DOWN BY {delta}!{sound(41)}[03]" eob
+
+l_0xc8f8a2:
+    newline
+    "@{target}'S DEFENSE" linebreak
+    "  went DOWN BY {delta}!{sound(41)}[03]" eob
+
+l_0xc8f8c0:
+    newline
+    "@{user} opened" linebreak
+    "  THE jar OF <Fly Honey>!" next
+    "@Master BELCH grabbed" linebreak
+    "  THE <Fly Honey>![03]" eob
+
+l_0xc8f8fd:
+    newline
+    "@{user} opened" linebreak
+    "  THE jar OF <Fly Honey>!" next
+    "@IT didn'T smell LIKE" linebreak
+    "  SOMETHING " call(data_33.l_0xc7e602) " WOULD LIKE![03]" eob
+
+l_0xc8f935:
+    newline
+    "@A mysterious LIGHT enveloped" linebreak
+    "  " call(data_33.l_0xc7e6d7) "![03]" eob
+
+l_0xc8f956:
+    newline
+    "@A WARM LIGHT surrounded" linebreak
+    "  " call(data_33.l_0xc7e6d7) "![03]" eob
+
+l_0xc8f973:
+    newline
+    "@A dazzling LIGHT enveloped" linebreak
+    "  " call(data_33.l_0xc7e6d7) "![03]" eob
+
+l_0xc8f992:
+    newline
+    "@SOME heavy AIR flowed" linebreak
+    "  INTO THE area![03]" eob
+
+l_0xc8f9b3:
+    newline
+    "@THE dazzling LIGHT chased" linebreak
+    "  THE enemy![03]" eob
+
+l_0xc8f9ce:
+    newline
+    "@A VERY subtle LIGHT engulfed" linebreak
+    "  " call(data_33.l_0xc7e6d7) "![03]" eob
+
+l_0xc8f9f0:
+    newline
+    "@A golden LIGHT poured" linebreak
+    "  over THE area![03]" eob
+
+l_0xc8fa0d:
+    newline
+    "@Rainbow colored LIGHT" linebreak
+    "  shone INTO THE area![03]" eob
+
+l_0xc8fa2f:
+    newline
+    "@A mysterious aroma wafted" linebreak
+    "  INTO THE area![03]" eob
+
+l_0xc8fa51:
+    newline
+    "@A terrible, heaven rending sound," linebreak
+    "  echoed IN THE area![03]" eob
+
+l_0xc8fa7b:
+    newline
+    "@" call(data_33.l_0xc7e6d7) " lost THEIR PP![03]" eob
+
+l_0xc8fa90:
+    newline
+    "@" call(data_33.l_0xc7e6d7) " recovered" linebreak
+    "  COMPLETELY![03]" eob
+
+l_0xc8faaa:
+    newline
+    "@NOT ENOUGH PP![03]" eob
+
+l_0xc8fab8:
+    newline
+    "[1F 41 08][1B 02 {e(l_0xc8faca)}]{sound(55)}" goto(l_0xc8facd)
+
+l_0xc8faca:
+    "{sound(29)}" goto(l_0xc8facd)
+
+l_0xc8facd:
+    "@{user}[19 1F]{swap} tried" linebreak
+    "  [1C 12 00]!" next
+    "@BUT, " call(data_33.l_0xc7e602) " didn'T HAVE ENOUGH PP.[03]" eob newline
+    "@IT didn'T hit ANYONE![03]" eob
+
+l_0xc8fb05:
+    newline
+    "@{target} DOES NOT" linebreak
+    "  HAVE ANY PP![03]" eob
+
+l_0xc8fb1b:
+    "{window_closetop}{pause(40)}{window_open(1)}" newline
+    "[1F 62 00]@I understand YOU GUYS ARE ALREADY claiming TO BE heroes.{prompt}" linebreak
+    "@WELL, IT IS A gazillion years TOO early FOR YOU TO oppose Giygas!{prompt}" linebreak
+    "@YOU MUST FEEL PRETTY stupid TO KEEP fighting without EVEN KNOWING{prompt}" linebreak
+    "@WHAT Giygas LOOKS LIKE!{prompt}" linebreak
+    "@IF YOU WERE TO EVER SEE Giygas, YOU'D BE SO petrified WITH fear,{prompt}" linebreak
+    "@YOU'D NEVER BE ABLE TO RUN away!{prompt}" linebreak
+    "@...THAT'S HOW scary IT IS!{prompt}" linebreak
+    "@SO, DO YOU WANT ME TO turn OFF THE <Devil'S Machine?>{prompt}" linebreak
+    "@WELL, prepare TO BE amazed!{sound(74)}{pause(150)}{window_closetop}" eob
+
+l_0xc8fc2e:
+    newline
+    "{pause(80)}{window_open(1)}[1F 62 00]@SO, ISN'T THIS terrifying?{pause(30)}" linebreak
+    "  I'M terrified, TOO.{prompt}" linebreak
+    "@Giygas CANNOT THINK rationally ANY MORE,{prompt}" linebreak
+    "@AND he ISN'T EVEN aware OF WHAT he IS DOING NOW.{prompt}" linebreak
+    "@HIS own MIND WAS destroyed BY HIS incredible power.{prompt}" linebreak
+    "@WHAT AN ALL-mighty idiot!{pause(30)}{prompt}" linebreak
+    "@Yep, THAT'S WHAT he IS!{prompt}" linebreak
+    "@Heh heh heh heh...{pause(30)}" linebreak
+    "  AND YOU... YOU WILL BE...{pause(30)}" linebreak
+    "  JUST ANOTHER meal TO him!{pause(150)}{window_closetop}{window_open(14)}" eob
+
+l_0xc8fd11:
+    "{window_closetop}{pause(60)}{window_open(1)}[1F 62 00]" newline
+    "@Heh heh heh heh.{pause(30)}" linebreak
+    "  YOU MUST REALLLY BE" linebreak
+    "  AT THE end OF YOUR rope.{prompt}" linebreak
+    "@IN THIS bizarre dimension," linebreak
+    "  YOU four ARE THE only force fighting FOR justice...{prompt}" linebreak
+    "@AND HERE YOU stand,{prompt}" linebreak
+    "@waiting TO BE burned UP WITH ALL THE rest OF THE garbage OF THIS universe...{prompt}" linebreak
+    "@Haaaaah!{pause(30)}" linebreak
+    "  THAT'S SO sad. I CAN'T HELP" linebreak
+    "  BUT shed A tear.{prompt}" linebreak
+    "@YOU KNOW, MY heart IS beating incredibly fast,{pause(30)}" linebreak
+    "{prompt}" linebreak
+    "@...I MUST BE experiencing absolute terror!{prompt}" linebreak
+    "@DO YOU WANT TO scream FOR" linebreak
+    "  HELP HERE IN THE dark?!{prompt}" linebreak
+    "@Ha ha ha ha ha!{prompt}" linebreak
+    "@WHY NOT call YOUR mommy," linebreak
+    "  [1C 01 08]!{prompt}" linebreak
+    "@SAY, <Mommy!  Daddy!" linebreak
+    "  I'M SO frightened!  {pause(30)}I THINK" linebreak
+    "  I'M GONNA WET MY pants!>{prompt}" linebreak
+    "@I KNOW YOU HAVE telepathy, OR SOMETHING, SO JUST TRY AND call FOR HELP,{prompt}" linebreak
+    "@YOU pathetically weak" linebreak
+    "  heroes OF SO-called justice!{prompt}" linebreak
+    "@NO ONE WILL HELP YOU NOW!{prompt}" linebreak
+    "@Ha ha ha haah...{prompt}" linebreak
+    "@DON'T worry, YOUR pitiful suffering WILL BE over soon!{pause(150)}{window_closetop}{window_open(14)}" eob
+
+l_0xc8ff31:
+    "{window_closetop}{pause(60)}{window_open(1)}[1F 62 00]@[1C 01 08]!{pause(30)} NOW, I..." linebreak
+    "  WELL... {pause(20)}IT'S GOING TO SEEM LIKE" linebreak
+    "  I'M running away.{prompt}" linebreak
+    "@BUT PERHAPS BE JUST sneak away TO ANOTHER era TO THINK ABOUT MY next plan.{prompt}" linebreak
+    "@IT'S A GOOD bet THAT WE WILL SEE each OTHER AGAIN...{prompt}{pause(30)}" linebreak
+    "@ALL RIGHT!  BE BE seeing YOU!{prompt}" linebreak
+    "@SO NOW WHICH ONE OF US DO YOU THINK IS THE cool GUY?!{pause(150)}{sound(65)}{window_closetop}" eob
+
+l_0xc90000:
+    "{counter(20)}" call(data_44.l_0xc90fec) eob
+
+l_0xc90008:
+    "{counter(30)}" call(data_44.l_0xc90fec) eob
+
+l_0xc90010:
+    "{counter(35)}[06 44 00 {e(l_0xc90025)}]@Blue... blue." next
+    goto(l_0xc90025)
+
+l_0xc90025:
+    call(data_44.l_0xc90fec) eob
+
+l_0xc9002b:
+    "{counter(40)}" call(data_44.l_0xc90fec) eob
+
+l_0xc90033:
+    "{counter(45)}@I'M A roaming doctor." linebreak
+    "  Let ME KNOW IF YOU'RE NOT feeling WELL." next
+    call(data_44.l_0xc90fec) eob
+
+l_0xc90067:
+    "{counter(60)}" call(data_44.l_0xc90fec) eob
+
+l_0xc9006f:
+    "{counter(70)}" call(data_44.l_0xc90fec) eob
+
+l_0xc90077:
+    "{counter(80)}" call(data_44.l_0xc90fec) eob
+
+l_0xc9007f:
+    "{counter(60)}{set(flag 659)}" call(data_44.l_0xc90fec) "{unset(flag 659)}" eob
+
+l_0xc9008d:
+    "{counter(50)}" call(data_44.l_0xc9128d) eob
+
+l_0xc90095:
+    "{counter(100)}" call(data_44.l_0xc9128d) eob
+
+l_0xc9009d:
+    "{set(flag 10)}{counter(110)}[06 44 00 {e(l_0xc900b7)}]@Blue... blue..." next
+    goto(l_0xc900b7)
+
+l_0xc900b7:
+    call(data_44.l_0xc9128d) eob
+
+l_0xc900bd:
+    "{counter(120)}" call(data_44.l_0xc9128d) eob
+
+l_0xc900c5:
+    "{counter(135)}" call(data_44.l_0xc9128d) eob
+
+l_0xc900cd:
+    "{counter(150)}" call(data_44.l_0xc9128d) eob
+
+l_0xc900d5:
+    "{counter(180)}" call(data_44.l_0xc9128d) eob
+
+l_0xc900dd:
+    "{set(flag 10)}{counter(200)}" call(data_44.l_0xc9128d) eob
+
+l_0xc900e8:
+    "{set(flag 10)}{set(flag 659)}{counter(150)}" call(data_44.l_0xc9128d) "{unset(flag 659)}" eob
+
+l_0xc900f9:
+    "@Humm dee dum dum dum." linebreak
+    "  I'M hunting FOR mushrooms!" next
+    call(data_45.l_0xc91a91) "[1B 02 {e(l_0xc901a8)}]@HEY!  WOULD YOU BE WILLING TO SELL THAT mushroom ON YOUR head FOR $50?" next
+    call(data_33.l_0xc7dd4b) "[11]{clearline}[09 02 {e(l_0xc9017f)} {e(l_0xc90165)}]" goto(l_0xc90165)
+
+l_0xc90165:
+    "@Ohhh..." linebreak
+    "  IT'S YOUR SPECIAL mushroom." end
+
+l_0xc9017f:
+    call(data_45.l_0xc91b6f) newline
+    "@THANK YOU." linebreak
+    "  Such A GREAT mushroom." linebreak
+    "  I'M SO HAPPY I GOT IT." end
+
+l_0xc901a8:
+    "@I'M GOING TO collect A ton!" end
+
+l_0xc901bb:
+    newline
+    "{font_saturn}[06 02 00 {e(l_0xc9029f)}]@I'M" linebreak
+    "  Dr. SATURN." linebreak
+    "  ZOOM!" next
+    "@AND I CAN" linebreak
+    "  repair" linebreak
+    "  YOUR BODY." next
+    "@BOING!" next
+    "@DO YOU" linebreak
+    "  WANT ME" next
+    "@TO operate" linebreak
+    "  ON YOU?" linebreak
+    "  DING?" next
+    "{font_normal}[19 02]Yes[02][19 02]NO[02][1C 07 02][11]{clearline}[09 02 {e(l_0xc9026f)} {e(l_0xc9023d)}]" goto(l_0xc9023d)
+
+l_0xc9023d:
+    "{font_saturn}@ARE YOU" linebreak
+    "  KAY-O?" next
+    "@IF YOU" linebreak
+    "  ALL RIGHT," linebreak
+    "  THAT'S GREAT." next
+    "@zoomer!{wait}{font_normal}" eob
+
+l_0xc9026f:
+    call(data_44.l_0xc9162c) "{font_saturn}@YOU aaaaaaall" linebreak
+    "  fixed UP." next
+    "@Goody!" linebreak
+    "  BOING!{wait}{font_normal}{set(flag 2)}" eob
+
+l_0xc9029f:
+    "@Healthy," linebreak
+    "  healthy.{wait}{font_normal}" eob
+
+l_0xc902b5:
+    "@<Goodnight Bench>" next
+    "@YOUR fatigue WILL LEAVE YOU, AND YOUR energy AND power WILL return.{wait}" call(data_45.l_0xc91693) eob
+
+l_0xc902f2:
+    "@HI!  HOW ARE YOU TODAY?" linebreak
+    "  OH, YOU'RE NOT feeling WELL?" linebreak
+    "  BE healthy!" end
+
+l_0xc90322:
+    "@(THIS IS A $healstone.){wait}" call(data_44.l_0xc915e1) eob
+
+l_0xc90339:
+    "[06 7F 01 {e(l_0xc9038d)}][1D 15 23 00]{swap}@WELCOME TO Hotel ONETT." next
+    call(data_44.l_0xc90f3b) "[11]{clearline}[09 02 {e(l_0xc9036b)} {e(l_0xc90365)}]" goto(l_0xc90365)
+
+l_0xc90365:
+    call(data_44.l_0xc90fb2) eob
+
+l_0xc9036b:
+    "[1D 14 00 00 00 00][1B 03 {e(l_0xc90387)}]" call(data_44.l_0xc90f67) "{music_resume}[1F 21 0B]" call(data_44.l_0xc91582) eob
+
+l_0xc90387:
+    call(data_44.l_0xc90fbe) eob
+
+l_0xc9038d:
+    call(data_44.l_0xc90fd4) eob
+
+l_0xc90393:
+    "[06 7F 01 {e(l_0xc903e7)}][1D 15 32 00]{swap}@WELCOME TO Hotel Twoson." next
+    call(data_44.l_0xc90f3b) "[11]{clearline}[09 02 {e(l_0xc903c5)} {e(l_0xc903bf)}]" goto(l_0xc903bf)
+
+l_0xc903bf:
+    call(data_44.l_0xc90fb2) eob
+
+l_0xc903c5:
+    "[1D 14 00 00 00 00][1B 03 {e(l_0xc903e1)}]" call(data_44.l_0xc90f67) "{music_resume}[1F 21 13]" call(data_44.l_0xc91582) eob
+
+l_0xc903e1:
+    call(data_44.l_0xc90fbe) eob
+
+l_0xc903e7:
+    call(data_44.l_0xc90fd4) eob
+
+l_0xc903ed:
+    "[1D 15 32 00]{swap}[06 44 00 {e(l_0xc9058d)}][06 7F 01 {e(l_0xc90554)}]@WE'RE ALL LIKE ONE BIG, HAPPY FAMILY HERE IN HAPPY HAPPY Village!" next
+    "@Basically, OUR policy IS TO only allow FAMILY members TO stay HERE IN THE village." next
+    "@HOWEVER, IF YOU ARE INTERESTED IN learning ABOUT HAPPY Happyism," next
+    "@WE MAY MAKE AN exception AND let YOU stay FOR $[1C 0A 00 00 00 00]." linebreak
+    call(data_33.l_0xc7dd4d) "[11]{clearline}[09 02 {e(l_0xc904e3)} {e(l_0xc904ba)}]" goto(l_0xc904ba)
+
+l_0xc904ba:
+    "@NEVER HAVE I heard such disrespect!" linebreak
+    "  GET OUT AND stay OUT!" end
+
+l_0xc904e3:
+    "[1D 14 00 00 00 00][1B 03 {e(l_0xc9052e)}][1D 09 00 00]{open_wallet}{sound(118)}@VERY WELL... BE SURE TO DO YOUR <blue... blue...>" linebreak
+    "  chant before bed TIME.{wait}" call(data_45.l_0xc91693) "[1F 21 27]" eob
+
+l_0xc9052e:
+    "@NO faith..." linebreak
+    "  NO MONEY..." linebreak
+    "  YOU ARE A hopeless case." end
+
+l_0xc90554:
+    "@ARE YOU prepared TO sHOW THE proper respect TO MR. Carpainter NOW?" next
+    "@Blue... blue...{wait}{unset(flag 383)}" eob
+
+l_0xc9058d:
+    "[06 7F 01 {e(data_44.l_0xc90663)}][19 10 01]{swap}@Greetings, [1C 02 00]." linebreak
+    "  PLEASE forgive MY lecture earlier." next
+    "@YOU ARE NOW WELCOME TO stay free OF charge." next
+    "@WOULD YOU LIKE TO stay?" linebreak
+    call(data_33.l_0xc7dd4f) "[11]{clearline}[09 02 {e(data_44.l_0xc90615)} {e(l_0xc905fd)}]" goto(l_0xc905fd)
+
+l_0xc905fd:
+    "@VERY WELL.  PLEASE COME AGAIN, ANY TIME." end goto(data_44.l_0xc90615)
+

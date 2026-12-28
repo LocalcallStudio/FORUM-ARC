@@ -1,0 +1,391 @@
+/*
+ * EarthBound Text Dump
+ * TIME: 18:05:00 - 09/08/2026
+ * Generated using CCScriptWriter.
+ */
+
+command e(label) "{long label}"
+
+// Text Data
+l_0xc90615:
+    "@EXCELLENT.  PLEASE MAKE YOURSELF comfortable, ON YOUR blue sheets..." next
+    "@NO, NO, I'M JUST kidding!  Ha ha hah!{wait}" call(data_45.l_0xc91693) "[1F 21 27]" eob
+
+l_0xc90663:
+    "@GOOD morning." linebreak
+    "  TAKE CARE AND GOOD LUCK." end
+
+l_0xc9067d:
+    "[06 7F 01 {e(l_0xc906e0)}][1D 15 3C 00]{swap}@WELCOME TO THE Threed Sunset Hotel." next
+    call(l_0xc90f3b) "[11]{clearline}[09 02 {e(l_0xc906b6)} {e(l_0xc906b0)}]" goto(l_0xc906b0)
+
+l_0xc906b0:
+    call(l_0xc90fb2) eob
+
+l_0xc906b6:
+    "[1D 14 00 00 00 00][1B 03 {e(l_0xc906d9)}]" call(l_0xc90f67) "[06 7C 00 {e(l_0xc906e6)}]{music_resume}[1F 21 11]" call(l_0xc91582) eob
+
+l_0xc906d9:
+    call(l_0xc90fbe) end
+
+l_0xc906e0:
+    call(l_0xc90fd4) eob
+
+l_0xc906e6:
+    call(l_0xc91582) goto(data_40.l_0xc88772)
+
+l_0xc906f0:
+    eob
+
+l_0xc906f1:
+    "[06 7F 01 {e(l_0xc907be)}][1D 15 46 00]{swap}@WE ARE ALSO running AN inn, mister." next
+    "@IT'S $[1C 0A 00 00 00 00] A night IF YOU WANT TO stay HERE." next
+    "@DO YOU WANT TO stay?" linebreak
+    call(data_33.l_0xc7dd4d) "[11]{clearline}[09 02 {e(l_0xc90774)} {e(l_0xc90748)}]" goto(l_0xc90748)
+
+l_0xc90748:
+    "@THAT'S probably FOR THE best." next
+    "@YOU SEE... OUR beds ARE REALLLY old AND dusty." end
+
+l_0xc90774:
+    "[1D 14 00 00 00 00][1B 03 {e(l_0xc907b0)}][1D 09 00 00]{open_wallet}{sound(118)}@WELL, HAVE A GOOD rest.  YOU'LL wake UP refreshed!{wait}" call(data_45.l_0xc91693) "[1F 21 2B]" eob
+
+l_0xc907b0:
+    "@YOU... DON'T HAVE ENOUGH MONEY." end
+
+l_0xc907be:
+    "@WHEN YOU travel THOUGH THE desert, YOU MAY BE hit BY sunstroke." next
+    "@IF YOU SEE flashing lights before YOUR eyes, YOU MAY HAVE sunstroke!" next
+    "@BUT DON'T worry TOO MUCH." next
+    "@IF YOU HAVE A WET towel, YOU'LL BE ALL RIGHT." end
+
+l_0xc9083a:
+    "[06 7F 01 {e(l_0xc908b6)}][1D 15 4B 00]{swap}[06 49 00 {e(l_0xc90878)}]@WELCOME TO THE Monotoli Grand Hotel." next
+    goto(l_0xc90861)
+
+l_0xc90861:
+    call(l_0xc90f3b) "[11]{clearline}[09 02 {e(l_0xc90894)} {e(l_0xc90872)}]" goto(l_0xc90872)
+
+l_0xc90872:
+    call(l_0xc90fb2) eob
+
+l_0xc90878:
+    "@WELCOME TO THE Enrich Grand Hotel." next
+    goto(l_0xc90861)
+
+l_0xc90894:
+    "[1D 14 00 00 00 00][1B 03 {e(l_0xc908b0)}]" call(l_0xc90f67) "{music_resume}[1F 21 02]" call(l_0xc91582) eob
+
+l_0xc908b0:
+    call(l_0xc90fbe) eob
+
+l_0xc908b6:
+    call(l_0xc90fd4) eob
+
+l_0xc908bc:
+    "[06 7F 01 {e(l_0xc90a62)}][1D 15 96 00]{swap}@WELCOME TO" linebreak
+    "  L'hotel de SUMMERS." next
+    "@MY name IS" linebreak
+    "  Risosha Richmonde," next
+    "@AND I AM THE assistant manager." next
+    "@I'M SORRY [19 10 01]" call(data_33.l_0xc7e6b3) ", BUT I'M AFRAID" linebreak
+    "  THAT WE DO NOT HAVE ANY reservation under YOUR name." next
+    "@HOWEVER, WE CAN OFFER YOU A room AT $[1C 0A 00 00 00 00] A night." next
+    "@WOULD YOU BE INTERESTED IN A room?" linebreak
+    call(l_0xc90f61) "[11]{clearline}[09 02 {e(l_0xc909d3)} {e(l_0xc90999)}]" goto(l_0xc90999)
+
+l_0xc90999:
+    "@THAT'S TOO BAD, [19 10 01]" call(data_33.l_0xc7e6b3) "." next
+    "@PLEASE KEEP US IN MIND THE next TIME YOU COME HERE ON YOUR holiday." end goto(l_0xc909d3)
+
+l_0xc909d3:
+    "[1D 14 00 00 00 00][1B 03 {e(l_0xc90a31)}][1D 09 00 00]{open_wallet}{sound(118)}@EXCELLENT choice, [19 10 01]" call(data_33.l_0xc7e6b3) "!" next
+    "@WE hope YOU enjoy OUR WONDERFUL ocean view.{wait}" call(l_0xc90f7d) "{music_resume}[1F 21 0E]" call(l_0xc91582) eob goto(l_0xc90a31)
+
+l_0xc90a31:
+    "@IF YOU DO NOT HAVE ENOUGH cash WITH YOU," next
+    "@PLEASE FEEL free TO USE THE ATM JUST over THERE." end
+
+l_0xc90a62:
+    "@DID YOU HAVE A relaxing sleep?" next
+    "@THE sound OF THE ocean waves didn'T disturb YOU, I trust." end
+
+l_0xc90a9b:
+    "[06 7F 01 {e(l_0xc90c03)}]@WELCOME TO THE <GREAT Southern International Resort Hotel.>" next
+    "@OUR rooms range IN PRICE" linebreak
+    "  FROM[1D 15 0F 00]{swap}  $[1C 0A 00 00 00 00][1D 15 64 00]{swap} TO $[1C 0A 00 00 00 00]" linebreak
+    "  A night." next
+    "@RIGHT NOW, THOUGH, WE only HAVE OUR SUPER deluxe suite available." next
+    "@WOULD YOU LIKE TO stay?" linebreak
+    call(l_0xc90f61) "[11]{clearline}[09 02 {e(l_0xc90b90)} {e(l_0xc90b53)}]" goto(l_0xc90b53)
+
+l_0xc90b53:
+    "@WE ARE VERY SORRY" next
+    "@THAT WE DO NOT HAVE ANY OF OUR less EXPENSIVE rooms available AT THIS TIME." end
+
+l_0xc90b90:
+    "[1D 14 00 00 00 00][1B 03 {e(l_0xc90bfd)}][1D 09 00 00]{open_wallet}{sound(118)}@PLEASE let US KNOW IF YOU FIND ANY scorpions..." next
+    "@IT'S VERY unlikely THAT they WILL COME OUT, BUT YOU NEVER CAN TELL...{wait}{window_closeall}{pause(1)}" call(l_0xc90f7d) "{music_resume}[1F 21 0D]" call(l_0xc91582) eob
+
+l_0xc90bfd:
+    call(l_0xc90b53) eob
+
+l_0xc90c03:
+    "@GOOD morning!" next
+    "@THIS SURE IS SOME NICE weather WE'RE having IN SCARABA lately." end
+
+l_0xc90c38:
+    "[06 7F 01 {e(l_0xc90d1e)}][1D 15 4B 00]{swap}@THIS IS THE Dark Moon Hotel." next
+    "@ONE sleep period IS $[1C 0A 00 00 00 00]." next
+    "@DO YOU WANT TO sleep?" linebreak
+    call(l_0xc90f61) "[11]{clearline}[09 02 {e(l_0xc90c90)} {e(l_0xc90cb4)}]" goto(l_0xc90cb4)
+
+l_0xc90c90:
+    "@YOU'RE actually GOING TO TRY TO stay UP...?  Hah hah hah!" end
+
+l_0xc90cb4:
+    "[1D 14 00 00 00 00][1B 03 {e(l_0xc90ce8)}][1D 09 00 00]{open_wallet}{sound(118)}@ALL RIGHT.  HERE WE GO!{wait}" call(l_0xc90f7d) "{music_resume}[1F 21 A2]" call(l_0xc91582) eob
+
+l_0xc90ce8:
+    "@MONEY rules HERE IN Moonside, TOO." next
+    "@AND YOU DO NOT SEEM TO HAVE ANY AT THIS moment." end
+
+l_0xc90d1e:
+    "@THANKS." end
+
+l_0xc90d23:
+    "[06 7F 01 {e(l_0xc90dba)}]@THE monkeys RUN THE inn IN THE forest.  YOU CAN stay HERE FOR free!" next
+    "@DO YOU WANT TO spend THE night?" linebreak
+    call(data_33.l_0xc7dd4d) "[11]{clearline}[09 02 {e(l_0xc90d87)} {e(l_0xc90d6d)}]" goto(l_0xc90d6d)
+
+l_0xc90d6d:
+    "@I swear, IT doesn'T smell LIKE monkeys." end
+
+l_0xc90d87:
+    "@YOU'RE SURE TO HAVE fond memories OF THE MONKEY'S inn AFTER YOUR trip...{wait}" call(data_45.l_0xc91693) "[1F 21 31]{unset(flag 383)}" goto(l_0xc90dba)
+
+l_0xc90dba:
+    "[1F E5 FF]{window_open(1)}@Didn'T YOU THINK IT WAS comfortable?  TAKE CARE AND GOOD BYE.{wait}{window_closeall}[1F E8 FF]" eob
+
+l_0xc90dea:
+    "[06 7F 01 {e(l_0xc90e3d)}]@IN THE hole, inn WE HAVE." next
+    "@Free. Stay?" linebreak
+    call(data_33.l_0xc7dd4d) "[11]{clearline}[09 02 {e(l_0xc90e26)} {e(l_0xc90e22)}]" goto(l_0xc90e22)
+
+l_0xc90e22:
+    "@....." end
+
+l_0xc90e26:
+    "@OKAY. YOU stay.{wait}" call(data_45.l_0xc91693) "[1F 21 32]" eob
+
+l_0xc90e3d:
+    "@NICE stay?{wait}{unset(flag 383)}" eob
+
+l_0xc90e4a:
+    "[1D 15 64 00]{swap}@THANK YOU FOR coming ALL THE WAY INTO THIS primitive country." next
+    "@YOU MUST BE tired." linebreak
+    "  TO stay," linebreak
+    "  IT'LL RUN YOU $[1C 0A 00 00 00 00]." next
+    "@YOU ARE GOING TO stay, AREN'T YOU?" linebreak
+    call(l_0xc90f61) "[11]{clearline}[09 02 {e(l_0xc90ed4)} {e(l_0xc90ebf)}]" goto(l_0xc90ebf)
+
+l_0xc90ebf:
+    "@PLEASE COME AGAIN..." linebreak
+    "  MR. Traveler." end
+
+l_0xc90ed4:
+    "[1D 14 00 00 00 00][1B 03 {e(l_0xc90f0b)}][1D 09 00 00]{open_wallet}{sound(118)}@WELL, MAKE YOURSELF comfortable.{wait}{window_closeall}" call(data_45.l_0xc91693) "[1F 21 36]{unset(flag 383)}" eob
+
+l_0xc90f0b:
+    "@MONEY rules EVEN AT THE end OF THE WORLD." next
+    "@WE CANNOT ACCEPT A guest WHO HAS NO MONEY." end
+
+l_0xc90f3b:
+    "@A ONE night stay WILL cost YOU $[1C 0A 00 00 00 00]." next
+    "@WOULD YOU LIKE TO stay?" linebreak
+    goto(l_0xc90f61)
+
+l_0xc90f61:
+    call(data_33.l_0xc7dd4d) eob
+
+l_0xc90f67:
+    "[1D 09 00 00]{open_wallet}{sound(118)}@HAVE A NICE stay.{wait}" goto(l_0xc90f7d)
+
+l_0xc90f7d:
+    "{window_closeall}{pause(1)}{set(flag 383)}[1F 07 03][1F 15 6A 00 79 02 01][1F 61]" goto(l_0xc90f90)
+
+l_0xc90f90:
+    "[06 7A 02 {e(data_22.l_0xc68c3f)}][06 7B 02 {e(data_22.l_0xc68cc3)}][06 7C 02 {e(data_22.l_0xc68d5a)}][06 7C 00 {e(l_0xc90fb1)}]" call(data_21.l_0xc685da) goto(l_0xc90fb1)
+
+l_0xc90fb1:
+    eob
+
+l_0xc90fb2:
+    "@SEE YOU next TIME." end
+
+l_0xc90fbe:
+    "@IT LOOKS LIKE YOU DON'T HAVE" linebreak
+    "  $[1C 0A 00 00 00 00]..." end
+
+l_0xc90fd4:
+    "@GOOD morning." linebreak
+    "  DID YOU sleep WELL?" end
+
+l_0xc90fec:
+    "{ctoarg}{store_registers}@I CAN examine each ONE OF YOU FOR $[1C 0A 00 00 00 00]." linebreak
+    "[18 02]{open_hp}{open_wallet}[19 02]Yes, PLEASE[02][19 02]NO, THANKS[02][1C 07 02]" call(data_33.l_0xc7dd5e) "[09 02 {e(l_0xc9105f)} {e(l_0xc91041)}]" goto(l_0xc91041)
+
+l_0xc91041:
+    "@YOU REALLLY DON'T NEED ANY treatment?" linebreak
+    "  ALL RIGHT." goto(l_0xc91058)
+
+l_0xc91058:
+    call(l_0xc9115d) end
+
+l_0xc9105f:
+    "[1D 14 00 00 00 00][1B 03 {e(l_0xc910c9)}][1D 19 02][1B 03 {e(l_0xc910c1)}]@WHO IS sick?{open_hp}[1A 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01]" linebreak
+    "[1B 02 {e(l_0xc91041)}]" goto(l_0xc91099)
+
+l_0xc91099:
+    "{store_registers}[19 16 00 01][09 08 {e(l_0xc910e7)} {e(l_0xc91113)} {e(l_0xc91140)} {e(l_0xc91140)} {e(l_0xc91245)} {e(l_0xc91233)} {e(l_0xc91222)} {e(l_0xc91214)}]" goto(l_0xc910c1)
+
+l_0xc910c1:
+    "[19 10 01]" goto(l_0xc91099)
+
+l_0xc910c9:
+    "@YOU DON'T HAVE ENOUGH MONEY." linebreak
+    "  GO home, AND THEN COME AGAIN." goto(l_0xc91058)
+
+l_0xc910e7:
+    "{load_registers}[19 16 00 02][09 03 {e(l_0xc910fb)} {e(l_0xc91140)} {e(l_0xc91140)}]" goto(l_0xc910fb)
+
+l_0xc910fb:
+    "@I DON'T THINK THERE IS ANYTHING wrong WITH YOU." goto(l_0xc91058)
+
+l_0xc91113:
+    "@I DON'T THINK ANYONE HAS ANYTHING LIKE THAT." next
+    "@OR IS IT JUST MY misunderstanding?" goto(l_0xc91058)
+
+l_0xc91140:
+    "@I CAN only treat AN illness." linebreak
+    "  SORRY." call(l_0xc91058) goto(l_0xc9115d)
+
+l_0xc9115d:
+    "[1D 0D 01 06 02][1B 02 {e(l_0xc91213)}]" next
+    "@{pause(15)}...{pause(15)}BY THE WAY," next
+    "@WHAT A sad LOOK IN YOUR eyes... YOU, THE boy IN A red cap." next
+    "@YOU MUST BE homesick." next
+    "@THAT'S NOTHING YOU NEED TO BE ashamed OF." next
+    "@Anybody WHO IS ON A long trip WILL miss home." next
+    "@IN THIS case," next
+    "@THE best THING TO DO IS TO call home AND HEAR YOUR mom'S voice.{wait}" goto(l_0xc91213)
+
+l_0xc91213:
+    eob
+
+l_0xc91214:
+    "@YOU HAVE A cold." goto(l_0xc91259)
+
+l_0xc91222:
+    "@YOU HAVE sunstroke." goto(l_0xc91259)
+
+l_0xc91233:
+    "@YOU'VE BEEN poisoned." goto(l_0xc91259)
+
+l_0xc91245:
+    "@YOU MUST FEEL nauseous." goto(l_0xc91259)
+
+l_0xc91259:
+    "{load_registers}[19 05 00 01 01]{load_registers}[1D 09 00 00]{open_wallet}{sound(37)}{pause(50)}" next
+    "@YOU'RE ALL WELL NOW." linebreak
+    "  WHAT A GREAT doctor I AM!" goto(l_0xc91058)
+
+l_0xc9128d:
+    "{ctoarg}" call(l_0xc9155b) "[1B 02 {e(l_0xc9142c)}]@WHO DO YOU WANT TO SEE?{open_hp}[1A 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01]" linebreak
+    "[1B 02 {e(l_0xc913dd)}]{store_registers}[1D 0D 00 01 02][1B 02 {e(l_0xc913a4)}]{load_registers}{swap}@[1C 02 00] WAS JUST brought IN, AND IS STILL unconscious." next
+    "{swap}@PLEASE PAY $[1C 0A 00 00 00 00] FOR THE doctor'S fee." linebreak
+    "[19 02]Yes[02][19 02]NO[02]{open_wallet}[1C 07 02]" call(data_33.l_0xc7dd5e) "[09 02 {e(l_0xc91345)} {e(l_0xc9132e)}]" goto(l_0xc9132e)
+
+l_0xc9132e:
+    "@YOUR FRIEND, RIGHT?...  IT'S VERY serious." end
+
+l_0xc91345:
+    "[1D 14 00 00 00 00][1B 03 {e(l_0xc913c4)}][1D 09 00 00]{open_wallet}{load_registers}[19 05 00 01 01]{load_registers}[19 05 00 02 01]{load_registers}[19 05 00 06 01]{load_registers}{swap}[1E 00 00 64][1E 04 00 64]{sound(37)}{pause(50)}@I'M SO GLAD THAT YOU recovered, [1C 02 00]." next
+    "@COME BACK ANY TIME YOU NEED." end goto(l_0xc913a4)
+
+l_0xc913a4:
+    "{load_registers}{swap}@WE DON'T HAVE A person LIKE THAT IN OUR hospital." end
+
+l_0xc913c4:
+    "@YOU DON'T HAVE ENOUGH MONEY...?" linebreak
+    "  THAT'S TOO BAD." end
+
+l_0xc913dd:
+    "[06 0A 00 {e(l_0xc91401)}]@IF YOU ARE THE patient, COME INTO THE BACK room." end
+
+l_0xc91401:
+    "@YOU NEED TO BE examined?" linebreak
+    "  THEN, YOU NEED TO SEE THE doctor... NOT ME." end
+
+l_0xc9142c:
+    "@I'M NOT busy RIGHT NOW." next
+    "@Shall I explain ABOUT THE hospital system?" linebreak
+    call(data_33.l_0xc7dd4f) call(data_33.l_0xc7dd5e) "[09 02 {e(l_0xc91486)} {e(l_0xc9146d)}]" goto(l_0xc9146d)
+
+l_0xc9146d:
+    "@Yeah, WELL, I AM actually PRETTY busy." end
+
+l_0xc91486:
+    "@IF A GOOD FRIEND OF yours becomes unconscious," next
+    "@COME TO THE hospital RIGHT away." next
+    "@AS long AS YOU HAVE MONEY FOR THE doctor'S fee," next
+    "@YOU'LL BE ABLE TO SEE YOUR FRIEND COMPLETELY recovered IN NO TIME." next
+    "@Besides BEING unconscious, whenever" next
+    "@YOU DON'T FEEL SO WELL, COME AND TALK TO A doctor." next
+    "@EVERYTHING I JUST told YOU applies TO hospitals ALL over THE WORLD." end
+
+l_0xc9155b:
+    "[1D 0D 01 01 02][1B 03 {e(l_0xc91581)}][1D 0D 02 01 02][1B 03 {e(l_0xc91581)}][1D 0D 03 01 02][1B 03 {e(l_0xc91581)}][1D 0D 04 01 02]" goto(l_0xc91581)
+
+l_0xc91581:
+    eob
+
+l_0xc91582:
+    "{counter(1)}" goto(l_0xc91584)
+
+l_0xc91584:
+    "{ctoarg}[1D 19 00][1B 03 {e(l_0xc915be)}][19 10 00]{store_registers}[1D 0D 00 01 02][1B 03 {e(l_0xc915b8)}]{load_registers}[1D 0D 00 01 03][1B 03 {e(l_0xc915b8)}]{load_registers}{swap}[1E 00 00 64][1E 04 00 64]" goto(l_0xc915b8)
+
+l_0xc915b8:
+    "{inc}" goto(l_0xc91584)
+
+l_0xc915be:
+    call(l_0xc915c7) "{unset(flag 169)}" eob
+
+l_0xc915c7:
+    "[06 60 02 {e(l_0xc915cf)}]" eob
+
+l_0xc915cf:
+    "{set(flag 174)}{unset(flag 608)}" eob
+
+l_0xc915d6:
+    "{music(12)}{pause(200)}{music_resume}{pause(1)}" eob
+
+l_0xc915e1:
+    call(l_0xc915f4) call(l_0xc915d6) call(l_0xc915c7) "{unset(flag 169)}" eob
+
+l_0xc915f4:
+    "{counter(1)}" goto(l_0xc915f6)
+
+l_0xc915f6:
+    "{ctoarg}{swap}{store_registers}{result_is(5)}[1B 03 {e(l_0xc9162b)}]{load_registers}[19 05 00 01 01][1B 02 {e(l_0xc91625)}][19 05 00 02 01][19 05 00 06 01]{swap}[1E 00 00 64][1E 04 00 64]" goto(l_0xc91625)
+
+l_0xc91625:
+    "{inc}" goto(l_0xc915f6)
+
+l_0xc9162b:
+    eob
+
+l_0xc9162c:
+    "{counter(1)}" goto(data_45.l_0xc9162e)
+

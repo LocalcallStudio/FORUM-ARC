@@ -1,0 +1,500 @@
+/*
+ * EarthBound Text Dump
+ * TIME: 18:05:00 - 09/08/2026
+ * Generated using CCScriptWriter.
+ */
+
+command e(label) "{long label}"
+
+// Text Data
+l_0xc6a77b:
+    "@<Twoson Hotel>" next
+    "@50 dollars per night FOR A single room." end
+
+l_0xc6a7a5:
+    "@<Threed Sunset Hotel>" next
+    "@60 dollars per night FOR A single room." end
+
+l_0xc6a7d2:
+    "@<L'hotel du SUMMER>" next
+    "@150 dollars per night FOR A single room." end
+
+l_0xc6a800:
+    "[06 49 00 {e(l_0xc6a832)}]@<Monotoli Grand Hotel>" next
+    "@75 dollars per night FOR A single room." end
+
+l_0xc6a832:
+    "@<Enrich Grand Hotel>" next
+    "@75 dollars per night FOR A single room." end
+
+l_0xc6a861:
+    "@<Hotel Dark Moon>" next
+    "@75 dollars FOR ONE sleep period FOR A single room." end
+
+l_0xc6a895:
+    "@<GREAT Southern International Resort Hotel>" next
+    "@100 dollars per night FOR A single room." end
+
+l_0xc6a8d4:
+    "{font_saturn}@I escaped." next
+    "@ZOOM!" next
+    "@Buurp!" next
+    "@BOING!" next
+    "@Goody!" next
+    "@Buuurp!{wait}{font_normal}" eob
+
+l_0xc6a90c:
+    "{font_saturn}@Hole <Milky WELL.>" next
+    "@WHAT THIS...  DING!" next
+    "@DING!{wait}{font_normal}" eob
+
+l_0xc6a937:
+    "@Grandma'S GONNA GET BETTER, HUH." end
+
+l_0xc6a950:
+    "@I'M JUST enjoying BEING WITH MY grandchildren." next
+    "@BE BE BETTER soon." next
+    "@DO YOU HAVE grandchildren?" linebreak
+    "[19 02]Yes[02][19 02]NO[02][1C 07 02][11]{clearline}[09 02 {e(l_0xc6a9c8)} {e(l_0xc6a9a9)}]" goto(l_0xc6a9a9)
+
+l_0xc6a9a9:
+    "@Yes, yes... YOU SEEM  A LITTLE young FOR THAT..." end
+
+l_0xc6a9c8:
+    "@OH?" next
+    "@AT YOUR age?" next
+    "@OH... THE youth OF TODAY shock ME..." next
+    "@MY lands..." end
+
+l_0xc6a9f9:
+    "@Ah, [1C 02 03],{pause(15)} I JUST dreamt THAT YOU AND I WERE taking A walk." next
+    "@...WHAT'S wrong?" end
+
+l_0xc6aa2f:
+    "[06 58 00 {e(l_0xc6ad29)}][06 5D 02 {e(l_0xc6abd5)}][06 5C 02 {e(l_0xc6ad29)}]@OH,{pause(15)} [1C 02 03] AND Tony.{pause(20)}  YOU startled ME." next
+    "@ARE YOU LOOKING FOR A late night snack?" next
+    "@I'M having SOME trouble WITH MY project." next
+    "@IF only [1C 02 03]'S father, Dr. Andonuts, WERE HERE." next
+    "@He'D BE ABLE TO provide A GREAT deal OF HELP." next
+    "@I heard he'S AN astounding person." next
+    "@He WAS THE first leader OF OUR Ultra Science Club..." next
+    "@I heard he'S greater than Einstein OR Heisenberg." next
+    "@Rumor HAS IT he'S ALSO VERY strange." next
+    "@IF YOU'RE heading TO THE locker room, TAKE THIS key along." next
+    "@IT'S A LITTLE bent THOUGH.[03][1D 03 FF][1B 02 {e(l_0xc6acda)}][1D 0E 00 CD]" call(data_33.l_0xc7dcb6) next
+    "{set(flag 604)}@IF YOU LEAVE,{pause(15)} call ME, AND BE record YOUR adventure." next
+    "@IT'S LIKE saving THE GAME.{pause(15)}" linebreak
+    "  Ah, ha, ha, ha, ha.{wait}{window_closeall}" eob
+
+l_0xc6abd5:
+    "[1D 01 FF CD]@Hah, ha, ha.  THE key didn'T WORK, DID IT?" next
+    "@I thought THAT MIGHT BE THE case.{pause(15)}  SO I JUST invented{pause(10)} THE..." next
+    "@<Machine THAT Opens Doors, ESPECIALLY WHEN YOU HAVE A slightly BAD key.>" next
+    "@SORRY FOR" linebreak
+    "  THE inconvenience.[03][1D 03 FF][1B 02 {e(l_0xc6acda)}][1D 0E 00 AC]" call(data_33.l_0xc7dcb6) next
+    "{set(flag 88)}@IF YOU ARE Dr. Andonut'S son," next
+    "@YOU SHOULD BE ABLE TO repair small tools AND MAKE them useful." next
+    "@JUST TRY TO KEEP A positive attitude.{wait}{window_closeall}" eob
+
+l_0xc6acda:
+    newline
+    "@Seems LIKE YOU'RE TRYING TO CARRY TOO MUCH.  YOU AREN'T ABLE TO CARRY THE key." next
+    "@Hah, ha, ha.  WHAT A greedy GUY!  Hah, ha, ha." end
+
+l_0xc6ad29:
+    "@IF YOU LEAVE, call ME, AND BE record YOUR adventure." next
+    "@IT'S LIKE saving A GAME.{pause(20)}" linebreak
+    "  Ha, ha, ha." end
+
+l_0xc6ad68:
+    call(data_12.l_0xc5d34d) eob
+
+l_0xc6ad6e:
+    "[06 43 01 {e(l_0xc6af0b)}]@THERE'S A MONKEY AT THE entrance.{pause(15)}  TAKE THE MONKEY.  He'S REALLLY noisy." next
+    "@IF YOU BUY A PACK OF bubble gum, YOU CAN HAVE THE MONKEY FOR free." next
+    "@Otherwise,{pause(15)} he WILL cost YOU A buck.  SO, DO YOU WANT him?" next
+    "{open_wallet}[19 02]Yes[02] [19 02]NO[02][1C 07 02][11]{clearline}[09 02 {e(l_0xc6ae36)} {e(l_0xc6ae07)}]" goto(l_0xc6ae07)
+
+l_0xc6ae07:
+    "@YOU absolutely,{pause(15)} positively SHOULD BUY him.{pause(20)}  YOU KNOW WHAT I mean?" end
+
+l_0xc6ae36:
+    "[1D 14 01 00 00 00][1B 03 {e(l_0xc6ae77)}][1D 03 FF][1B 02 {e(l_0xc6aee1)}]{pause(1)}[1D 09 01 00][1D 0E 03 68]{store_registers}{sound(118)}{open_wallet}@THANKS!{pause(15)}  THE MONKEY'S yours." call(data_33.l_0xc7dcb6) "{set(flag 323)}" end
+
+l_0xc6ae77:
+    "@WHAT?{pause(20)}  YOU DON'T EVEN HAVE A buck?" next
+    "@THEN, BE let YOU HAVE THE MONKEY FOR free." next
+    "[1D 03 FF][1B 02 {e(l_0xc6aee1)}][1D 0E 00 68]@HERE'S A PACK OF bubble gum.{pause(20)}  DON'T FORGET TO TAKE THE MONKEY." call(data_33.l_0xc7dcb6) "{set(flag 323)}" end
+
+l_0xc6aee1:
+    "@OH, OH,{pause(15)} YOU CAN'T CARRY ANYTHING ELSE." next
+    "@WHY DON'T YOU return AFTER YOU GET rid OF SOMETHING." end
+
+l_0xc6af0b:
+    "@SORRY, THE bubble gum IS sold OUT." end
+
+l_0xc6af23:
+    "[06 43 01 {e(l_0xc6af5d)}]@THE bubble gum HERE IS incredible." next
+    "@YOU SHOULD SEE THE size OF THE bubbles I CAN blow!" end
+
+l_0xc6af5d:
+    "@IS IT cold outside?" end
+
+l_0xc6af6c:
+    "[1D 05 FF 68][1B 03 {e(l_0xc6af8a)}]@Kyee Kyee! (Yeah!)" end
+
+l_0xc6af8a:
+    "@Kyu Ukyee" linebreak
+    "  (Gimme SOME gum.)" next
+    "@(THE MONKEY GOT A PIECE OF bubble gum FROM [1C 02 03] AND blew A bubble!)[03]{window_closeall}{set(flag 334)}{set(flag 22)}" call(data_39.l_0xc880b9) call(data_21.l_0xc6822a) eob
+
+l_0xc6afe1:
+    "@I'M THE cook FOR THE Tessie-Watching club." next
+    "@HOW ABOUT SOME stew?" linebreak
+    "[19 02]Yes[02] [19 02]NO[02][1C 07 02][11]{clearline}[09 02 {e(l_0xc6b037)} {e(l_0xc6b027)}]" goto(l_0xc6b027)
+
+l_0xc6b027:
+    newline
+    "@YOU'RE FULL, AREN'T YOU?" end
+
+l_0xc6b037:
+    "@NO, NO.{pause(20)}  THERE'S NO NEED TO PAY ME.[03]" call(data_45.l_0xc91693) "[1F 21 2E][06 C0 02 {e(l_0xc6b063)}]{set(flag 485)}" goto(l_0xc6b063)
+
+l_0xc6b063:
+    "[06 0E 00 {e(data_50.l_0xc9992f)}]{set(flag 344)}[1F 66 01 27 0F AE C9 00]{isset(flag 22)}[1B 02 {e(data_50.l_0xc9992f)}][1F 66 02 30 87 B0 C6 00]" eob
+
+l_0xc6b087:
+    "[1F EB 09 06][1F 15 2E 00 FB 00 01][1F 61][19 22 03 03 2E 00][1F 13 03 00][1F F3 2E 00 03]{pause(60)}[1F F4 2E 00]{window_open(1)}@Kya kyi kya kyoo." linebreak
+    "  (GIVE ME SOME gum NOW.)" next
+    "@Kaki kuke ko." linebreak
+    "  (BE TAKE CARE OF EVERYTHING.){wait}{window_closeall}{pause(30)}" goto(data_40.l_0xc88103)
+
+l_0xc6b0f9:
+    eob
+
+l_0xc6b0fa:
+    "[06 34 00 {e(l_0xc6b161)}][06 81 00 {e(l_0xc6b144)}]@IF I FIND Tessie, DO YOU THINK BE GET IN THE newspaper?" next
+    "@I'M LOOKING FOR MY 15 minutes OF fame..." end
+
+l_0xc6b144:
+    "@DO YOU THINK MY name WILL MAKE IT INTO THE newspaper?" end
+
+l_0xc6b161:
+    "@DO YOU THINK Sebastian'S kidnapping WILL BE IN tomorrow'S PAPER?" end
+
+l_0xc6b18d:
+    "[06 0E 00 {e(l_0xc6b4bb)}][06 7F 00 {e(l_0xc6b492)}]@MR. Brickroad, THE dungeon maker referred YOU, RIGHT?" next
+    "@AND NOT only THAT...  WHAT?{pause(15)}  WHO?{pause(15)}  MY son?{pause(20)}  OH... I... CAN'T... I CAN'T believe IT..." next
+    "@YOU'RE [1C 02 03], MY son.{pause(15)}  IT'S BEEN MAYbe 10 years SINCE I last saw YOU." next
+    "@I'M SO GLAD YOU'RE such A healthy boy." next
+    "@UH, THOSE glasses LOOK GOOD ON YOU." next
+    "@HOW ABOUT A donut?" linebreak
+    "[19 02]Yes[02] [19 02]NO[02][1C 07 02][11]{clearline}[09 02 {e(l_0xc6b2a3)} {e(l_0xc6b28c)}]" goto(l_0xc6b28c)
+
+l_0xc6b28c:
+    "@Ah... FINE,{pause(15)} FINE." next
+    goto(l_0xc6b2ca)
+
+l_0xc6b2a3:
+    "@WELL, I WAS only offering...  I'D ALSO LIKE A donut RIGHT ABOUT NOW." next
+    goto(l_0xc6b2ca)
+
+l_0xc6b2ca:
+    "@HAVE YOU ALREADY checked OUT Stonehenge?" next
+    "[19 02]Yes[02] [19 02]NO[02][1C 07 02][11]{clearline}[09 02 {e(l_0xc6b317)} {e(l_0xc6b300)}]" goto(l_0xc6b300)
+
+l_0xc6b300:
+    "@WELL, AT least I asked..." next
+    goto(l_0xc6b329)
+
+l_0xc6b317:
+    "@WELL, AT least I asked..." next
+    goto(l_0xc6b329)
+
+l_0xc6b329:
+    "@Mmmm... mmhmm OKAY." next
+    "@BY THE WAY, WHY ARE YOU HERE?" next
+    "@OH, I SEE." next
+    "@THAT girl named [1C 02 02] MUST HAVE sensed I WAS HERE." next
+    "@Ok, BE TRY TO HELP YOU OUT." next
+    "@I'M TRYING TO MAKE A Phase Distorter THAT CAN connect two points IN space AND TIME." next
+    "@IT'S STILL incomplete." next
+    "@BE let YOU USE ANOTHER invention I call THE Sky Runner." next
+    "@IT'S A LITTLE BIT old BUT IT'LL certainly HELP." next
+    "@WHEN YOU board, ALWAYS listen FOR THE message THAT comes FROM YOUR destination." next
+    "@YOU'LL GET THERE FOR SURE IF YOU listen TO THE message." next
+    "@THE round machine over THERE IS THE Sky Runner." next
+    "@WHAT DO YOU THINK?  ISN'T IT neat?{pause(20)}  GET IN!" next
+    goto(l_0xc6b492)
+
+l_0xc6b492:
+    "@LET'S GET together AGAIN IN 10 years OR SO.{wait}[1F F1 6F 02 89 00]{set(flag 127)}" eob
+
+l_0xc6b4bb:
+    "[19 10 01]{rtoarg}{result_is(3)}[1B 03 {e(l_0xc6b4fe)}][06 82 00 {e(l_0xc6b516)}]@OH!  YOU surprised ME!" next
+    "[19 10 01]{rtoarg}@YOU'RE [1C 02 00], AREN'T YOU?" next
+    "{set(flag 130)}" goto(l_0xc6b523)
+
+l_0xc6b4fe:
+    "@OH, [1C 02 03]--IT'S YOU!" next
+    "{set(flag 130)}" goto(l_0xc6b56e)
+
+l_0xc6b516:
+    "[19 10 01]{rtoarg}@OH, [1C 02 00]!" next
+    goto(l_0xc6b523)
+
+l_0xc6b523:
+    newline
+    "@[1C 02 03] wets HIS bed sometimes.{pause(15)}  BUT OTHER than THAT, he'S A GOOD boy." next
+    "@TAKE CARE OF YOURSELF" linebreak
+    "  AND [1C 02 03]!..." next
+    goto(l_0xc6b56e)
+
+l_0xc6b56e:
+    "{isset(flag 215)}[1B 02 {e(l_0xc6b60b)}][06 10 00 {e(l_0xc6b5b4)}]@Appokid?" next
+    "@NO, I'VE NEVER tried IT before, OR, I mean,{pause(15)} I'VE NEVER met him..." end goto(l_0xc6b5b4)
+
+l_0xc6b5b4:
+    "@A boy named Apple KID called." next
+    "@I DON'T KNOW HOW he GOT THE phone number...{pause(15)}  He'S sounds VERY smart." next
+    "@DON'T worry, he'S ON HIS WAY HERE." end
+
+l_0xc6b60b:
+    "[06 B8 00 {e(l_0xc6b75b)}]@THE Bubble MONKEY SAID THERE'S A cave north OF Stonehenge." next
+    "@I'VE known ABOUT IT FOR A long TIME." next
+    "@THE locals call THE area <Rainy Circle,>{pause(15)} BUT I HAVEN'T BEEN THERE." next
+    "@I wonder WHAT'S inside THE cave... I{pause(15)} UH, HUH...{pause(20)}" linebreak
+    "  I understand..." next
+    "@WHILE YOU'RE checking OUT THAT PLACE, BE WORK ON remodeling THE Sky Runner.[06 06 00 {e(l_0xc6b759)}]" next
+    "@OH yes, yes.{pause(15)}  MY co-worker,{pause(15)} BIG Foot, dislikes violence." next
+    "@He'S such A NICE GUY, AND he LOVES people." next
+    "@He often shares HIS BEEF jerky WITH ME...{wait}{set(flag 6)}" eob
+
+l_0xc6b759:
+    end
+
+l_0xc6b75b:
+    "@Hmm..." next
+    "@...IT LOOKS LIKE YOU found SOMETHING OUT." next
+    "@I finished remodeling THE Sky Runner." next
+    "@YOU CAN LEAVE FOR SUMMERS whenever YOU wish." next
+    "@IT SHOULDN'T  BREAK THIS TIME...{pause(20)}  WELL, MAYbe...{wait}[1F F1 6F 02 8A 00]" eob
+
+l_0xc6b7d0:
+    "{counter(3)}" call(data_33.l_0xc7dc7f) "[1B 03 {e(l_0xc6b871)}]@[1C 02 03]!{pause(15)}  long TIME NO SEE.{pause(20)}  YOU'VE gotten taller..." next
+    "@OH, I DON'T HAVE TIME TO chat RIGHT NOW.{pause(20)}  Tony'S missing." next
+    "@I thought he WAS WITH YOU...  He suddenly disappeared." next
+    "@He'S usually VERY responsible AND leaves A note AT least..." end
+
+l_0xc6b871:
+    "@WHAT?{pause(20)}  YOU'RE [1C 02 03]'S FRIENDS?" next
+    "@GOOD timing." next
+    "@Tony, [1C 02 03]'S FRIEND,{pause(15)} suddenly disappeared.{pause(15)}  I thought he left TO GO SEE [1C 02 03]..." next
+    "@...THERE IS A GOOD probability THAT SOMETHING IS wrong." end
+
+l_0xc6b8eb:
+    "[06 7E 00 {e(l_0xc6ba02)}][06 58 01 {e(l_0xc6b952)}][06 13 01 {e(l_0xc6b99f)}]@YOU'RE RIGHT." next
+    "@WE'RE HERE AT <Lake Tess>{pause(15)} waiting TO SEE <Tessie.>" next
+    "@WE'RE known AS THE <Tessie-Watching Club>..." end
+
+l_0xc6b952:
+    "@THIS IS WHAT WE'VE BEEN waiting FOR!{pause(15)}  Finally... IT'S coming OUT!" next
+    "@...{pause(30)}*fart* ...{pause(15)}'scuse ME..." next
+    "@Tessie IS emerging!" end
+
+l_0xc6b99f:
+    "@I finally saw Tessie!" next
+    "@IT'S LIKE seeing A UFO." next
+    "@IT emerged FROM THE lake AND flew toward Stonehenge." next
+    "@...IT kidnapped ONE OF MY FRIENDS along THE WAY." end
+
+l_0xc6ba02:
+    "@I'M SO GLAD I finally saw IT." next
+    "@I'M SO HAPPY, IT brings tears TO MY eyes AND MAKES MY nose RUN." next
+    "@Boo hoo hoo.{pause(20)} *snort* Boo hoo..." end
+
+l_0xc6ba5f:
+    "[06 7E 00 {e(l_0xc6bb1d)}][06 58 01 {e(l_0xc6bac0)}][06 13 01 {e(l_0xc6bad6)}]@SO, YOU'VE ALSO BEEN bitten BY Tessie-mania." next
+    "@YOU'RE IN LUCK." next
+    "@WE MAY BE ABLE TO SEE Tessie tomorrow.  I CAN'T wait..." end
+
+l_0xc6bac0:
+    "@MAYbe THAT whirlpool IS..." end
+
+l_0xc6bad6:
+    "@Where ARE YOU, MY FRIEND?" next
+    "@They came AND took YOU away." next
+    "@COME BACK, Sebastian." next
+    "@HEY, THAT'S A Haiku poem!" end
+
+l_0xc6bb1d:
+    "@I waited FOR YOU." next
+    "@I'M GLAD TO SEE YOU AGAIN." next
+    "@YOU'RE BACK, Sebastian." next
+    "@...I JUST love making Haiku." end
+
+l_0xc6bb60:
+    "[06 7E 00 {e(l_0xc6bbe3)}][06 16 00 {e(l_0xc6bbaf)}]@WHY, HELLO!{pause(20)}  I wonder IF THERE ARE ANY monkeys AROUND!" next
+    "@Y'KNOW, they SAY THAT Tessie IS friendly WITH monkeys..." end
+
+l_0xc6bbaf:
+    "@WHAT A cute LITTLE MONKEY.{pause(15)}  WOULD YOU LIKE A PIECE OF gum?" next
+    "@MAYbe monkeys DON'T LIKE gum." end
+
+l_0xc6bbe3:
+    "@I CAN'T believe THAT I WAS SO brave..." end
+
+l_0xc6bbf9:
+    "[06 49 00 {e(l_0xc6bc43)}]@Ki-kye-kye-kye-kiii." next
+    "@(Yep,{pause(15)} I HAVE SOME" linebreak
+    "  che{pause(5)}e{pause(5)}e{pause(5)}ewing gum!){wait}{window_closeall}" goto(data_46.l_0xc92a82)
+
+l_0xc6bc42:
+    eob
+
+l_0xc6bc43:
+    "@Kya ke ke kiya." linebreak
+    "  (IN THE MONKEY community,{pause(15)} [1C 02 01] IS FAMOUS." next
+    "@YOU'RE such A GREAT MAN.)" end
+
+l_0xc6bc80:
+    "[06 35 00 {e(l_0xc6bc9b)}]@MAYbe IT WAS TOO easy...?" next
+    goto(l_0xc6bc9b)
+
+l_0xc6bc9b:
+    "@MY name'S Brickroad, THE dungeon developer." next
+    "@I'VE devoted MY life TO making dungeons." next
+    "@WELL, BY combining MY SKILLS AND Dr. Andonuts intelligence," next
+    "@I CAN become <Dungeon MAN,>" next
+    "@THE first combination OF human AND dungeon" linebreak
+    "  IN history." next
+    "@LET'S meet AGAIN ONCE I HAVE become dungeon MAN." next
+    "{set(flag 53)}@...WOULD YOU LIKE TO GET A GOOD night'S rest?" linebreak
+    "[19 02]Yes[02] [19 02]NO[02][1C 07 02][11]{clearline}[09 02 {e(l_0xc6bdab)} {e(l_0xc6bd9d)}]" goto(l_0xc6bd9d)
+
+l_0xc6bd9d:
+    "@YOU DON'T WANT TO rest?" end
+
+l_0xc6bdab:
+    call(data_45.l_0xc91693) "[1F 21 2F][1F E5 FF]{unset(flag 383)}{window_open(1)}@TAKE CARE.  COME BACK AGAIN.{wait}{window_closeall}[1F E8 FF]" eob
+
+l_0xc6bdd2:
+    eob
+
+l_0xc6bdd3:
+    "@YOU " call(data_33.l_0xc7e758) " DON'T LOOK VERY bright.{pause(15)}  Let ME explain." next
+    "@THESE stones ARE making A pattern.{pause(20)}  IT'S called Stonehenge." next
+    "@UFO'S often visit HERE." next
+    "@YOU MUST HAVE seen IT ON TV OR read ABOUT IT IN THE tabloids." next
+    "@Yes,{pause(15)} THAT Stonehenge." end
+
+l_0xc6be74:
+    "[06 C0 00 {e(data_32.l_0xc7c588)}][19 10 01]{result_is(1)}[1B 02 {e(data_22.l_0xc690a6)}]{counter(1)}" call(data_33.l_0xc7dc7f) "[1B 03 {e(data_22.l_0xc690a6)}]{music(155)}@YOU finally GOT HERE." next
+    "@THIS IS THE fourth <YOUR Sanctuary> location.{pause(20)}  BUT IT'S mine NOW." next
+    "@TAKE IT FROM ME,{pause(30)} IF YOU dare...[03]" call(data_21.l_0xc68417) "[1B 03 {e(data_21.l_0xc683de)}][1F 1E A4 02 08]{pause(120)}{set(flag 192)}" eob goto(l_0xc6bef9)
+
+l_0xc6bef9:
+    "@(THERE'S NO response.)" end
+
+l_0xc6bf0c:
+    "@I EXPECTED THERE TO BE ABOUT A seven percent CHANCE THAT YOU WOULD rescue ME." next
+    "@I JUST thought IT WAS A GOOD opportunity TO meet MR. SATURN." next
+    "@I ALSO GOT TO meet Dr. Andonuts...{pause(20)}  SEE YOU." next
+    "{pause(60)}" linebreak
+    "{pause(60)}" linebreak
+    "@WHAT?" next
+    "@YOU'RE LOOKING FOR THE book <Overcoming Shyness>?" next
+    "@I returned IT TO THE ONETT library." next
+    "@PLEASE USE THE book TO HELP THE shy Tenda tribe." next
+    "@...ANYWAY,{pause(15)} because I knew YOU, I HAD AN incredible experience... wow!" next
+    "@I WAS kidnapped BY SOME OF Giygas' toadies!{wait}{unset(flag 766)}" eob
+
+l_0xc6c035:
+    "{font_saturn}@Kidnapped.  HAPPY." next
+    "@Rescued.{isset(flag 644)}[1B 02 {e(l_0xc6c059)}]" end
+
+l_0xc6c059:
+    next
+    "@I GIVE YOU ribbon." next
+    "{font_normal}[1D 03 FF][1B 02 {e(l_0xc6c081)}][1D 0E 00 DC]" call(data_33.l_0xc7dccf) "{wait}{set(flag 644)}" eob
+
+l_0xc6c081:
+    "@TOO MUCH." next
+    "@...CAN'T CARRY ALL.{wait}{font_normal}" eob
+
+l_0xc6c099:
+    "{counter(3)}" call(data_33.l_0xc7dc7f) "[1B 03 {e(l_0xc6c168)}]@[1C 02 03], [1C 02 03] BUDDY!" next
+    "@OH ME, OH MY..." next
+    "@YOU... came TO rescue ME!{pause(15)}  Pal!" linebreak
+    "{counter(1)}" call(data_33.l_0xc7dc7f) "[1B 02 {e(l_0xc6c107)}]{counter(4)}" call(data_33.l_0xc7dc7f) "[1B 02 {e(l_0xc6c129)}]{counter(2)}" call(data_33.l_0xc7dc7f) "[1B 02 {e(l_0xc6c118)}]" end
+
+l_0xc6c107:
+    next
+    "@...OH, [1C 02 01]?" goto(l_0xc6c13a)
+
+l_0xc6c118:
+    next
+    "@...OH, [1C 02 02]?" goto(l_0xc6c13a)
+
+l_0xc6c129:
+    next
+    "@...OH, [1C 02 04]?" goto(l_0xc6c13a)
+
+l_0xc6c13a:
+    next
+    "@I'M Tony." next
+    "@I'M [1C 02 03]'S best FRIEND.{pause(20)}  I'VE known him FOR THE longest TIME." end
+
+l_0xc6c168:
+    "@Where'S [1C 02 03]?" next
+    "[19 10 01]{swap}@[1C 02 00], YOU'VE altered [1C 02 03]'S destiny." next
+    "@Bring BACK [1C 02 03]!" next
+    "@Bring BACK MY friendship WITH [1C 02 03]!!{wait} [1C 01 34] [1C 01 34]!" next
+    eob goto(l_0xc6c1c3)
+
+l_0xc6c1c3:
+    "@I WAS scared, BUT I knew I'D BE saved IF I courageously" next
+    "@JUST sat HERE AND waited long ENOUGH..." next
+    "@THAT'S WHAT I thought, BUT I began TO lose hope..." next
+    "@I'M SO GLAD YOU saved ME AFTER ALL." end
+
+l_0xc6c236:
+    "@I WAS kidnapped WHILE milkin' A cow ON m' farm." next
+    "@I didn'T THINK they'D git A ransom BY kidnappin' LITTLE ol' ME." end
+
+l_0xc6c287:
+    "@THIS IS THE happiest moment OF MY life." next
+    "@NO matter WHAT happens I WILL live, live, live ten THOUSAND years." next
+    "@THANKS FOR ALL THAT YOU'VE done." end
+
+l_0xc6c2db:
+    "[06 34 00 {e(l_0xc6c38c)}][06 13 01 {e(l_0xc6c377)}]@I heard THAT THE wind IS ALWAYS blowing WHEN Tessie APPEARS." next
+    "@Ahh Choo!" next
+    "@I FEEL LIKE I'M catching A cold." end
+
+l_0xc6c334:
+    "@Boo hoo hoo." linebreak
+    "  Te Te Te Tessie!" next
+    "@I'M fogging UP MY binoculars!" linebreak
+    "  Boo hoo hoo!" end
+
+l_0xc6c377:
+    "@I wonder WHAT Tessie thinks OF ME?" end
+
+l_0xc6c38c:
+    "@Sebastian, chum,{pause(15)} WAS kidnapped!" end
+
+l_0xc6c3a9:
+    "[06 34 00 {e(l_0xc6c40b)}][06 13 01 {e(l_0xc6c3ea)}]@Tessie MAY unexpectedly BE living IN THE woods." next
+    "@I personally THINK SO." end
+
+l_0xc6c3ea:
+    "@Tessie appeared AGAIN TODAY AND smiled AT ME." end
+
+l_0xc6c40b:
+    "@...IT'S SO shocking...{pause(20)}  He WAS such A GREAT GUY..." end
+
+l_0xc6c42c:
+    "@I heard A creature called Tessie lives IN THE southern lake..." next
+    "@I DON'T believe IT!{pause(20)}  I THINK SOMEONE made A model AND placed IT IN THE lake." end
+

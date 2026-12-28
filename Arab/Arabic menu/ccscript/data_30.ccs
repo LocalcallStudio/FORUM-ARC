@@ -1,0 +1,390 @@
+/*
+ * EarthBound Text Dump
+ * TIME: 18:05:00 - 09/08/2026
+ * Generated using CCScriptWriter.
+ */
+
+command e(label) "{long label}"
+
+// Text Data
+l_0xc78033:
+    "[1F 15 52 00 C5 01 01] {window_open(1)}[06 47 00 {e(l_0xc78166)}][1D 15 02 00]{swap}@Yep, THIS IS THE bus TO Threed," next
+    "@BUT, ...I'M NOT SURE IF WE CAN GET THERE OR NOT.{pause(15)}  THE fare IS $[1C 0A 00 00 00 00]." next
+    "@...DO YOU WANT TO GO?" linebreak
+    "[19 02]Yes[02][19 02]NO[02][1C 07 02]{open_wallet}[11]{clearline}[09 02 {e(l_0xc780f7)} {e(l_0xc780b2)}]" goto(l_0xc780b2)
+
+l_0xc780b2:
+    "@...Yep, I personally THINK IT'S BETTER IF YOU DON'T GO." next
+    "@...I'M ALSO NOT REAL CONFIDENT ABOUT getting THERE.{wait}{window_closeall}[1F 1F 52 00 06]" eob
+
+l_0xc780f7:
+    "[1D 14 00 00 00 00][1B 03 {e(l_0xc7814b)}]{sound(118)}{pause(1)}[1D 09 00 00]{open_wallet}@OKAY.{pause(20)}  LET'S GIVE IT A shot." next
+    "@...I HAVE A feeling THIS COULD GET ugly, THOUGH.[03]{window_closeall}[1F 1F 52 00 06]" goto(data_29.l_0xc78000)
+
+l_0xc7814b:
+    "@...I CAN'T let YOU ON IF YOU DON'T PAY.{wait}{window_closeall}[1F 1F 52 00 06]" eob
+
+l_0xc78166:
+    "[1D 15 02 00]{swap}@...THIS bus GOES TO Fourside via Threed." next
+    "@IF YOU DON'T PAY $[1C 0A 00 00 00 00] FOR THE fare, I CAN'T TAKE YOU THERE." next
+    "@...DO YOU WANT TO GO?" linebreak
+    "[19 02]Yes[02] [19 02]NO[02][1C 07 02]{open_wallet}[11]{clearline}[09 02 {e(l_0xc78208)} {e(l_0xc781ce)}]" goto(l_0xc781ce)
+
+l_0xc781ce:
+    "@...IF YOU DON'T HAVE ANY MONEY,{pause(15)} YOU SHOULD stroll AROUND." next
+    "@Besides, walking IS GOOD FOR YOU...{wait}{window_closeall}[1F 1F 52 00 06]" eob
+
+l_0xc78208:
+    "[1D 14 00 00 00 00][1B 03 {e(l_0xc78240)}]{sound(118)}[1D 09 00 00]{open_wallet}@...WELL,{pause(15)} hop aboard THEN!{wait}{window_closeall}[1F 1F 52 00 06]" goto(data_29.l_0xc78000)
+
+l_0xc7823f:
+    eob
+
+l_0xc78240:
+    "@...IF YOU DON'T HAVE ANY MONEY,{pause(15)} YOU SHOULD stroll AROUND." next
+    "@Besides,{pause(15)} walking IS GOOD FOR YOU...{wait}{window_closeall}[1F 1F 52 00 06]" eob
+
+l_0xc7827c:
+    "{set(flag 313)}[1F ED][1F 15 CD 00 43 00 FF][1F 21 3C][1F EF CD 00]" eob
+
+l_0xc78290:
+    "[1F ED][1F 07 05]{pause(30)}[1F 15 CD 00 44 00 FF][1F 21 3D][1F EF CD 00]{unset(flag 313)}" eob
+
+l_0xc782a9:
+    "[1F ED][1F 15 CD 00 46 00 FF][1F 21 3F][1F EF CD 00]{unset(flag 313)}" eob
+
+l_0xc782bd:
+    "[1F 15 52 00 C6 01 01] {window_open(1)}@...THIS bus continues ON TO Fourside." next
+    "@DO YOU WANT TO GET OFF HERE?" linebreak
+    "[19 02]Yes[02] [19 02]NO[02][1C 07 02][11]{clearline}[09 02 {e(l_0xc78323)} {e(l_0xc78306)}]" goto(l_0xc78306)
+
+l_0xc78306:
+    "{window_closeall}[1F 1F 52 00 06]   [1F E7 CD 00]{unset(flag 71)}[1F F2 CD 00 CF 00]{pause(1)}[1F EF CD 00]" eob
+
+l_0xc78323:
+    "{window_closeall}[1F 1F 52 00 06]   [1F 15 6A 00 48 00 01]{pause(1)}[1F EF 6A 00][1F EC FF 01][1F E8 FF][1F 61]{unset(flag 534)}{music_resume}[1F ED][1F E5 FF][1F EA CD 00][1F 61]{unset(flag 11)}[1F 41 06][1F 15 B9 01 0A 03 01]" eob
+
+l_0xc78360:
+    "[1F 15 6A 00 48 00 01]{pause(1)}[1F EF 6A 00][1F EC FF 01][1F E8 FF][1F 61]{unset(flag 534)}{music_resume}[1F ED][1F E5 FF][1F EA CD 00][1F 61]{unset(flag 11)}[1F 41 06][1F 15 B9 01 0A 03 01]" eob
+
+l_0xc78394:
+    "{window_open(1)}@(FOR SOME reason,{pause(15)} THE bus returned TO Twoson.)[03]{window_closeall}{pause(30)}" newline
+    "[1F 15 52 00 C5 01 01] {window_open(1)}@...Yep!{pause(20)}  JUST LIKE I thought..." next
+    "@...OKAY,{pause(15)} I'M starting TO GET THE creeps..." next
+    "@WE'RE GOING BACK TO THE bus station." next
+    "@DO YOU WANT TO GET OFF HERE?" linebreak
+    "[19 02]Yes[02] [19 02]NO[02][1C 07 02][11]{clearline}[09 02 {e(l_0xc78442)} {e(l_0xc78433)}]" goto(l_0xc78433)
+
+l_0xc78433:
+    "{window_closeall}[1F 1F 52 00 06] [1F F2 CD 00 45 00]" eob
+
+l_0xc78442:
+    "{window_closeall}[1F 1F 52 00 06] [1F 15 6A 00 48 00 01]{pause(1)}[1F EF 6A 00][1F EC FF 01][1F E8 FF][1F 61]{unset(flag 534)}{music_resume}[1F ED][1F E5 FF][1F EA CD 00][1F 61]{unset(flag 11)}[1F 41 06][1F 15 B9 01 0A 03 01]" eob
+
+l_0xc7847e:
+    "[1F 15 52 00 C5 01 01] {window_open(1)}[06 D7 00 {e(l_0xc784ac)}]@Finally,{pause(15)} THE bus CAN MAKE ITS FULL RUN." next
+    goto(l_0xc784ac)
+
+l_0xc784ac:
+    "[1D 15 02 00]{swap}@TO Twoson,{pause(15)} IT'S GOING TO cost $[1C 0A 00 00 00 00]" call(l_0xc78569) "." next
+    "@DO YOU WANT TO GO?" linebreak
+    call(data_33.l_0xc7dd4d) "[11]{clearline}[09 02 {e(l_0xc784ee)} {e(l_0xc78926)}]" goto(l_0xc78926)
+
+l_0xc784ee:
+    "[1D 14 00 00 00 00][1B 03 {e(l_0xc7854a)}][1D 09 00 00]{open_wallet}{sound(118)}{set(flag 11)}[1F 41 05][1F 15 B9 01 09 03 01]@Ok, WE'RE OFF![03]{window_closeall}[1F 1F 52 00 06][1F 15 6A 00 49 00 01]{pause(1)}[1F EF 6A 00][1F E8 FF][1F 61]" goto(l_0xc78536)
+
+l_0xc78536:
+    "[1F F2 CD 00 CB 00][1F EB FF 06]{set(flag 534)}{music_resume}[1F EF CD 00]" eob
+
+l_0xc7854a:
+    "@I CAN'T DO MUCH FOR YOU IF YOU DON'T HAVE ANY MONEY...{wait}{window_closeall}[1F 1F 52 00 06]" eob
+
+l_0xc78569:
+    "{store_registers}[19 10 02][1D 0D 00 01 02][1B 03 {e(l_0xc78592)}][19 10 02][1D 0D 00 01 03][1B 03 {e(l_0xc78592)}] FOR THE lot OF YOU{load_registers}" eob goto(l_0xc78592)
+
+l_0xc78592:
+    "{load_registers}" eob
+
+l_0xc78595:
+    "{set(flag 316)}[1F ED][1F 15 CD 00 CC 00 FF][1F 21 3E][1F EF CD 00]" eob
+
+l_0xc785a9:
+    "[1F ED][1F 15 CD 00 CD 00 FF][1F 21 3D][1F EF CD 00]{unset(flag 316)}" eob
+
+l_0xc785bd:
+    "[1F 15 6A 00 48 00 01]{pause(1)}[1F EF 6A 00][1F EC FF 01][1F E8 FF][1F 61]{unset(flag 534)}{music_resume}[1F ED][1F E5 FF][1F EA CD 00][1F 61]{unset(flag 11)}[1F 41 06][1F 15 B9 01 0A 03 01]" eob
+
+l_0xc785f1:
+    "@(Due TO traffic jams,{pause(15)} bus service HAS BEEN temporarily suspended.)" end
+
+l_0xc78628:
+    "{isset(flag 136)}[1B 02 {e(l_0xc785f1)}]" call(data_15.l_0xc5ff21) "[1B 03 {e(data_15.l_0xc5ff4e)}][19 10 01]{rtoarg}@([1C 02 00] checked THE bus schedule." next
+    "[06 0A 00 {e(data_15.l_0xc5fdca)}]@IT LOOKS LIKE THE next bus WILL COME PRETTY soon.)[03]{window_closeall}[1F 15 CD 00 D9 00 01][1F 61]  {set(flag 10)}[02][1F 15 52 00 C5 01 01] {window_open(1)}[1D 15 02 00]{swap}@TO Threed, IT'S GOING TO cost $[1C 0A 00 00 00 00]" call(l_0xc78569) "." next
+    "@DO YOU WANT TO GO?" linebreak
+    "[19 02]Yes[02] [19 02]NO[02][1D 15 02 00]{swap}" call(data_33.l_0xc7dd4d) "[11]{clearline}[09 02 {e(l_0xc786e7)} {e(l_0xc78926)}]" goto(l_0xc78926)
+
+l_0xc786e7:
+    "[1D 14 00 00 00 00][1B 03 {e(l_0xc7854a)}][1D 09 00 00]{sound(118)}{open_wallet}{set(flag 11)}[1F 41 05][1F 15 B9 01 09 03 01]@OKAY,{pause(15)} WE'RE OFF![03]{window_closeall}[1F 1F 52 00 06]   [1F 15 6A 00 49 00 01]{pause(1)}[1F EF 6A 00][1F E8 FF][1F 61]" goto(l_0xc78734)
+
+l_0xc78734:
+    "[1F F2 CD 00 DA 00][1F EB FF 06]{set(flag 534)}{music_resume}[1F EF CD 00]" eob
+
+l_0xc78748:
+    "{isset(flag 136)}[1B 02 {e(l_0xc785f1)}]" call(data_15.l_0xc5ff30) "[1B 03 {e(data_15.l_0xc5ff4e)}][19 10 01]{rtoarg}@([1C 02 00] checked THE bus schedule." next
+    "[06 0A 00 {e(data_15.l_0xc5fdca)}]@IT LOOKS LIKE THE next bus WILL COME PRETTY soon.)[03]{window_closeall}[1F 15 CD 00 DB 00 01][1F 61]  {set(flag 10)}[02][1F 15 52 00 C6 01 01] {window_open(1)}[1D 15 02 00]{swap}@THIS bus GOES TO Fourside." next
+    "@I CAN'T let YOU ON IF YOU DON'T PAY $[1C 0A 00 00 00 00] FOR THE fare." next
+    "@DO YOU WANT TO GO?" linebreak
+    call(data_33.l_0xc7dd4d) "[11]{clearline}[09 02 {e(l_0xc78806)} {e(l_0xc781ce)}]" goto(l_0xc781ce)
+
+l_0xc78806:
+    "[1D 14 00 00 00 00][1B 03 {e(l_0xc78240)}][1D 09 00 00]{open_wallet}{sound(118)}{set(flag 11)}[1F 41 05][1F 15 B9 01 09 03 01]@Ok,{pause(15)} WE'RE OFF![03]{window_closeall}[1F 1F 52 00 06]   [1F 15 6A 00 49 00 01]{pause(1)}[1F EF 6A 00][1F E8 FF][1F 61]" goto(l_0xc78852)
+
+l_0xc78852:
+    "[1F F2 CD 00 DC 00][1F EB FF 06]{set(flag 534)}{music_resume}[1F EF CD 00]" eob
+
+l_0xc78866:
+    "[1F 15 52 00 C6 01 01] {window_open(1)}[1D 15 02 00]{swap}@THIS bus GOES TO Fourside." next
+    "@I CAN'T let YOU ON IF YOU DON'T PAY $[1C 0A 00 00 00 00] FOR THE fare." next
+    "@DO YOU WANT TO GO?" linebreak
+    call(data_33.l_0xc7dd4d) "[11]{clearline}[09 02 {e(l_0xc788c3)} {e(l_0xc781ce)}]" goto(l_0xc781ce)
+
+l_0xc788c3:
+    "[1D 14 00 00 00 00][1B 03 {e(l_0xc78240)}][1D 09 00 00]{open_wallet}{sound(118)}@Ok,{pause(15)} WE'RE OFF![03]{window_closeall}[1F 1F 52 00 06]   {set(flag 11)}[1F 41 05][1F 15 B9 01 09 03 01][1F 15 6A 00 49 00 01]{pause(1)}[1F EF 6A 00][1F E8 FF][1F 61]{unset(flag 71)}[1F F2 CD 00 CF 00][1F EB FF 06]{set(flag 534)}{music_resume}[1F EF CD 00]" eob
+
+l_0xc78926:
+    "@OH...{pause(5)} OKAY...{pause(15)} SEE YOU!{wait}{window_closeall}[1F 1F 52 00 06]   " eob
+
+l_0xc78943:
+    "{set(flag 71)}[1F ED][1F 15 CD 00 D0 00 FF][1F 21 46][1F EF CD 00]" eob
+
+l_0xc78957:
+    "[1F ED][1F 15 CD 00 D1 00 FF][1F 21 CE][1F EF CD 00]" eob
+
+l_0xc78968:
+    "[1F ED][1F 15 CD 00 D2 00 FF][1F 21 CF][1F EF CD 00]" eob
+
+l_0xc78979:
+    "[1F ED][1F 15 CD 00 D3 00 FF][1F 21 48][1F EF CD 00][1F 61][1F E7 CD 00] [1F 15 52 00 C6 01 01] {window_open(1)}@THIS bus GOES TO Fourside." next
+    "@DO YOU WANT TO GET OFF HERE?" linebreak
+    "[19 02]Yes[02] [19 02]NO[02][1C 07 02][11]{clearline}[09 02 {e(l_0xc789de)} {e(l_0xc789d0)}]" goto(l_0xc789d0)
+
+l_0xc789d0:
+    "{window_closeall}[1F 1F 52 00 06]   " goto(l_0xc78852)
+
+l_0xc789de:
+    "{window_closeall}[1F 1F 52 00 06]   {unset(flag 534)}{music_resume}[1F 15 6A 00 47 00 01]{pause(1)}[1F EF 6A 00][1F E8 FF][1F EC FF 01][1F 61][1F ED][1F E5 FF][1F EA CD 00][1F 61]{unset(flag 11)}[1F 41 06][1F 15 B9 01 0A 03 01]" eob
+
+l_0xc78a1b:
+    "[1F ED][1F 15 CD 00 D4 00 FF][1F 21 4A][1F EF CD 00]" eob
+
+l_0xc78a2c:
+    "[1F ED][1F 15 CD 00 D5 00 FF][1F 21 D0][1F EF CD 00]" eob
+
+l_0xc78a3d:
+    "[1F ED][1F 15 CD 00 D6 00 FF][1F 21 D1][1F EF CD 00]" eob
+
+l_0xc78a4e:
+    "[1F ED][1F 15 CD 00 D7 00 FF][1F 21 4C][1F EF CD 00]" eob
+
+l_0xc78a5f:
+    "[1F 15 6A 00 47 00 01]{pause(1)}[1F EF 6A 00][1F EC FF 01][1F E8 FF][1F 61]{unset(flag 534)}{music_resume}[1F ED][1F E5 FF][1F EA CD 00][1F 61]" call(data_50.l_0xc99c53) "{unset(flag 11)}[1F 41 06][1F 15 B9 01 0A 03 01]{set(flag 214)}{unset(flag 590)}" eob
+
+l_0xc78a9e:
+    call(data_15.l_0xc5ff3f) "[1B 03 {e(data_15.l_0xc5ff4e)}][19 10 01]{rtoarg}@([1C 02 00] checked THE bus schedule." next
+    "[06 0A 00 {e(data_15.l_0xc5fdca)}]@IT LOOKS LIKE THE next bus WILL COME soon.)[03]{window_closeall}[1F 15 CD 00 C7 01 01][1F 61]  {set(flag 10)}[02][1F 15 52 00 C5 01 01] {window_open(1)}@THIS bus GOES TO Twoson via Threed." next
+    "[1D 15 02 00]{swap}@IT IS GOING TO cost $[1C 0A 00 00 00 00]" call(l_0xc78569) "." next
+    "@DO YOU WANT TO GO?" linebreak
+    call(data_33.l_0xc7dd4d) "[11]{clearline}[09 02 {e(l_0xc78b4e)} {e(l_0xc78926)}]" goto(l_0xc78926)
+
+l_0xc78b4e:
+    "[1D 14 00 00 00 00][1B 03 {e(l_0xc7854a)}][1D 09 00 00]{open_wallet}{sound(118)}@Ok,{pause(15)} WE'RE OFF![03]{window_closeall}[1F 1F 52 00 06]   {set(flag 11)}  [1F 41 05][1F 15 B9 01 09 03 01][1F 15 6A 00 49 00 01]{pause(1)}[1F EF 6A 00][1F E8 FF][1F 61]  {set(flag 534)}{music_resume}[1F F2 CD 00 C8 01] [1F EB FF 06][1F EF CD 00][1F 61]  [1F ED][1F E5 FF][1F 15 CD 00 C9 01 FF] [1F 21 4B] [1F EF CD 00][1F E8 FF][1F 61]  [1F ED][1F E5 FF][1F 15 CD 00 CA 01 FF] [1F 21 D2] [1F EF CD 00][1F E8 FF][1F 61]  [1F ED][1F E5 FF][1F 15 CD 00 CB 01 FF] [1F 21 D3] [1F EF CD 00][1F E8 FF][1F 61]  [1F ED][1F E5 FF][1F 15 CD 00 CC 01 FF] [1F 21 49]   [1F EF CD 00][1F E8 FF][1F 61]  [1F E7 CD 00][1F 15 52 00 C5 01 01] {window_open(1)}@THIS bus continues ON TO Twoson." next
+    "@DO YOU WANT TO GET OFF HERE?" linebreak
+    "[19 02]Yes[02] [19 02]NO[02][1C 07 02][11]{clearline}[09 02 {e(l_0xc78c7f)} {e(l_0xc78c71)}]" goto(l_0xc78c71)
+
+l_0xc78c71:
+    "{window_closeall}[1F 1F 52 00 06]   " goto(l_0xc78734)
+
+l_0xc78c7f:
+    "{window_closeall}[1F 1F 52 00 06]   {unset(flag 534)}{music_resume}[1F 15 6A 00 47 00 01]  {pause(1)}[1F EF 6A 00][1F E8 FF][1F EC FF 01][1F 61][1F ED][1F E5 FF][1F EA CD 00][1F 61]{unset(flag 11)}  [1F 41 06][1F 15 B9 01 0A 03 01]" eob
+
+l_0xc78cc0:
+    "[1F ED][1F 15 CD 00 CD 01 FF] [1F 21 47]   [1F EF CD 00][1F E8 FF][1F 61]  [1F ED][1F E5 FF][1F 15 CD 00 CE 01 FF] [1F 21 D4]   [1F EF CD 00][1F E8 FF][1F 61]  [1F ED][1F E5 FF][1F 15 CD 00 CF 01 FF] [1F 21 D5]   [1F EF CD 00][1F E8 FF][1F 61]  [1F ED][1F E5 FF][1F 15 CD 00 D0 01 FF] [1F 21 45]   [1F EF CD 00][1F E8 FF][1F 61]  [1F ED][1F E5 FF][1F E7 CD 00] [1F 15 52 00 C5 01 01] {window_open(1)}@THIS bus continues ON TO Twoson." next
+    "@DO YOU WANT TO GET OFF HERE?" linebreak
+    "[19 02]Yes[02] [19 02]NO[02][1C 07 02][11]{clearline}[09 02 {e(l_0xc78d8f)} {e(l_0xc78d81)}]" goto(l_0xc78d81)
+
+l_0xc78d81:
+    "{window_closeall}[1F 1F 52 00 06]   " goto(l_0xc78536)
+
+l_0xc78d8f:
+    "{window_closeall}[1F 1F 52 00 06]   {unset(flag 534)}{music_resume}[1F 15 6A 00 47 00 01]  {pause(1)}[1F EF 6A 00][1F E8 FF][1F EC FF 01][1F 61][1F ED][1F E5 FF][1F EA CD 00][1F 61]{unset(flag 11)}  [1F 41 06][1F 15 B9 01 0A 03 01]" eob
+
+l_0xc78dd0:
+    "@IT IS GOING TO cost $[1C 0A 00 00 00 00]" call(l_0xc78569) "." next
+    "@DO YOU WANT TO GO?" linebreak
+    call(data_33.l_0xc7dd4d) "[11]{clearline}[09 02 {e(l_0xc78e20)} {e(l_0xc78dff)}]" goto(l_0xc78dff)
+
+l_0xc78dff:
+    "@OH...{pause(15)} OKAY...{pause(15)} SEE YOU!" goto(l_0xc78e11)
+
+l_0xc78e11:
+    "{wait}{counter(1)}{ctoarg}{swap}{window_closeall}[1F 1F 52 00 06]" eob
+
+l_0xc78e20:
+    "[1D 14 00 00 00 00][1B 03 {e(l_0xc78e49)}][1D 09 00 00]{open_wallet}@Ok,{pause(15)} WE'RE OFF!{wait}{window_closeall}[1F 1F 52 00 06]" eob
+
+l_0xc78e49:
+    "@I CAN'T let YOU ON IF YOU DON'T PAY." goto(l_0xc78e11)
+
+l_0xc78e60:
+    "@I CAN'T let YOU ON IF YOU DON'T PAY $[1C 0A 00 00 00 00] FOR THE fare." next
+    "@DO YOU WANT TO GO?" linebreak
+    call(data_33.l_0xc7dd4d) "[11]{clearline}[09 02 {e(l_0xc78ed8)} {e(l_0xc78e98)}]" goto(l_0xc78e98)
+
+l_0xc78e98:
+    "@IF YOU DON'T HAVE ANY MONEY, YOU SHOULD JUST stroll AROUND." next
+    "@Besides,{pause(15)} walking IS GOOD FOR YOU.{counter(1)}{ctoarg}{swap}{wait}{window_closeall}[1F 1F 52 00 06]" eob
+
+l_0xc78ed8:
+    "[1D 14 00 00 00 00][1B 03 {e(l_0xc78e98)}][1D 09 00 00]{open_wallet}{sound(118)}@OKAY,{pause(15)} LET'S GIVE IT A shot!{wait}{window_closeall}[1F 1F 52 00 06]{counter(0)}{ctoarg}{swap}" eob
+
+l_0xc78f12:
+    "{window_open(1)}{sound(96)}@Woooo!{pause(20)}  Wooo!{pause(15)}  Wooooooo!" next
+    "@(GO BACK!{pause(15)}  GO BACK!)[03]{window_closeall}" eob
+
+l_0xc78f4a:
+    "{window_open(1)}{sound(96)}@Woooo!{pause(20)}  Wooo!{pause(15)}  Wooooooo!" next
+    "@(GO BACK!{pause(15)}  GO BACK!)[03]{window_closeall}[1F 15 31 01 5B 00 01][1F 15 31 01 5C 00 01][1F 61][06 38 01 {e(l_0xc78fb1)}][1F 21 0F][1F 15 6A 00 5D 00 01][1F EF 6A 00][1F E8 FF][1F 61][1F ED]{unset(flag 315)}" eob
+
+l_0xc78fb1:
+    "[1F 21 12][1F 15 6A 00 5D 00 01][1F EF 6A 00][1F E8 FF][1F 61][1F ED]{unset(flag 312)}" eob
+
+l_0xc78fca:
+    "{window_open(1)}{sound(96)}@Woooo!{pause(20)}  Wooo!{pause(15)}  Wooooooo!" next
+    "@(GO BACK!{pause(15)}  GO BACK!)[03]{window_closeall}[1F 15 31 01 63 00 01][1F 15 31 01 64 00 01][1F 61][1F 21 10][1F 15 6A 00 5D 00 01][1F EF 6A 00][1F E9 FF 00][1F 61][1F ED]" eob
+
+l_0xc79028:
+    "[1F F1 DE 00 65 00][1F 61]{set(flag 4)}" eob
+
+l_0xc79034:
+    "[1F F1 DE 00 5C 02]" eob
+
+l_0xc7903b:
+    "{window_closeall}[1F F1 D9 00 88 00][1F 61][1F E6 D9 00][19 10 01][19 22 00 02 D9 00][1F 13 00 00]{window_open(1)}[02][1F 1A A4 01 03]{pause(60)}[1F 1B A4 01][1F E9 A4 01][1F 61][1F E6 A4 01]{window_open(1)}" goto(data_49.l_0xc9894e)
+
+l_0xc79077:
+    "{window_closeall}" eob
+
+l_0xc7907a:
+    "[1F F1 A4 01 0C 00]" eob
+
+l_0xc79081:
+    "[1F F1 A4 01 87 00]" eob
+
+l_0xc79088:
+    "@(FOR SOME weird reason," next
+    "@A pencil-SHAPED IRON statue IS blocking THE path.)" end
+
+l_0xc790c4:
+    call(data_33.l_0xc7dd2c) "{result_is(184)}[1B 02 {e(data_32.l_0xc7c6f1)}]" call(l_0xc7911e) "[1F 1E C2 01 0A]{window_closeall}{set(flag 284)}{set(flag 482)}" eob
+
+l_0xc790e4:
+    call(data_33.l_0xc7dd2c) "{result_is(184)}[1B 02 {e(data_32.l_0xc7c6f1)}]" call(l_0xc7911e) "[1F 1E 3B 03 0A]{window_closeall}{set(flag 516)}" eob
+
+l_0xc79101:
+    call(data_33.l_0xc7dd2c) "{result_is(184)}[1B 02 {e(data_32.l_0xc7c6f1)}]" call(l_0xc7911e) "[1F 1E 85 02 0A]{window_closeall}{set(flag 609)}" eob
+
+l_0xc7911e:
+    "[19 10 01]{rtoarg}@[1C 02 00] used THE Pencil Eraser." next
+    "@FOR SOME weird reason, THE IRON pencil statue" linebreak
+    "  WAS erased![03]{sound(33)}" eob goto(l_0xc7916c)
+
+l_0xc7916c:
+    "{music(115)}{pause(60)}{wait}[1F 01 00]{sound(11)}{window_open(1)}@HELLO... THIS IS THE Apple KID." next
+    "@I'VE JUST finished WORK ON THIS GREAT invention!" next
+    "@GET over HERE AS fast AS YOU CAN!{pause(20)}  THIS THING IS SO{pause(5)}o{pause(5)}o{pause(5)}o{pause(15)} cool!" next
+    "@SEE YOU soon!{pause(15)}  Slam!{pause(20)}" linebreak
+    "  Beeeep...{wait}{window_closeall}{sound(11)}{set(flag 42)}{set(flag 339)}{set(flag 341)}{music_resume}" eob
+
+l_0xc79211:
+    "[1F F1 E2 00 78 00][1F 61]" eob
+
+l_0xc7921a:
+    "[1F F1 E2 00 79 00][1F 61]" eob
+
+l_0xc79223:
+    "[1F E5 FF][1F 07 03]{window_closeall}[1F 15 6A 00 64 01 01][1F 61]" call(l_0xc7930c) "[1F 15 3C 01 65 01 01][1F 15 6A 00 63 01 01] [1F E4 6A 00 02][1F 15 11 01 69 01 01][1F 15 11 01 6A 01 01][1F 15 5A 01 66 01 01] [1F 15 BA 00 67 01 01]       [1F 15 B9 00 6B 01 01]   [1F 15 BB 00 6C 01 01]       {pause(1)}[1F EF 6A 00]{pause(1)}" eob
+
+l_0xc79287:
+    "{music(76)}[1F E8 FF][1F F2 5A 01 72 01][1F F2 BA 00 72 01][1F F2 B9 00 72 01][1F F2 BB 00 73 01]{pause(80)}[1F 15 95 00 6D 01 01]   [1F 15 96 00 70 01 01] [1F 61][1F 15 B8 00 6F 01 01] [1F 15 B2 01 6E 01 01] [1F 61]                                              [1F F2 3C 01 71 01]{music_resume}" eob
+
+l_0xc792dc:
+    "[1F ED][1F 1F 6A 00 06][1F 1F 5A 01 06][1F 1F BA 00 06][1F 1F B9 00 06][1F 1F BB 00 06][1F 1F 11 01 06]{pause(1)}[1F 1F 11 01 06]{unset(flag 751)}[1F 21 E6]{pause(1)}" eob
+
+l_0xc7930c:
+    "{window_open(1)}@Yeah!{pause(20)}  THAT'S RIGHT!" next
+    "@Tonight,{pause(15)} YOU GOT THE Chaos Theater'S Soul Men comin' AT YA!" next
+    "@Rockin' AND rollin' live ON THIS HERE stage FOR A limited TIME only!" next
+    "@THE WORLD'S greatest Bluesmen," next
+    "@THE Runaway FIVE!{pause(20)}  AND HERE they COME!{pause(15)}  OH yeah!{pause(10)}  Baby![03]{window_closeall}" eob
+
+l_0xc793be:
+    "@A young fan LIKE YOU REALLLY gets INTO THE Runaway FIVE'S music?" next
+    "@Wow,{pause(15)} I'M impressed!" end
+
+l_0xc793f3:
+    "[06 3F 01 {e(l_0xc79413)}]@Seeing THE Runaway FIVE ON stage IS MY life..." end
+
+l_0xc79413:
+    "@THE Runaway FIVE ARE SO sexy!{pause(20)}  MY husband definitely IS..." next
+    "@IN NEED OF SOME HELP IN THAT area!" end
+
+l_0xc7944e:
+    "[06 3F 01 {e(l_0xc79489)}]@WHEN I sit close TO THE stage," next
+    "@sometimes I GET SWEAT OR spit ON ME FROM THE Runaway FIVE." end
+
+l_0xc79489:
+    "@OH,{pause(15)} THAT WAS almost TOO MUCH!" end
+
+l_0xc7949e:
+    "{unset(flag 2)}{unset(flag 3)}[1F E9 B7 01][1F 61][1F E6 B7 01]{window_open(1)}" goto(l_0xc794b1)
+
+l_0xc794b1:
+    "@HEY [1C 02 01]!{pause(20)}  YOU'RE JUST HERE TO bother ME, AREN'T YOU." next
+    "@YOU CAN call ME Master Pokey," next
+    "@SINCE MR. Carpainter made ME AN important person IN HAPPY-Happyism." next
+    "@YOU SHOULD join US,{pause(15)} BUT I KNOW YOU WON'T...{pause(15)} I'M GLAD I joined..." next
+    "@I'M NOT GOING TO fight YOU,{pause(15)} BUT THESE GUYS WILL...{pause(15)} LATER potater...[03]{window_closeall}{unset(flag 11)}{unset(flag 45)}[1F E9 B7 01][1F 61][1F F1 B8 01 12 01][1F F1 B9 01 13 01][1F F1 BA 01 14 01][1F 61][1F E6 B8 01][1F E6 B9 01][1F E6 BA 01]" call(data_21.l_0xc68531) "[1B 03 {e(l_0xc795bd)}]{pause(1)}[1F F1 B8 01 7B 02][1F F1 B9 01 7B 02][1F F1 BA 01 7B 02]{pause(60)}[1F 41 06]" eob
+
+l_0xc795bd:
+    "[1F 41 06]" eob
+
+l_0xc795c1:
+    "{store_registers}[19 19 00 00]{swap}{result_is(171)}[1B 02 {e(l_0xc796ee)}][1D 01 FF AB]@(" call(data_33.l_0xc7e74e) " used THE [1C 05 AB].)" next
+    "{window_closeall}{sound(119)}[1F 1E B4 01 06]{pause(60)}{window_open(1)}@THANK YOU, [1C 02 01]!" next
+    "@YOU'RE JUST LIKE I imagined YOU WOULD BE..." next
+    "@I'M SURE THAT SOME people IN Twoson ARE worried ABOUT ME..." next
+    "@Getting BACK THERE MAY BE dangerous," next
+    "@BUT WE CAN DO IT IF WE combine OUR strength." next
+    "@I'M ABLE TO USE A LITTLE psychic power THAT IS actually PRETTY deadly..." next
+    "@LET'S head BACK TO Twoson![03]{window_closeall}[1F F1 B5 01 F1 00][1F 61][1F 1E B6 01 06][1F 61][1F 1E B5 01 06][1F 11 02]{music(11)}{pause(120)}{pause(120)}{pause(120)}{pause(60)}{music_resume}{window_open(1)}@[1C 02 02] joined YOU.[03]{window_closeall}{set(flag 13)}{set(flag 198)}{unset(flag 118)}{set(flag 321)}{set(flag 689)}{set(flag 483)}" eob goto(l_0xc796ee)
+
+l_0xc796ee:
+    "@(YOU MUST USE THE [1C 05 AB] TO open THIS.){wait}{window_closeall}" eob
+
+l_0xc79707:
+    "[1F E6 D9 00]" goto(l_0xc7970b)
+
+l_0xc7970b:
+    "{counter(2)}" call(data_33.l_0xc7dc7f) "[1B 03 {e(data_31.l_0xc798fe)}]{window_open(1)}@OH [1C 02 02]![03]{window_closeall}[19 22 01 02 D9 00][1F 13 01 00][19 22 02 02 D9 00][1F 13 02 00][1F E9 D9 00][1F 61][1F E6 D9 00][1F 16 D9 00 03]{window_open(1)}{counter(1)}" call(data_33.l_0xc7dc7f) "[1B 03 {e(data_31.l_0xc79942)}]@[1C 02 01],{pause(15)} THANK YOU SO MUCH!" next
+    "@YOU MUST BE THE boy WHO WILL save THE WORLD,{pause(15)} LIKE IN" linebreak
+    "  [1C 02 02]'S DREAM." next
+    goto(l_0xc79796)
+
+l_0xc79796:
+    "@[1C 02 02],{pause(15)} I'M SURE YOU'D BE A BIG HELP TO [1C 02 01]." next
+    "@IT'S NOT every DAY A father lets HIS daughter embark ON A journey TO save THE WORLD![03]{window_closeall}{set(flag 12)}[19 22 02 02 D9 00][1F 13 02 00][1F 1C 02 01]{pause(60)}[1F 1D 02]{window_open(1)}@Dad,{pause(15)} DON'T worry ABOUT ME." next
+    "@[1C 02 01] AND I WILL BE ABLE TO TAKE CARE OF ourselves." next
+    "@IN Threed, THE next town,{pause(15)} WE'LL meet ANOTHER FRIEND." next
+    "@IF THE three OF US CAN combine OUR power,{pause(15)} NO ONE CAN beat US." next
+    "@NOW wipe YOUR eyes,{pause(15)} blow YOUR nose,{pause(15)} AND smile before WE TAKE OFF.[03]{window_closeall}{set(flag 611)}[1F 41 05]{pause(10)}" goto(data_31.l_0xc798bf)
+

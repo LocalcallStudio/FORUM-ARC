@@ -1,0 +1,488 @@
+/*
+ * EarthBound Text Dump
+ * TIME: 18:05:00 - 09/08/2026
+ * Generated using CCScriptWriter.
+ */
+
+command e(label) "{long label}"
+
+// Text Data
+l_0xc6279f:
+    "[06 13 01 {e(l_0xc62819)}][06 2A 02 {e(l_0xc627ca)}]@Kyakyakyaa Kya" next
+    "@(I'VE BEEN waiting FOR YOU.)" end
+
+l_0xc627ca:
+    "@Kyakyekyai kya" next
+    "@(BE teach YOU teleportation.)" next
+    "@Kyakyakya" next
+    "@(LET'S GO outside.){wait}{window_closeall}[1F F1 3C 03 9C 02][1F 61]{set(flag 764)}{set(flag 613)}{set(flag 614)}" eob
+
+l_0xc62819:
+    "@Kyakya kyekyi?" next
+    "@(SO... HOW 'VE YOU BEEN?)" end
+
+l_0xc6283d:
+    "@Hikikki." next
+    "@(Follow ME,{pause(15)} LIKE THIS WAY.){wait}{window_closeall}[1F F1 04 03 9D 02]" eob
+
+l_0xc62865:
+    "[1F 1E 04 03 06][1F 17 05 03 08 00 01]{unset(flag 614)}{set(flag 615)}{pause(1)}[19 23 05 03 01 FF 00][1F 16 05 03 00]" eob goto(l_0xc62886)
+
+l_0xc62886:
+    "[06 13 01 {e(l_0xc62b6f)}]{counter(1)}" call(data_33.l_0xc7dc7f) "[1B 03 {e(l_0xc62a9b)}][06 02 00 {e(l_0xc62a30)}]" goto(l_0xc628a1)
+
+l_0xc628a1:
+    "@Kyakya Kyokyo" next
+    "@(Ok,{pause(15)} BE DO A teacher'S demonstration.)" next
+    "@Kyakyakya Kyakkya" next
+    "@(IF YOU CAN learn THIS,{pause(15)} YOU CAN GO ANYWHERE YOU'VE BEEN previously.)" next
+    "@Kyakkyaki kiki" next
+    "@(YOU CAN GO THERE instantly.)" next
+    "@Kyakki Kyaki" next
+    "@(THIS skill CAN'T BE used IN A room OR underground, THOUGH.)[03]{window_closeall}[1F F1 05 03 9E 02][1F 61][1F E6 05 03]{music(13)}[1F E9 05 03][1F 61][1F E6 05 03]{music_resume}[1F E9 05 03][1F 61][1F F1 05 03 08 00][19 23 05 03 01 FF 00][1F 16 05 03 00]{pause(30)}{window_open(1)}@Ukkie" next
+    "@(I went TO Fourside AND returned.)" next
+    "@Kyaakyakkya" next
+    "@(I sHOWed YOU THE basic, straight COURSE," next
+    "@BUT YOU CAN ALSO build UP ENOUGH SPEED WHILE turning, IF YOU HAVE ENOUGH room.)" next
+    "@Ukkikie" next
+    "@(Ok!{pause(15)}  WHY DON'T YOU TRY IT, young MAN!){wait}{window_closeall}{set(flag 2)}" eob goto(l_0xc62a30)
+
+l_0xc62a30:
+    "{window_open(1)}@Kyakyakyakya" next
+    "@(TRY AGAIN BY believing IN THE MONKEY teacher.)" linebreak
+    "[19 02]Yes[02][19 02]NO[02][1C 07 02][11]{clearline}[09 02 {e(l_0xc628a1)} {e(l_0xc62a75)}]" goto(l_0xc62a75)
+
+l_0xc62a75:
+    "@Kyakyakya" next
+    "@(YOU DON'T LIKE THE MONKEY teacher?...){wait}{window_closeall}" eob
+
+l_0xc62a9b:
+    "@uKI?" next
+    "@(WHAT happened TO THE boy WITH THE red cap?" next
+    "@I WAS only GOING TO teach him SOMETHING.)" next
+    "@Kyakyo" next
+    "@(He'S NOT HERE...)" end
+
+l_0xc62ae7:
+    "{window_open(1)}@[1C 02 01] learned HOW TO USE PSI Teleportation.{wait}{window_closeall}[1F 71 01 01]{set(flag 275)}[19 23 05 03 01 FF 00][1F 16 05 03 00][1F 1A 05 03 03]{pause(60)}[1F 1B 05 03][1F F1 05 03 80 02][1F 61]{window_open(1)}@Kyaho!" next
+    "@(GREAT!{pause(20)}  OKAY,{pause(15)} THE teacher IS GOING home NOW.){wait}{window_closeall}[1F F1 05 03 9F 02]{unset(flag 2)}{unset(flag 615)}{unset(flag 613)}" eob goto(l_0xc62b6f)
+
+l_0xc62b6f:
+    "@Kyai Kyai" next
+    "@(BYE BYE.)" end
+
+l_0xc62b87:
+    "@Kukkukukku" next
+    "@(WELCOME!)" next
+    "@Kikikiykki" next
+    "@(OUR paradise exists beneath THAT hole.)" next
+    "@Kuykku kikki..." next
+    "@(Talah Rama IS GREAT AND KIND...)" next
+    "@Kikki Kuykku" next
+    "@(AND he knows EVERYTHING, Talah Rama DOES...)" next
+    "@Kikku Kuekki" next
+    "@(He made US THE underground rooms...)" end
+
+l_0xc62c50:
+    "@Kyakkyekyaekya Kyikkya" next
+    "@(Talah Rama IS NOW fasting AND)" next
+    "@Kyakkyakyekyakya" next
+    "@(practicing silent meditaion," next
+    "@he IS ALSO abstaining FROM ANYTHING THAT WOULD MAKE him sick OR smelly TOO.)" next
+    "@Kyapi Kyapi" next
+    "@(PLEASE DON'T bother him.)" end
+
+l_0xc62cf5:
+    "@....." end
+
+l_0xc62cf9:
+    "@(Dusty Dunes Headquarters FOR finding BURIED gold.)" end
+
+l_0xc62d23:
+    "@(East TO Fourside.)" end
+
+l_0xc62d30:
+    "{counter(0)}{ctoarg}@WELCOME TO THE Automatic Teller Machine." next
+    "@PLEASE select A TRANSACTION:" linebreak
+    "[19 02]Withdrawal[02][19 02]Deposit[02][1C 07 02][11]{clearline}[09 02 {e(l_0xc62e6d)} {e(l_0xc62d93)}]" goto(l_0xc62d8a)
+
+l_0xc62d8a:
+    "@THANK YOU VERY MUCH." goto(l_0xc62d91)
+
+l_0xc62d91:
+    end
+
+l_0xc62d93:
+    "[1D 17 7F 96 98 00][1B 02 {e(l_0xc62e3b)}]" call(l_0xc62fd6) "[1B 02 {e(l_0xc62d8a)}]{rtoarg}[1D 14 00 00 00 00][1B 03 {e(l_0xc62df3)}][1D 09 00 00][1D 06 00 00 00 00]{open_wallet}{sound(118)}{pause(10)}@YOUR account WILL BE credited" linebreak
+    "  $[1C 0A 00 00 00 00]." next
+    "@THANK YOU VERY MUCH." goto(l_0xc62d91)
+
+l_0xc62df3:
+    "@Invalid instruction input.  PLEASE TRY AGAIN." next
+    goto(l_0xc62d93)
+
+l_0xc62e1b:
+    "@YOU DO NOT HAVE THAT  MUCH MONEY FOR A deposit." next
+    goto(l_0xc62d93)
+
+l_0xc62e3b:
+    "@THIS machine CANNOT ACCEPT A deposit greater than" linebreak
+    "  $9,999,999." next
+    goto(l_0xc62d8a)
+
+l_0xc62e6d:
+    "[1D 17 01 00 00 00][1B 03 {e(l_0xc62f49)}][1D 14 9F 86 01 00][1B 02 {e(l_0xc62f72)}]" call(l_0xc62f99) "[1B 02 {e(l_0xc62d8a)}]{rtoarg}[1D 17 00 00 00 00][1B 03 {e(l_0xc62eef)}]{store_registers}[1D 07 00 00 00 00][1D 08 00 00][1D 14 A0 86 01 00][1B 02 {e(l_0xc62f1a)}]@YOUR account HAS BEEN debited" linebreak
+    "  $[1C 0A 00 00 00 00]." next
+    "@PLEASE TAKE YOUR cash.[03]{open_wallet}{sound(116)}{pause(20)}" eob
+
+l_0xc62eea:
+    goto(l_0xc62d91)
+
+l_0xc62eef:
+    "@THE requested amount IS IN excess OF YOUR account balance." next
+    goto(l_0xc62e6d)
+
+l_0xc62f1a:
+    "{load_registers}[1D 06 00 00 00 00]@YOU ARE NOT allowed TO CARRY MORE than" linebreak
+    "  $99,999." next
+    goto(l_0xc62e6d)
+
+l_0xc62f49:
+    "@YOUR account IS currently SHOWING A zero balance." next
+    goto(l_0xc62d8a)
+
+l_0xc62f72:
+    "@YOU ARE NOT allowed TO CARRY MORE than" linebreak
+    "  $99,999." next
+    goto(l_0xc62d8a)
+
+l_0xc62f99:
+    call(l_0xc63004) "@PLEASE enter THE amount OF YOUR withdrawal." next
+    "@Balance: $[1C 01 07]" linebreak
+    goto(l_0xc62fc5)
+
+l_0xc62fc5:
+    "{open_wallet}[18 05 0A 02]&[18 05 04 02]$[1F 52 05]{clearline}" eob
+
+l_0xc62fd6:
+    call(l_0xc63004) "@PLEASE enter THE amount OF YOUR deposit." next
+    "@Balance: $[1C 01 07]" linebreak
+    goto(l_0xc62fc5)
+
+l_0xc63004:
+    "@YOUR account currently sHOWs A balance OF $[1C 01 07]." next
+    eob
+
+l_0xc63029:
+    "[1A 0A][1B 03 {e(l_0xc63032)}]" newline
+    goto(l_0xc63032)
+
+l_0xc63032:
+    eob
+
+l_0xc63033:
+    "[1A 0A][1B 03 {e(l_0xc63042)}]" newline
+    "[1D 08 01 00]{open_wallet}" goto(l_0xc63042)
+
+l_0xc63042:
+    eob
+
+l_0xc63043:
+    "@INPUT YOUR COMMAND." linebreak
+    "{open_hp}[06 74 01 {e(l_0xc63089)}][19 02]Life-UP[02][19 02]Communicate[02][1C 07 02]" goto(l_0xc6307c)
+
+l_0xc6307c:
+    "[11]{clearline}[09 02 {e(data_44.l_0xc915e1)} {e(l_0xc630a8)}]" eob
+
+l_0xc63089:
+    "[19 02]Repair[02][19 02]Communicate[02][1C 07 02]" goto(l_0xc6307c)
+
+l_0xc630a8:
+    call(l_0xc63229) eob
+
+l_0xc630ae:
+    "[06 58 00 {e(l_0xc630c7)}]@(Beep-beep-beep...)" end
+
+l_0xc630c7:
+    "{ctoarg}[1B 05]@HELLO!  HELLO!" linebreak
+    "  Maxwell Labs HERE." next
+    "@OH, HELLO [1C 01 34]!" next
+    "@WOULD YOU LIKE ME TO KEEP A record OF YOUR journey?" linebreak
+    call(data_33.l_0xc7dd4f) "[11]{clearline}[09 02 {e(l_0xc6314c)} {e(l_0xc6311e)}]" goto(l_0xc6311e)
+
+l_0xc6311e:
+    "@YOU JUST wanted TO HEAR MY voice?" linebreak
+    "  Gwahahahahahahah!" next
+    goto(l_0xc63146)
+
+l_0xc63146:
+    goto(l_0xc634ea)
+
+l_0xc6314b:
+    eob
+
+l_0xc6314c:
+    "[1B 06][19 26 00][06 0C 03 {e(l_0xc6315a)}]{save}" goto(l_0xc6315a)
+
+l_0xc6315a:
+    "@ALL RIGHT, I HAVE EVERYTHING written DOWN." next
+    "@DO YOU WANT TO TAKE A BREAK NOW?" linebreak
+    "[19 02]Continue[02][19 02]End[02][1C 07 02][11]{clearline}[09 02 {e(l_0xc631a1)} {e(l_0xc631e3)}]" goto(l_0xc631a1)
+
+l_0xc631a1:
+    "@YOU'VE become such A hard worker!" next
+    "@I'VE GOT TO GET BACK TO WORK myself!" next
+    "@GO FOR IT, BAD boy!" next
+    goto(l_0xc63146)
+
+l_0xc631e3:
+    "@I DON'T KNOW where YOU ARE PLANNING ON sleeping, BUT HAVE A GOOD rest!" next
+    "@GO ahead AND turn THE power OFF, AND HAVE A GOOD night.[1F 50]" end
+
+l_0xc63229:
+    "[06 04 03 {e(data_28.l_0xc75929)}][06 49 00 {e(l_0xc635bd)}]{ctoarg}[1B 05]" newline
+    "[19 10 01]{result_is(1)}[1B 03 {e(l_0xc632c7)}]@HELLO?" next
+    "@...IS THAT YOU, [1C 01 08]{pause(10)}?" next
+    "@WHY ARE YOU disguising YOUR voice LIKE THAT?" next
+    "@WHO ARE YOU pretending TO BE?" next
+    "@OH, WELL.  IT'S NOT A BIG deal." next
+    "@I SUPPOSE YOU NEED TO HAVE A SENSE OF humor AT A TIME LIKE THIS." next
+    goto(l_0xc632e2)
+
+l_0xc632c7:
+    "@[1C 02 01]?  IT'S YOUR dad." next
+    "{isset(flag 372)}[1F C0 01 {e(l_0xc6354b)}]" goto(l_0xc632e2)
+
+l_0xc632e2:
+    "[1D 24 01][1B 02 {e(l_0xc6333c)}]{swap}@I deposited $[1C 0A 00 00 00 00]" linebreak
+    "  INTO YOUR bank account." next
+    "@Taking away WHAT YOU'VE spent, YOU SHOULD NOW HAVE" next
+    "@$[1C 01 07] IN THE bank." next
+    "[1D 24 02]" goto(l_0xc6333c)
+
+l_0xc6333c:
+    "{counter(1)}@WELL, exp TO GET TO THE next level,[03]" goto(l_0xc63352)
+
+l_0xc63352:
+    "{ctoarg}[1D 19 00][1B 03 {e(l_0xc633c9)}][19 10 00][1B 02 {e(l_0xc633c9)}]{rtoarg}[19 18 00][1B 02 {e(l_0xc63388)}]" newline
+    "@[1C 02 00]...{swap}[1C 0A 00 00 00 00].[03]" goto(l_0xc63382)
+
+l_0xc63382:
+    "{inc}" goto(l_0xc63352)
+
+l_0xc63388:
+    newline
+    "@[1C 02 00]..." linebreak
+    "  HAS ALREADY reached {swap}" call(data_33.l_0xc7e660) " maximum level." next
+    "@THAT'S JUST FINE, BUT..." next
+    next
+    next
+    goto(l_0xc63382)
+
+l_0xc633c9:
+    newline
+    "@ANYWAY, WHAT DO YOU NEED FROM ME?" linebreak
+    "[19 02]Record[02][19 02]NOTHING, REALLLY[02][1C 07 02][11]{clearline}[09 02 {e(l_0xc63415)} {e(l_0xc63407)}]" goto(l_0xc63407)
+
+l_0xc63407:
+    "@GOOD LUCK!" next
+    goto(l_0xc634ea)
+
+l_0xc63415:
+    "[1B 06][19 26 00]{save}@ALL done." next
+    "@YOUR DEAR old dad WAS ALSO thinking ABOUT hitting THE hay FOR THE night." next
+    "@I HAVE created A record OF YOUR adventure TO THIS POINT." next
+    "@GOOD night, sleep tight." linebreak
+    "[19 10 01]{result_is(1)}[1B 02 {e(l_0xc63494)}]{isset(flag 372)}[1F C0 01 {e(l_0xc63593)}]" goto(l_0xc63494)
+
+l_0xc63494:
+    "[19 02]Continue[02][19 02]End[02][1C 07 02][11]{clearline}[09 02 {e(l_0xc634b4)} {e(l_0xc63506)}]" goto(l_0xc634b4)
+
+l_0xc634b4:
+    "@[1C 01 08], YOU LIKE TO WORK hard, JUST LIKE YOUR mother." next
+    "@BUT, I DON'T THINK IT'S GOOD TO WORK TOO hard." next
+    goto(l_0xc634ea)
+
+l_0xc634ea:
+    newline
+    "{sound(11)}@(Click!  Beep-beep-beep...)" end
+
+l_0xc63506:
+    "@WE'RE A GREAT TEAM, AREN'T WE?" next
+    "@WELL, YOU SHOULD turn THE power OFF INSTEAD OF JUST pressing RESET." next
+    "@ALL RIGHT?[1F 50]" end
+
+l_0xc6354b:
+    "@WHO IS THIS?!  [1C 01 08]?!" linebreak
+    "  DO YOU HAVE A cold OR SOMETHING?" next
+    "@YOUR voice sounds KIND OF funny." next
+    "@OH, WELL.  THAT'S OK." next
+    eob
+
+l_0xc63593:
+    "@I hope YOU GET over YOUR cold soon." linebreak
+    "[1D 0D 01 06 02][1B 03 {e(l_0xc635b4)}]" eob
+
+l_0xc635b4:
+    "[19 05 01 06 01]{sound(37)}" eob goto(l_0xc635bd)
+
+l_0xc635bd:
+    "@HI, IT'S YOUR dad!" linebreak
+    "  TO GET TO THE next level..." next
+    "@Ha hah ha hah!" linebreak
+    "  I GUESS I DON'T NEED TO TELL YOU THIS ANY MORE!" next
+    "@... Next week WILL BE YOUR birthday, [1C 01 08]." next
+    "@I'M TRYING VERY hard TO BE home FOR THAT BIG DAY!" next
+    "@BE BE SURE TO GET YOU A GOOD present!" next
+    "@I'VE BEEN following YOUR adventures closely," next
+    "@BUT I WANT TO HEAR ABOUT them FROM YOU, IN person." next
+    "@YOU sound A lot MORE... mature over THE phone." next
+    "@...WELL, BE SEE YOU AT home, THEN." next
+    "@BYE!" linebreak
+    "{sound(11)}  (Click!" linebreak
+    "  Beep-beep-beep...){wait}{set(flag 772)}" eob
+
+l_0xc636e5:
+    "[06 02 03 {e(data_28.l_0xc75929)}][06 49 00 {e(l_0xc639ca)}][06 B5 00 {e(l_0xc63958)}][06 85 02 {e(l_0xc63958)}][06 B6 02 {e(l_0xc63958)}][06 B7 02 {e(l_0xc63958)}]" call(data_33.l_0xc7dd8d) "[1B 03 {e(l_0xc63958)}][06 B4 02 {e(data_18.l_0xc64946)}][06 B5 02 {e(data_18.l_0xc649b7)}]" call(l_0xc63963) goto(l_0xc6372d)
+
+l_0xc6372d:
+    call(l_0xc63ba1) "[19 02]Pick-UP[02][19 02]Delivery[02][1C 07 02][11]{clearline}[09 02 {e(l_0xc63761)} {e(l_0xc63790)}]" goto(l_0xc63756)
+
+l_0xc63756:
+    call(l_0xc63bc1) call(data_18.l_0xc645f2) eob
+
+l_0xc63761:
+    "[1D 0C 01 01][18 07 02 00 00 00 00][1B 03 {e(l_0xc63786)}]" call(l_0xc63bec) "{set(flag 645)}[1F D3 03]" call(data_18.l_0xc645f2) "{set(flag 754)}" eob
+
+l_0xc63786:
+    call(l_0xc63c59) goto(l_0xc63756)
+
+l_0xc63790:
+    "{counter(1)}[19 14][1B 02 {e(l_0xc6390c)}]" call(l_0xc63ca8) goto(l_0xc6379f)
+
+l_0xc6379f:
+    "[18 02][1A 07]{window_switch(13)}{window_closetop}{window_switch(1)}" newline
+    "[1B 02 {e(l_0xc63756)}]{swap}{store_registers}[19 1A 00]{swap}@[1C 05 00]?" linebreak
+    "  DO YOU NEED ANYTHING ELSE?" linebreak
+    "{load_registers}[19 1C FF 00]" call(data_33.l_0xc7dd4f) "[11]{clearline}[09 02 {e(l_0xc637e8)} {e(l_0xc63888)}]" goto(l_0xc63888)
+
+l_0xc637e8:
+    "{counter(1)}[19 14][1B 02 {e(l_0xc63916)}]@Select AN ITEM.[03][18 02][1A 07]{window_switch(13)}{window_closetop}{window_switch(1)}" newline
+    "[1B 02 {e(l_0xc63888)}]{swap}{store_registers}[19 1A 00]{swap}@[1C 05 00]?" linebreak
+    "  DO YOU NEED ANYTHING ELSE?" linebreak
+    "{load_registers}[19 1C FF 00]" call(data_33.l_0xc7dd4f) "[11]{clearline}[09 02 {e(l_0xc63848)} {e(l_0xc63888)}]" goto(l_0xc63888)
+
+l_0xc63848:
+    "{counter(1)}[19 14][1B 02 {e(l_0xc63916)}]@Select AN ITEM.[03][18 02][1A 07]{window_switch(13)}{window_closetop}{window_switch(1)}" newline
+    "[1B 02 {e(l_0xc63888)}]{swap}{store_registers}[19 1A 00]{swap}@[1C 05 00]?" next
+    "{load_registers}[19 1C FF 00]" goto(l_0xc63888)
+
+l_0xc63888:
+    "@JUST TO confirm, YOU'RE expecting delivery OF THE" next
+    "[19 1D 01 00]@[1C 05 00][19 1D 02 00][1B 02 {e(l_0xc638d4)}]" linebreak
+    "  [1C 05 00][19 1D 03 00][1B 02 {e(l_0xc638d4)}]" linebreak
+    "  AND [1C 05 00]." goto(l_0xc638d4)
+
+l_0xc638d4:
+    "[03]" newline
+    "@IS THAT correct?" linebreak
+    call(data_33.l_0xc7dd4f) "[11]{clearline}[09 02 {e(l_0xc638f8)} {e(l_0xc6393e)}]" goto(l_0xc6393e)
+
+l_0xc638f8:
+    call(l_0xc63d25) "{set(flag 181)}[1F D3 02]" call(data_18.l_0xc645f2) "{set(flag 754)}" eob
+
+l_0xc6390c:
+    call(data_18.l_0xc63d54) goto(l_0xc63756)
+
+l_0xc63916:
+    "[19 10 01]{swap}@WE'RE NOT storing ANY OF [1C 02 00]'S STUFF RIGHT NOW." next
+    goto(l_0xc63888)
+
+l_0xc6393e:
+    call(data_18.l_0xc64650) "@WELL, PLEASE start over AGAIN." next
+    goto(l_0xc6379f)
+
+l_0xc63958:
+    call(data_18.l_0xc63de3) call(data_18.l_0xc645f2) eob
+
+l_0xc63963:
+    "@HELLO!  THIS IS Escargo Express." next
+    "{counter(1)}" call(data_33.l_0xc7dc7f) "[1B 03 {e(l_0xc639c9)}]" newline
+    "@OH, IS THAT YOU, [1C 01 08]?" linebreak
+    "  BIG Bro!" next
+    "@IT'S ME, Tracy." next
+    "@I'M working part-TIME FOR Escargo Express." next
+    goto(l_0xc639c9)
+
+l_0xc639c9:
+    eob
+
+l_0xc639ca:
+    "@HELLO! THIS IS Escargo Express." next
+    "@Tracy doesn'T WORK HERE ANY MORE.  Yeah, she used TO WORK HERE, part-TIME." next
+    "@Hunh?  THIS IS [1C 01 08]?" linebreak
+    "  Tracy'S BIG brother?" next
+    "@I'VE heard ABOUT THE GREAT WORK YOU'RE DOING." next
+    "@IT'S AN honor TO TALK TO YOU, sir!" next
+    "@OH, YOU'RE calling FOR A delivery?" linebreak
+    "  I'M VERY SORRY." next
+    "@MY WIFE IS OUT ON maternity LEAVE, SO I'M taking CARE OF MY OTHER KID." next
+    "@I DECIDED TO TAKE SOME TIME OFF FROM THE delivery BUSINESS." next
+    "@IT'S RIGHT next TO THE fridge!  PUT IT INTO THE microwave...  ...THAT'S IT." next
+    "@...SORRY ABOUT THAT." next
+    "@I'M A LITTLE busy RIGHT NOW, AS YOU heard." next
+    "@I REALLLY WOULD LIKE TO HEAR SOME OF YOUR stories." next
+    "@Zoicks!  THAT WAS THE dog'S FOOD!" next
+    "@*Crash!* HEY, HEY!  NOW LOOK WHAT YOU'VE done!" next
+    "@...I'M SORRY." linebreak
+    "  I HAVE TO GO.  GOOD BYE." linebreak
+    "{sound(11)}  (Click!){wait}{set(flag 770)}" eob
+
+l_0xc63ba1:
+    newline
+    "[06 49 00 {e(l_0xc63bb7)}]@WHAT CAN I DO FOR YOU?" linebreak
+    eob
+
+l_0xc63bb7:
+    "@WHAT DO YOU NEED?" linebreak
+    eob
+
+l_0xc63bc1:
+    "[06 49 00 {e(l_0xc63be4)}]{counter(1)}" call(data_33.l_0xc7dc7f) "[1B 03 {e(l_0xc63bdc)}]@COME AGAIN.[03]" eob
+
+l_0xc63bdc:
+    "@PLEASE COME AGAIN.[03]" eob
+
+l_0xc63be4:
+    "@WELL, COME AGAIN.[03]" eob
+
+l_0xc63bec:
+    "[06 49 00 {e(l_0xc63c2a)}]@YOU WANT US TO STORE SOMETHING FOR YOU?" next
+    "@WE'LL send SOMEONE over immediately TO pick IT UP.[03]" eob
+
+l_0xc63c2a:
+    "@WELL, BE pick IT UP personally." linebreak
+    "  WHO AM I?" linebreak
+    "  I'M THE president![03]" eob
+
+l_0xc63c59:
+    "[06 49 00 {e(l_0xc63c86)}]@I'M VERY SORRY." linebreak
+    "  OUR storage lockers ARE ALL FULL RIGHT NOW." next
+    eob
+
+l_0xc63c86:
+    "@I'M SORRY." linebreak
+    "  OUR storage lockers ARE ALL FULL RIGHT NOW." next
+    eob
+
+l_0xc63ca8:
+    "[06 49 00 {e(l_0xc63cea)}]@YOU WOULD LIKE US TO deliver SOMETHING?  WE CAN deliver UP TO three THINGS." next
+    "@PLEASE select THE GOODS YOU WANT.[03]" eob
+
+l_0xc63cea:
+    "@YOU WOULD LIKE US TO deliver SOMETHING?  WE CAN deliver UP TO three THINGS." next
+    "@PLEASE select THE GOODS YOU WANT.[03]" eob
+
+l_0xc63d25:
+    "[06 49 00 {e(data_18.l_0xc63d40)}]@WE'LL send SOMEONE over RIGHT away![03]" eob
+
